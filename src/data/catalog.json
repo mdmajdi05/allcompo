@@ -1,0 +1,280 @@
+{
+  "featuredManufacturers": [
+    {
+      "id": "mfr-siemens",
+      "name": "Siemens",
+      "description": "SIMATIC PLCs, SIRIUS switchgear, and SINAMICS drives."
+    },
+    {
+      "id": "mfr-abb",
+      "name": "ABB",
+      "description": "AF contactors, Tmax breakers, and industrial motor starters."
+    },
+    {
+      "id": "mfr-fluke",
+      "name": "Fluke",
+      "description": "Process calibrators, True-RMS meters, and thermal imaging."
+    },
+    {
+      "id": "mfr-swagelok",
+      "name": "Swagelok",
+      "description": "Stainless steel tube fittings, needle valves, and manifolds."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-plc",
+      "slug": "simatic-s7-1200-cpu-1214c-plc",
+      "mpn": "6ES7214-1AG40-0XB0",
+      "manufacturer": "Siemens",
+      "category": "Industrial Equipment",
+      "categorySlug": "industrial",
+      "title": "SIMATIC S7-1200 CPU 1214C DC/DC/DC Compact PLC",
+      "shortDescription": "Compact CPU with 14 DI / 10 DO, 24V DC power supply, and integrated PROFINET port.",
+      "fullDescription": "Compact industrial programmable logic controller designed for discrete and standalone automation control cabinets. Features 24V DC power supply, 14 digital inputs, 10 digital outputs, 2 analog inputs, and an integrated PROFINET interface.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Compact DIN-rail industrial PLC logic controller module",
+      "attributes": [
+        "24V DC Control Supply",
+        "DIN Rail Mount"
+      ],
+      "specifications": [
+        {
+          "parameter": "Manufacturer Part Number (MPN)",
+          "value": "6ES7214-1AG40-0XB0"
+        },
+        {
+          "parameter": "Manufacturer",
+          "value": "Siemens (SIMATIC S7-1200 Series)"
+        },
+        {
+          "parameter": "Supply Voltage",
+          "value": "24 V DC (20.4–28.8 V DC)"
+        },
+        {
+          "parameter": "Onboard I/O",
+          "value": "14 DI (24 V DC), 10 DO (Transistor), 2 AI (0–10 V DC)"
+        },
+        {
+          "parameter": "Communication Interface",
+          "value": "PROFINET (1x RJ45)"
+        },
+        {
+          "parameter": "Mounting",
+          "value": "DIN Rail 35 mm"
+        }
+      ]
+    },
+    {
+      "id": "prod-hx",
+      "slug": "brazed-plate-heat-exchanger-316l",
+      "mpn": "KST-HX-316L",
+      "manufacturer": "Thermacore",
+      "category": "Industrial Equipment",
+      "categorySlug": "industrial",
+      "title": "316L Stainless Brazed Plate Heat Exchanger",
+      "shortDescription": "Copper-brazed 316L plate assembly rated to 30 bar for turbine lube oil and chiller loops.",
+      "fullDescription": "Heavy-duty brazed plate heat exchanger fabricated from corrosion-resistant 316L stainless steel plates. Engineered for compact thermal transfer across turbine lube-oil cooling, hydraulic circuits, and closed-loop process chillers.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Stainless steel brazed plate heat exchanger",
+      "attributes": [
+        "High-Temp Superalloy",
+        "30 Bar Rated"
+      ],
+      "specifications": [
+        {
+          "parameter": "Manufacturer Part Number (MPN)",
+          "value": "KST-HX-316L"
+        },
+        {
+          "parameter": "Manufacturer",
+          "value": "Thermacore Industrial"
+        },
+        {
+          "parameter": "Plate Material",
+          "value": "AISI 316L Stainless Steel"
+        },
+        {
+          "parameter": "Max Working Pressure",
+          "value": "30 bar (435 psi)"
+        },
+        {
+          "parameter": "Operating Temperature",
+          "value": "-160 °C to +200 °C"
+        },
+        {
+          "parameter": "Port Connections",
+          "value": "4x DN32 Threaded NPT / BSP"
+        }
+      ]
+    },
+    {
+      "id": "prod-contactor",
+      "slug": "abb-af38-30-00-13-power-contactor",
+      "mpn": "1SBL297001R1300",
+      "manufacturer": "ABB",
+      "category": "Electromechanical",
+      "categorySlug": "electromechanical",
+      "title": "AF38-30-00-13 3-Pole 38A Power Contactor",
+      "shortDescription": "100–250V AC/DC coil, 38A AC-3 rating, built-in surge suppression for motor control.",
+      "fullDescription": "Three-pole industrial magnetic contactor engineered for motor starting and heavy resistive switching up to 38A AC-3 (400V). Electronic coil handles wide 100–250V AC/DC control bands with integrated surge protection.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Heavy-duty 3-pole industrial magnetic contactor",
+      "attributes": [
+        "DIN Rail Mount"
+      ],
+      "specifications": [
+        {
+          "parameter": "Manufacturer Part Number (MPN)",
+          "value": "1SBL297001R1300"
+        },
+        {
+          "parameter": "Manufacturer",
+          "value": "ABB (AF Series)"
+        },
+        {
+          "parameter": "Rated Operational Current",
+          "value": "38 A (AC-3 at 400 V)"
+        },
+        {
+          "parameter": "Control Coil Voltage",
+          "value": "100–250 V AC / DC"
+        },
+        {
+          "parameter": "Pole Configuration",
+          "value": "3-Pole Main Contacts"
+        },
+        {
+          "parameter": "Standards Compliance",
+          "value": "IEC 60947-4-1 / UL 60947"
+        }
+      ]
+    },
+    {
+      "id": "prod-calibrator",
+      "slug": "fluke-754-documenting-process-calibrator",
+      "mpn": "FLUKE-754",
+      "manufacturer": "Fluke",
+      "category": "Electronic Components",
+      "categorySlug": "electronic",
+      "title": "754 Documenting Process Calibrator (HART)",
+      "shortDescription": "Field calibration instrument for mA, voltage, RTD, thermocouple, and HART transmitters.",
+      "fullDescription": "Multifunction documenting process calibrator built for plant instrumentation commissioning and preventive calibration loops. Supports simultaneous sourcing and measurement alongside integrated HART communication.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Industrial digital process calibrator and multimeter kit",
+      "attributes": [
+        "24V DC Control Supply"
+      ],
+      "specifications": [
+        {
+          "parameter": "Manufacturer Part Number (MPN)",
+          "value": "FLUKE-754"
+        },
+        {
+          "parameter": "Manufacturer",
+          "value": "Fluke Process Instruments"
+        },
+        {
+          "parameter": "Loop Power Supply",
+          "value": "24 V DC Internal Loop Supply"
+        },
+        {
+          "parameter": "Signal Support",
+          "value": "mA, V, RTD, Thermocouple, Frequency"
+        },
+        {
+          "parameter": "Protocol Support",
+          "value": "Integrated HART Communication"
+        },
+        {
+          "parameter": "Ingress Protection",
+          "value": "IP52 Rugged Field Housing"
+        }
+      ]
+    },
+    {
+      "id": "prod-valve",
+      "slug": "swagelok-flanged-316-ball-valve",
+      "mpn": "SS-65TF16-F",
+      "manufacturer": "Swagelok",
+      "category": "Industrial Equipment",
+      "categorySlug": "industrial",
+      "title": "316 Stainless Flanged Two-Piece Process Ball Valve",
+      "shortDescription": "ANSI Class 150 flanged full-bore ball valve with PTFE seat and lockable lever handle.",
+      "fullDescription": "Two-piece industrial flanged ball valve machined from traceable 316 stainless steel bar stock. Designed for zero-leakage isolation across chemical dosing, steam condensate, and high-purity gas lines.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Stainless steel flanged two-piece industrial ball valve",
+      "attributes": [
+        "High-Temp Superalloy"
+      ],
+      "specifications": [
+        {
+          "parameter": "Manufacturer Part Number (MPN)",
+          "value": "SS-65TF16-F"
+        },
+        {
+          "parameter": "Manufacturer",
+          "value": "Swagelok"
+        },
+        {
+          "parameter": "Body Material",
+          "value": "316 Stainless Steel (EN 10204 3.1)"
+        },
+        {
+          "parameter": "End Connections",
+          "value": "1 in. ANSI B16.5 Class 150 Flange"
+        },
+        {
+          "parameter": "Seat & Seal",
+          "value": "Reinforced PTFE / Viton"
+        },
+        {
+          "parameter": "Pressure Rating",
+          "value": "19.6 bar at 38 °C"
+        }
+      ]
+    },
+    {
+      "id": "prod-bearings",
+      "slug": "spherical-roller-bearing-22216",
+      "mpn": "22216-E1-XL",
+      "manufacturer": "Nordic Drive",
+      "category": "Industrial Equipment",
+      "categorySlug": "industrial",
+      "title": "Heavy-Duty Spherical Roller Bearing 80x140x33 mm",
+      "shortDescription": "Self-aligning double-row spherical roller bearing for gearboxes, conveyors, and turbines.",
+      "fullDescription": "Precision double-row spherical roller bearing engineered to carry high radial and axial loads under shaft misalignment. Supplied with pressed steel cage, lubrication groove, and three oil holes in the outer ring.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Precision spherical roller bearing and transmission gears",
+      "attributes": [
+        "High-Temp Superalloy"
+      ],
+      "specifications": [
+        {
+          "parameter": "Manufacturer Part Number (MPN)",
+          "value": "22216-E1-XL"
+        },
+        {
+          "parameter": "Manufacturer",
+          "value": "Nordic Drive Bearings"
+        },
+        {
+          "parameter": "Dimensions (d x D x B)",
+          "value": "80 x 140 x 33 mm"
+        },
+        {
+          "parameter": "Dynamic Load Rating (Cr)",
+          "value": "242 kN"
+        },
+        {
+          "parameter": "Limiting Speed",
+          "value": "5,300 rpm"
+        },
+        {
+          "parameter": "Radial Clearance",
+          "value": "CN (Standard) / C3 Optional"
+        }
+      ]
+    }
+  ]
+}

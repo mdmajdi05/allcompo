@@ -1,0 +1,246 @@
+{
+  "navLinks": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Products",
+      "href": "/products"
+    },
+    {
+      "label": "Categories",
+      "href": "/categories"
+    },
+    {
+      "label": "Brands",
+      "href": "/brands"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "searchFilterTabs": [
+    "Part Number",
+    "OEM Brand",
+    "Category",
+    "Material"
+  ],
+  "whyChooseUsPillars": [
+    {
+      "number": "01",
+      "title": "Verified Technical Sourcing",
+      "description": "Every supplier and component batch undergoes material, dimensional, and compliance verification before dispatch."
+    },
+    {
+      "number": "02",
+      "title": "OEM & Multi-Brand Coverage",
+      "description": "Access cross-referenced OEM spares and qualified industrial equivalents from global manufacturing hubs."
+    },
+    {
+      "number": "03",
+      "title": "Technical Datasheet Assurance",
+      "description": "Receive complete CAD references, pressure ratings, and tolerance certificates alongside every formal quotation."
+    },
+    {
+      "number": "04",
+      "title": "Consolidated Logistics",
+      "description": "Streamlined export documentation, multi-SKU consolidation, and predictable lead times for plant schedules."
+    }
+  ],
+  "featuredProducts": [
+    {
+      "id": "prod-1",
+      "slug": "simatic-s7-1200-cpu-1214c-plc",
+      "sku": "6ES7214-1AG40-0XB0",
+      "category": "AUTOMATION",
+      "title": "SIMATIC S7-1200 CPU 1214C DC/DC/DC PLC",
+      "specSummary": "Compact CPU with 14 DI / 10 DO, 24V DC power supply, and integrated PROFINET port.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Compact DIN-rail industrial logic controller module"
+    },
+    {
+      "id": "prod-2",
+      "slug": "brazed-plate-heat-exchanger-316l",
+      "sku": "KST-HX-316L",
+      "category": "THERMAL SYSTEMS",
+      "title": "316L Stainless Brazed Plate Heat Exchanger",
+      "specSummary": "Copper-brazed 316L plates, 30 bar max working pressure, compact footprint for chiller & oil cooling loops.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Stainless steel brazed plate heat exchanger"
+    },
+    {
+      "id": "prod-3",
+      "slug": "abb-af38-30-00-13-power-contactor",
+      "sku": "1SBL297001R1300",
+      "category": "SWITCHGEAR",
+      "title": "AF38-30-00-13 3-Pole 38A Power Contactor",
+      "specSummary": "100–250V AC/DC coil, 38A AC-3 rating, built-in surge suppression for motor control.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Heavy-duty 3-pole industrial magnetic contactor"
+    },
+    {
+      "id": "prod-4",
+      "slug": "fluke-754-documenting-process-calibrator",
+      "sku": "FLUKE-754",
+      "category": "TEST & MEASUREMENT",
+      "title": "754 Documenting Process Calibrator (HART)",
+      "specSummary": "Field calibration instrument for mA, voltage, RTD, thermocouple, and HART transmitters.",
+      "image": "/images/product-box.webp",
+      "imageAlt": "Industrial digital clamp multimeter and diagnostic meter"
+    }
+  ],
+  "trustedPartners": [
+    {
+      "id": "p-1",
+      "name": "KRONOS MFG",
+      "specialty": "Precision CNC & Turbines"
+    },
+    {
+      "id": "p-2",
+      "name": "VALVEX CORP",
+      "specialty": "Process Flow Systems"
+    },
+    {
+      "id": "p-3",
+      "name": "NORDIC DRIVE",
+      "specialty": "Motion & Power"
+    },
+    {
+      "id": "p-4",
+      "name": "APEX FLUIDICS",
+      "specialty": "Hydraulic Engineering"
+    },
+    {
+      "id": "p-5",
+      "name": "THERMACORE",
+      "specialty": "Thermal Exchange"
+    },
+    {
+      "id": "p-6",
+      "name": "VOLTGRID LABS",
+      "specialty": "Industrial Switchgear"
+    }
+  ],
+  "howItWorksSteps": [
+    {
+      "step": "STEP 01",
+      "title": "Submit Technical Requirements",
+      "description": "Share part numbers, BOM spreadsheets, material grades, or operating pressure and temperature specs."
+    },
+    {
+      "step": "STEP 02",
+      "title": "Engineering Cross-Verification",
+      "description": "Our sourcing engineers validate OEM availability, tolerances, and approved equivalents within 24 hours."
+    },
+    {
+      "step": "STEP 03",
+      "title": "Formal Quotation & Lead Time",
+      "description": "Receive itemized pricing, MOQ flexibility, datasheet packets, and confirmed ex-works or landed delivery dates."
+    },
+    {
+      "step": "STEP 04",
+      "title": "QA Inspection & Global Dispatch",
+      "description": "Batches undergo pre-shipment inspection, certificate packaging, and tracked freight delivery to your facility."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t-1",
+      "quote": "AllCompo cut our critical valve and actuator lead time by three weeks. Their engineering team caught a flange-rating mismatch before the PO was even issued.",
+      "author": "Rohan Deshmukh",
+      "role": "Head of Plant Maintenance",
+      "company": "Vanguard Process Chemicals",
+      "sector": "Process Manufacturing"
+    },
+    {
+      "id": "t-2",
+      "quote": "Consolidating our DIN-rail automation spares and heavy bearings under one verified quotation workflow saved our procurement desk hours every week.",
+      "author": "Elena Rostova",
+      "role": "Senior Procurement Lead",
+      "company": "Nordic Motion Systems",
+      "sector": "Industrial Automation"
+    },
+    {
+      "id": "t-3",
+      "quote": "Every shipment arrives with complete material test certificates and dimensional inspection sheets. Zero guesswork during our annual shutdown.",
+      "author": "Marcus Vance",
+      "role": "Operations Director",
+      "company": "Apex Heavy Fabrication",
+      "sector": "Energy & Heavy Industry"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "How quickly can I receive a formal quotation for multi-line BOMs?",
+      "answer": "Standard single-SKU inquiries are quoted within 4 business hours. Multi-line BOMs and custom machined or cross-referenced OEM packages are returned within 24–48 hours with confirmed lead times."
+    },
+    {
+      "id": "faq-2",
+      "question": "Do you supply OEM original components as well as vetted equivalents?",
+      "answer": "Yes. We source genuine OEM parts directly from authorized channels and also provide engineering-verified equivalents when OEM lead times threaten plant uptime—always with full datasheet comparison."
+    },
+    {
+      "id": "faq-3",
+      "question": "What quality documentation and certifications accompany shipments?",
+      "answer": "Depending on component class, we provide EN 10204 3.1 material certificates, dimensional inspection reports, pressure test logs, RoHS/REACH compliance, and certificates of origin."
+    },
+    {
+      "id": "faq-4",
+      "question": "What are your minimum order quantities and international shipping terms?",
+      "answer": "We support low-MOQ maintenance spares as well as scheduled annual blanket orders. Shipments are available under EXW, FOB, CIF, or DDP terms depending on destination."
+    },
+    {
+      "id": "faq-5",
+      "question": "Can you source obsolete, legacy, or discontinued OEM parts?",
+      "answer": "Yes. Our sourcing engineers locate verified surplus/NOS stock for legacy automation racks, turbine controls, and relays, or cross-reference direct form-fit-function OEM successors when parts are end-of-life."
+    },
+    {
+      "id": "faq-6",
+      "question": "Do you support NSN and CAGE code cross-referencing?",
+      "answer": "Yes. You can submit 13-digit National Stock Numbers (NSN), NIINs, or manufacturer CAGE codes—our engineering desk maps them to exact OEM part numbers and technical specifications."
+    },
+    {
+      "id": "faq-7",
+      "question": "Is pre-shipment inspection available before dispatch?",
+      "answer": "Every order undergoes internal visual, part-number, and packaging verification prior to export. Third-party dimensional inspection or witnessing can also be coordinated on request."
+    },
+    {
+      "id": "faq-8",
+      "question": "How do you handle urgent plant shutdown or line-down requirements?",
+      "answer": "Flag your inquiry as urgent or outage-critical when submitting your RFQ. Our priority desk prioritizes same-day stock checks and air-freight routing to minimize plant downtime."
+    }
+  ],
+  "engineeringSupport": [
+    {
+      "code": "ENG-01",
+      "title": "OEM Cross-Referencing & Obsolete Spares",
+      "description": "Our engineers map discontinued MPNs, NSN stock numbers, and CAGE codes to active factory replacements with matching form, fit, and function."
+    },
+    {
+      "code": "ENG-02",
+      "title": "CAD, Datasheet & Tolerance Review",
+      "description": "Every quote undergoes voltage, flange class, temperature grade, and dimensional tolerance checks before release."
+    },
+    {
+      "code": "ENG-03",
+      "title": "Material Test Reports (EN 10204 3.1)",
+      "description": "Full batch traceability, mill test certificates, RoHS/REACH compliance, and export inspection logs supplied on demand."
+    },
+    {
+      "code": "ENG-04",
+      "title": "24/7 Outage & AOG Priority Desk",
+      "description": "Dedicated expedited routing for critical shutdowns, turbine trips, and line-down emergencies with 15-minute RFQ triage."
+    }
+  ]
+}

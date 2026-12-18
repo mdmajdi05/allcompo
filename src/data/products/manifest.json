@@ -1,0 +1,106 @@
+{
+  "source": "https://www.asapsemi.com/",
+  "extractedAt": "2026-12-14T07:23:24.259Z",
+  "totalProducts": 55664,
+  "chunkSize": 5000,
+  "totalChunks": 12,
+  "categories": {
+    "Aviation & Turbine Parts": 5828,
+    "Hardware & Fasteners": 5237,
+    "NSN Components": 5025,
+    "Electronic Components": 5007,
+    "Industrial Equipment": 5004,
+    "Electromechanical": 5001,
+    "IT Hardware": 5000,
+    "Connectors": 5000,
+    "Computer Memory": 5000,
+    "Marine Equipment": 5000,
+    "Military Vehicle Parts": 4568
+  },
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "products/product-chunk-1.json",
+      "count": 5000,
+      "startIndex": 0,
+      "endIndex": 4999
+    },
+    {
+      "chunk": 2,
+      "file": "products/product-chunk-2.json",
+      "count": 5000,
+      "startIndex": 5000,
+      "endIndex": 9999
+    },
+    {
+      "chunk": 3,
+      "file": "products/product-chunk-3.json",
+      "count": 5000,
+      "startIndex": 10000,
+      "endIndex": 14999
+    },
+    {
+      "chunk": 4,
+      "file": "products/product-chunk-4.json",
+      "count": 5000,
+      "startIndex": 15000,
+      "endIndex": 19999
+    },
+    {
+      "chunk": 5,
+      "file": "products/product-chunk-5.json",
+      "count": 5000,
+      "startIndex": 20000,
+      "endIndex": 24999
+    },
+    {
+      "chunk": 6,
+      "file": "products/product-chunk-6.json",
+      "count": 5000,
+      "startIndex": 25000,
+      "endIndex": 29999
+    },
+    {
+      "chunk": 7,
+      "file": "products/product-chunk-7.json",
+      "count": 5000,
+      "startIndex": 30000,
+      "endIndex": 34999
+    },
+    {
+      "chunk": 8,
+      "file": "products/product-chunk-8.json",
+      "count": 5000,
+      "startIndex": 35000,
+      "endIndex": 39999
+    },
+    {
+      "chunk": 9,
+      "file": "products/product-chunk-9.json",
+      "count": 5000,
+      "startIndex": 40000,
+      "endIndex": 44999
+    },
+    {
+      "chunk": 10,
+      "file": "products/product-chunk-10.json",
+      "count": 5000,
+      "startIndex": 45000,
+      "endIndex": 49999
+    },
+    {
+      "chunk": 11,
+      "file": "products/product-chunk-11.json",
+      "count": 5000,
+      "startIndex": 50000,
+      "endIndex": 54999
+    },
+    {
+      "chunk": 12,
+      "file": "products/product-chunk-12.json",
+      "count": 664,
+      "startIndex": 55000,
+      "endIndex": 55663
+    }
+  ]
+}

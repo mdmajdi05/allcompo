@@ -1,0 +1,11 @@
+export { HeroSection } from "./HeroSection";
+export { AboutSection } from "./AboutSection";
+export { HowItWorksSection } from "./HowItWorksSection";
+export { CategoriesSection } from "./CategoriesSection";
+export { BrandsSection } from "./BrandsSection";
+export { ProductsSection } from "./ProductsSection";
+export { WhyChooseUsSection } from "./WhyChooseUsSection";
+export { TestimonialsSection } from "./TestimonialsSection";
+export { EngineeringSupportSection } from "./EngineeringSupportSection";
+export { SendUsBoxSection } from "./SendUsBoxSection";
+export { FaqSection } from "./FaqSection";

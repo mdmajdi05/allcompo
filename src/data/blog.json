@@ -1,0 +1,171 @@
+{
+  "categories": [
+    "All Topics",
+    "OEM Components",
+    "Procurement",
+    "Maintenance",
+    "Automation"
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "slug": "specifying-superalloy-materials-for-gas-turbine-spares",
+      "category": "OEM Components",
+      "eyebrow": "INDUSTRIAL ENGINEERING · TECHNICAL GUIDE",
+      "title": "Specifying Superalloy Materials and Tolerances for Gas Turbine Hot-Path Spares",
+      "shortTitle": "Turbine Hot-Path Spares",
+      "excerpt": "Why frame-and-stage verification, heat-treatment records, and dimensional tolerances must be confirmed at the quotation stage before ordering hot-section turbine components.",
+      "author": "AllCompo Technical Desk",
+      "publishedAt": "Dec 08, 2026",
+      "updatedAt": "Dec 12, 2026",
+      "readTime": "6 min read",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Precision CNC machined turbine assembly inside industrial manufacturing facility",
+      "featured": true,
+      "relatedProductSlug": "brazed-plate-heat-exchanger-316l",
+      "sections": [
+        {
+          "id": "frame-stage-verification",
+          "heading": "1. Why Frame & Stage Verification Matters",
+          "paragraphs": [
+            "Gas turbine and high-speed rotating equipment operate under extreme thermal cycling, centrifugal load, and continuous vibration. Even within the same OEM turbine family, shroud clearances, fir-tree root profiles, and cooling geometries vary across frame upgrades and stages.",
+            "Before issuing a commercial quotation, procurement teams should share the OEM reference, turbine model, frame, stage, and any available engineering drawing so dimensional fitment can be confirmed."
+          ]
+        },
+        {
+          "id": "superalloy-grades",
+          "heading": "2. Nickel & Cobalt Superalloy Grades",
+          "paragraphs": [
+            "Hot-section nozzles, buckets, and shrouds are typically cast or machined from nickel-based or cobalt-based superalloys to retain creep strength at elevated firing temperatures. Heat treatment and protective coatings must match the operating profile of the unit."
+          ],
+          "image": "/images/turbine-2.webp",
+          "imageAlt": "Stainless and alloy thermal assembly component"
+        },
+        {
+          "id": "technical-checklist",
+          "heading": "3. Technical Quotation Checklist",
+          "paragraphs": [
+            "Including complete operational metadata with your RFQ avoids back-and-forth engineering clarifications and shortens lead times during scheduled plant outages."
+          ],
+          "bullets": [
+            "OEM Part Number (MPN) or internal plant drawing number",
+            "Turbine model, frame designation, and stage",
+            "Required quantity and target outage window",
+            "Required inspection or material documentation scope (EN 10204 3.1)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "slug": "structuring-multi-line-industrial-bom-for-faster-quotes",
+      "category": "Procurement",
+      "eyebrow": "PROCUREMENT WORKFLOW · BEST PRACTICES",
+      "title": "How to Structure a Multi-Line Industrial BOM for Faster Quotations",
+      "shortTitle": "Structuring Multi-Line BOMs",
+      "excerpt": "Essential MPNs, ratings, and quantity fields procurement teams should include when requesting bulk plant spares.",
+      "author": "Sourcing Operations Team",
+      "publishedAt": "Nov 29, 2026",
+      "updatedAt": "Dec 02, 2026",
+      "readTime": "5 min read",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Engineering quality control metrology lab and documentation monitors",
+      "relatedProductSlug": "spherical-roller-bearing-22216",
+      "sections": [
+        {
+          "id": "clean-bom-columns",
+          "heading": "1. Standardize Your RFQ Columns",
+          "paragraphs": [
+            "When sourcing 20 to 200 line items for an annual shutdown, inconsistent spreadsheets cause the biggest delays. Separating Manufacturer Name, Exact MPN, Quantity, and Preferred Incoterms into distinct columns lets sourcing engineers cross-verify inventory immediately."
+          ]
+        },
+        {
+          "id": "approved-equivalents",
+          "heading": "2. Flag Acceptable Equivalents Early",
+          "paragraphs": [
+            "Marking each line item as 'OEM Only' or 'Qualified Equivalent Permitted' helps our desk balance budget and lead time—especially when original factory lead times exceed your maintenance window."
+          ],
+          "bullets": [
+            "Include full manufacturer series code (not just short catalog nicknames)",
+            "Specify voltage, pressure class, or seal elastomer where variants exist",
+            "Note required delivery country and port/site terms (EXW, FOB, DDP)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "slug": "verifying-plc-firmware-and-io-compatibility",
+      "category": "Automation",
+      "eyebrow": "AUTOMATION ENGINEERING · FIELD GUIDE",
+      "title": "Verifying PLC Firmware & I/O Compatibility Before Panel Replacement",
+      "shortTitle": "PLC Firmware & I/O Verification",
+      "excerpt": "Avoiding commissioning delays by checking DC/DC/DC vs. AC/DC/Relay configurations and PROFINET revisions.",
+      "author": "Automation Controls Desk",
+      "publishedAt": "Nov 18, 2026",
+      "updatedAt": "Nov 21, 2026",
+      "readTime": "4 min read",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Open industrial PLC automation cabinet with DIN rail modules",
+      "relatedProductSlug": "simatic-s7-1200-cpu-1214c-plc",
+      "sections": [
+        {
+          "id": "power-io-variants",
+          "heading": "1. Match Supply & Output Topology",
+          "paragraphs": [
+            "Within compact PLC families such as the SIMATIC S7-1200, a single suffix change separates 24V DC transistor outputs (DC/DC/DC) from 120/230V AC supply relay modules (AC/DC/Relay). Swapping them in the field can damage connected field actuators or fail safety checks."
+          ]
+        },
+        {
+          "id": "firmware-check",
+          "heading": "2. Confirm Firmware & Engineering Tooling",
+          "paragraphs": [
+            "Always record the existing CPU firmware version (e.g. V4.5 vs. V4.6) and engineering software version before ordering drop-in spares so project downloads complete cleanly without hardware configuration rebuilds."
+          ],
+          "bullets": [
+            "Verify exact 16-character order number (e.g., 6ES7214-1AG40-0XB0)",
+            "Confirm PROFINET / Modbus TCP port count and expansion bus limits",
+            "Inspect terminal block keying before panel swap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "slug": "selecting-actuated-valve-assemblies-high-cycle-lines",
+      "category": "Maintenance",
+      "eyebrow": "FLOW CONTROL · MAINTENANCE GUIDE",
+      "title": "Selecting Actuated Valve Assemblies for High-Cycle Process Lines",
+      "shortTitle": "Actuated Valve Selection",
+      "excerpt": "Key pressure-temperature ratings, flange standards, and actuator torque margins to specify during turnaround planning.",
+      "author": "Fluid Systems Group",
+      "publishedAt": "Nov 10, 2026",
+      "updatedAt": "Nov 14, 2026",
+      "readTime": "5 min read",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Stainless steel flanged industrial ball valve",
+      "relatedProductSlug": "swagelok-flanged-316-ball-valve",
+      "sections": [
+        {
+          "id": "seat-and-body",
+          "heading": "1. Align Body Alloy and Seat Material to Media",
+          "paragraphs": [
+            "High-cycle isolation valves experience rapid seat wear when media temperature or particulate content exceeds standard PTFE limits. Specifying reinforced PTFE or PEEK seats alongside traceable 316L bodies significantly extends turnaround intervals."
+          ]
+        },
+        {
+          "id": "torque-safety-factor",
+          "heading": "2. Size Actuators With Clean Torque Margin",
+          "paragraphs": [
+            "Include at least a 25%–30% breakaway torque safety factor when pairing pneumatic or electric actuators to flanged ball valves operating under sticky or high-differential-pressure service."
+          ],
+          "bullets": [
+            "Confirm flange drilling standard (ANSI B16.5 Class 150/300 vs. DIN PN16/40)",
+            "Verify fail-safe spring-return position (Fail Open vs. Fail Closed)",
+            "Specify ISO 5211 mounting pad and NAMUR solenoid interface"
+          ]
+        }
+      ]
+    }
+  ]
+}

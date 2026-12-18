@@ -1,0 +1,116 @@
+{
+  "totalCategories": 11,
+  "totalProducts": 55670,
+  "categories": [
+    {
+      "id": "cat-aviation",
+      "slug": "aviation",
+      "title": "Aviation & Turbine Parts",
+      "description": "Aerospace fittings, turbine hardware, airframe components, and MS/NAS/AS standard aircraft spares.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Precision aviation and turbine machined assembly",
+      "featured": true,
+      "productCount": 5828
+    },
+    {
+      "id": "cat-hardware",
+      "slug": "hardware-and-fasteners",
+      "title": "Hardware & Fasteners",
+      "description": "Structural bolts, rivets, locknuts, standoffs, latches, and precision mechanical fasteners.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Industrial hardware and stainless steel fasteners",
+      "featured": false,
+      "productCount": 5237
+    },
+    {
+      "id": "cat-nsn",
+      "slug": "nsn",
+      "title": "NSN Components",
+      "description": "13-digit National Stock Number indexed spares cross-referenced to CAGE codes and OEM specifications.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "NSN verified industrial spares and inspection lab",
+      "featured": false,
+      "productCount": 5025
+    },
+    {
+      "id": "cat-electronic",
+      "slug": "electronic",
+      "title": "Electronic Components",
+      "description": "Semiconductors, passive resistors and capacitors, test instrumentation, power supplies, and board-level ICs.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Electronic components and diagnostic instrumentation",
+      "featured": true,
+      "productCount": 5007
+    },
+    {
+      "id": "cat-industrial",
+      "slug": "industrial",
+      "title": "Industrial Equipment",
+      "description": "Process valves, heat exchangers, roller bearings, HVAC controls, lighting, and plant automation hardware.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Industrial precision bearings, valves, and plant equipment",
+      "featured": true,
+      "productCount": 5004
+    },
+    {
+      "id": "cat-electromechanical",
+      "slug": "electromechanical",
+      "title": "Electromechanical",
+      "description": "Power contactors, relays, switches, terminals, wire management, and industrial enclosures.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Industrial electromechanical switchgear and control cabinet",
+      "featured": true,
+      "productCount": 5001
+    },
+    {
+      "id": "cat-it-hardware",
+      "slug": "it-hardware",
+      "title": "IT Hardware",
+      "description": "Enterprise networking interfaces, industrial terminals, storage drives, and data communication modules.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Industrial IT hardware and network interface modules",
+      "featured": false,
+      "productCount": 5000
+    },
+    {
+      "id": "cat-connector",
+      "slug": "connector",
+      "title": "Connectors",
+      "description": "Circular mil-spec connectors, backshells, RF/coaxial interfaces, and modular terminal blocks.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Industrial circular and coaxial connectors",
+      "featured": false,
+      "productCount": 5000
+    },
+    {
+      "id": "cat-computer-memory",
+      "slug": "computer-memory",
+      "title": "Computer Memory",
+      "description": "Dual-port SRAM, industrial flash modules, EEPROMs, and legacy embedded memory chips.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Industrial memory and embedded controller hardware",
+      "featured": false,
+      "productCount": 5000
+    },
+    {
+      "id": "cat-marine",
+      "slug": "marine",
+      "title": "Marine Equipment",
+      "description": "Corrosion-resistant anodes, marine propulsion spares, heat-transfer components, and deck hardware.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Marine stainless steel and thermal exchange components",
+      "featured": false,
+      "productCount": 5000
+    },
+    {
+      "id": "cat-military",
+      "slug": "military-vehicle-parts",
+      "title": "Military Vehicle Parts",
+      "description": "Heavy-duty drivetrain, chassis, sealing, and electrical spares built to defense specifications.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Heavy-duty military vehicle drivetrain and mechanical parts",
+      "featured": false,
+      "productCount": 4568
+    }
+  ]
+}

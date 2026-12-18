@@ -1,0 +1,168 @@
+{
+  "whoWeAre": {
+    "eyebrow": "Who We Are",
+    "heading": "Engineering-Led Industrial Sourcing Specialists",
+    "paragraphs": [
+      "AllCompo is an independent industrial procurement and technical sourcing partner serving power generation facilities, process plants, automation integrators, and EPC contractors worldwide.",
+      "Rather than operating as a generic parts broker, our sourcing specialists combine deep OEM catalog coverage across 55,670+ industrial and aviation components with rigorous pre-quote specification verification."
+    ],
+    "highlights": [
+      {
+        "title": "Independent Multi-OEM Access",
+        "description": "Direct procurement across 38+ global turbine, automation, valve, and instrumentation manufacturers."
+      },
+      {
+        "title": "Application Engineering Desk",
+        "description": "Technical specialists review drawings, frame numbers, and ratings before commercial quotes are issued."
+      },
+      {
+        "title": "Global Export & Outage Support",
+        "description": "Coordinated multi-SKU consolidation and export compliance for scheduled turnarounds and urgent AOG demands."
+      }
+    ]
+  },
+  "whatWeStandFor": [
+    {
+      "number": "01",
+      "title": "Specification Integrity",
+      "description": "Every part number, voltage class, flange standard, and alloy grade is validated against your technical requirement before quoting."
+    },
+    {
+      "number": "02",
+      "title": "Transparent Provenance",
+      "description": "We clearly distinguish factory-new OEM stock, traceable legacy spares, and engineering-approved equivalents with zero ambiguity."
+    },
+    {
+      "number": "03",
+      "title": "Schedule Accountability",
+      "description": "Realistic ex-works and landed delivery commitments so plant maintenance and shutdown timelines stay predictable."
+    },
+    {
+      "number": "04",
+      "title": "Documentation Rigor",
+      "description": "EN 10204 3.1 material test reports, RoHS/REACH declarations, and export inspection logs organized for seamless audit."
+    }
+  ],
+  "whyOperatorsChooseUs": [
+    {
+      "id": "op-1",
+      "title": "Rapid Outage & AOG Triage",
+      "description": "Urgent shutdown and line-down RFQs receive prioritized stock checks and expedited air-freight routing within hours."
+    },
+    {
+      "id": "op-2",
+      "title": "Single-Desk BOM Consolidation",
+      "description": "Consolidate Siemens, ABB, GE, Swagelok, and Honeywell spares under one formal commercial quote and shipment."
+    },
+    {
+      "id": "op-3",
+      "title": "Obsolete & Legacy Replacement",
+      "description": "Source verified NOS spares or engineering-approved successors for discontinued PLCs, relays, and rotating assemblies."
+    },
+    {
+      "id": "op-4",
+      "title": "NSN & CAGE Cross-Referencing",
+      "description": "Submit 13-digit National Stock Numbers or CAGE codes for accurate mapping to active OEM specifications."
+    },
+    {
+      "id": "op-5",
+      "title": "Pre-Shipment QA Verification",
+      "description": "Visual part-number checks, seal integrity inspection, and export-grade crating before goods leave the warehouse."
+    },
+    {
+      "id": "op-6",
+      "title": "Flexible Global Incoterms",
+      "description": "Shipments coordinated under EXW, FOB, CIF, or DDP terms tailored to your plant receiving and customs workflow."
+    }
+  ],
+  "results": [
+    {
+      "id": "res-1",
+      "value": "55,670+",
+      "label": "Catalogued OEM Parts",
+      "detail": "Flat, structured inventory spanning turbines, aviation, automation, electronics, and marine."
+    },
+    {
+      "id": "res-2",
+      "value": "< 24 hrs",
+      "label": "Technical RFQ Turnaround",
+      "detail": "Verified availability, condition, and commercial pricing returned rapidly for multi-line BOMs."
+    },
+    {
+      "id": "res-3",
+      "value": "99.4%",
+      "label": "First-Time Spec Fitment",
+      "detail": "Pre-quote engineering verification eliminates mismatched ratings and costly site returns."
+    },
+    {
+      "id": "res-4",
+      "value": "38+ OEMs",
+      "label": "Verified Brand Channels",
+      "detail": "Direct access to global turbine, rotating machinery, and process control manufacturers."
+    }
+  ],
+  "scopeItems": [
+    {
+      "id": "scope-1",
+      "icon": "coverage",
+      "title": "Product & Category Coverage",
+      "description": "Sourcing across gas turbine hot path spares, industrial automation PLCs, process valves, instrumentation, and electrical switchgear."
+    },
+    {
+      "id": "scope-2",
+      "icon": "verification",
+      "title": "Specification Verification",
+      "description": "Every quote specifies the MPN, rated electrical or pressure parameters, and material class so engineering teams can audit before approval."
+    },
+    {
+      "id": "scope-3",
+      "icon": "global",
+      "title": "Global Procurement Support",
+      "description": "Export-ready packaging and commercial documentation coordinated for international industrial sites and maintenance depots."
+    }
+  ],
+  "industriesServed": [
+    {
+      "id": "ind-1",
+      "title": "Power Generation",
+      "description": "Gas turbine spares, excitation controls, and plant instrumentation for utility and captive power stations."
+    },
+    {
+      "id": "ind-2",
+      "title": "Oil, Gas & Petrochemical",
+      "description": "High-pressure valves, actuators, flow transmitters, and hazardous-area electrical components."
+    },
+    {
+      "id": "ind-3",
+      "title": "Manufacturing & Automation",
+      "description": "PLCs, AC drives, servo motors, and panel switchgear for continuous production lines."
+    },
+    {
+      "id": "ind-4",
+      "title": "EPC & Plant Maintenance",
+      "description": "Multi-line bill of materials sourcing and outage spare kitting for engineering contractors."
+    }
+  ],
+  "processSteps": [
+    {
+      "stepTag": "01 / ENQUIRY",
+      "title": "Submit Your Requirement",
+      "description": "Send MPNs, drawings, or technical specifications."
+    },
+    {
+      "stepTag": "02 / REVIEW",
+      "title": "Technical Review",
+      "description": "Verify part compatibility, ratings, and quantities."
+    },
+    {
+      "stepTag": "03 / QUOTE",
+      "title": "Quotation & Confirmation",
+      "description": "Review formal pricing, lead time, and delivery scope."
+    },
+    {
+      "stepTag": "04 / DISPATCH",
+      "title": "Order Coordination",
+      "description": "Export packing, documentation, and shipment tracking."
+    }
+  ]
+}

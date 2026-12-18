@@ -1,0 +1,1 @@
+export { BrandsDirectoryClient } from "./BrandsDirectoryClient";
