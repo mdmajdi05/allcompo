@@ -34,7 +34,7 @@ export async function generateMetadata({
   }
 
   return buildMetadata({
-    title: `${post.title} | AllCompo Blog`,
+    title: `${post.shortTitle} | AllCompo Blog`,
     description: post.excerpt,
     path: `/blog/${post.slug}`,
     image: post.image,

@@ -42,7 +42,7 @@ export async function generateMetadata({
   }
 
   return buildMetadata({
-    title: `${resolved.product.title} (${resolved.product.mpn}) | AllCompo`,
+    title: `${resolved.product.title} | AllCompo`,
     description: resolved.product.shortDescription,
     path: `/products/${resolved.product.slug}`,
     image: resolved.product.image,

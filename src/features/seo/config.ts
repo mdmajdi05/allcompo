@@ -3,7 +3,7 @@ export const SITE_CONFIG = {
   shortName: "AllCompo",
   tagline: "Precision Industrial Components & Global Sourcing",
   description:
-    "Verified OEM spares, industrial automation, process valves, hydraulics, and engineering-led technical quotation support across 11 product categories and 55,670+ components.",
+    "Verified OEM spares, industrial automation, process valves, hydraulics, and engineering-led technical quotation support.",
   defaultOgImage: "/opengraph-image.png",
   logoPath: "/images/Logo.webp",
   email: "quotes@allcompo.com",

@@ -40,7 +40,6 @@ interface ProductCatalogueClientProps {
 }
 
 export function ProductCatalogueClient({
-  totalExtractedProducts,
   brands = [],
   activeBrand,
   initialQuery = "",
@@ -232,23 +231,68 @@ export function ProductCatalogueClient({
           </nav>
 
           {activeBrand ? (
-            <div className="mt-4 flex flex-wrap items-center gap-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#e2e8f0] bg-white p-2 shadow-2xs">
-                <Image
-                  src={activeBrand.logo}
-                  alt={`${activeBrand.name} logo`}
-                  width={36}
-                  height={36}
-                  className="h-full w-full object-contain"
-                />
-              </div>
-              <div>
-                <h1 className="text-2xl font-bold tracking-tight text-[#0f172a] sm:text-3xl">
-                  {activeBrand.name} Products &amp; Spares
-                </h1>
-                <p className="mt-1 max-w-3xl text-xs leading-6 text-[#475569]">
-                  {activeBrand.description} ({activeBrand.sector})
+            <div className="mt-4 flex flex-col justify-between gap-5 rounded-lg border border-[#e2e8f0] bg-white p-5 lg:flex-row lg:items-center">
+              <div className="min-w-0 flex-1">
+                <div className="flex items-center gap-3.5">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-2">
+                    <Image
+                      src={activeBrand.logo}
+                      alt={`${activeBrand.name} logo`}
+                      width={36}
+                      height={36}
+                      className="h-full w-full object-contain"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase">
+                      <span className="text-[#1d4ed8]">{activeBrand.sector}</span>
+                      <span className="text-[#cbd5e1]">·</span>
+                      <span className="text-[#64748b]">{activeBrand.origin}</span>
+                    </div>
+                    <h1 className="mt-0.5 text-xl font-bold tracking-tight text-[#0b2545] sm:text-2xl">
+                      {activeBrand.name} Products &amp; Spares
+                    </h1>
+                  </div>
+                </div>
+
+                <p className="mt-3 max-w-3xl text-xs leading-5 text-[#475569]">
+                  {activeBrand.description} Supplied on formal RFQ with CoC &amp; EN 10204 3.1
+                  traceability.
                 </p>
+
+                {activeBrand.productLines.length > 0 ? (
+                  <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                    <span className="mr-1 text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
+                      Lines:
+                    </span>
+                    {activeBrand.productLines.map((line) => (
+                      <span
+                        key={line}
+                        className="rounded border border-[#e2e8f0] bg-[#f8fafc] px-2 py-0.5 text-[11px] font-medium text-[#0b2545]"
+                      >
+                        {line}
+                      </span>
+                    ))}
+                  </div>
+                ) : null}
+              </div>
+
+              <div className="flex shrink-0 flex-wrap items-center gap-2.5 lg:flex-col lg:items-end">
+                <a
+                  href={buildQuoteMailtoHref({ brand: activeBrand.name })}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#1d4ed8] px-4 py-2.5 text-xs font-semibold tracking-wider text-white uppercase transition-colors hover:bg-[#1e40af]"
+                >
+                  <span>Request {activeBrand.name} Quote</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <Link
+                  href="/brands"
+                  className="inline-flex items-center justify-center rounded-md border border-[#cbd5e1] bg-white px-4 py-2 text-xs font-semibold text-[#0b2545] transition-colors hover:border-[#0b2545]"
+                >
+                  All Brands →
+                </Link>
               </div>
             </div>
           ) : (
@@ -257,9 +301,9 @@ export function ProductCatalogueClient({
                 Industrial Product Catalogue
               </h1>
               <p className="mt-2 max-w-3xl text-xs leading-6 text-[#475569]">
-                Search {totalExtractedProducts.toLocaleString()}+ OEM spare parts, automation
-                hardware, turbine components, and process instrumentation by part number, category,
-                or brand. All items are supplied on a formal quotation basis.
+                Search OEM spare parts, automation hardware, turbine components, and process
+                instrumentation by part number, category, or brand. All items are supplied on a
+                formal quotation basis.
               </p>
             </>
           )}
