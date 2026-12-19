@@ -559,8 +559,8 @@ export function collectSeoDetails(): SeoDetailsReport {
         "Routes crawlers from /sitemap-index to /sitemap.xml plus chunked product XML sitemaps.",
     },
     {
-      name: "llms.txt & llms-full.txt",
-      endpointOrSetting: "/llms.txt & /llms-full.txt",
+      name: "llms.txt",
+      endpointOrSetting: "/llms.txt",
       configured: true,
       valueSummary: "Enabled (text/plain; charset=utf-8)",
       details:

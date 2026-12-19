@@ -35,7 +35,6 @@ const MACHINE_INDEXES = [
   { label: "XML Sitemap Index (/sitemap-index)", href: "/sitemap-index" },
   { label: "Core XML Sitemap (/sitemap.xml)", href: "/sitemap.xml" },
   { label: "LLM Overview (/llms.txt)", href: "/llms.txt" },
-  { label: "LLM Extended Context (/llms-full.txt)", href: "/llms-full.txt" },
   { label: "Robots Policy (/robots.txt)", href: "/robots.txt" },
 ] as const;
 

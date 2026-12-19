@@ -55,8 +55,7 @@ export async function GET() {
         `- [${post.title}](${buildAbsoluteUrl(`/blog/${post.slug}`)}) (${post.category}): ${post.excerpt}`
     ),
     "",
-    "## Extended Context & Sitemaps",
-    `- [Full LLM Knowledge Base (llms-full.txt)](${buildAbsoluteUrl("/llms-full.txt")})`,
+    "## Sitemaps & Robots",
     `- [Sitemap Index](${buildAbsoluteUrl("/sitemap-index")})`,
     `- [Core XML Sitemap](${buildAbsoluteUrl("/sitemap.xml")})`,
     `- [Robots Policy](${buildAbsoluteUrl("/robots.txt")})`,
