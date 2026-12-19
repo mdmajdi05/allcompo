@@ -5,10 +5,12 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import type {
   SeoDetailsReport,
+  SeoPageSectionGroup,
   SeoPageType,
   SeoRouteRecord,
   SeoStatus,
 } from "../types";
+import { SectionSeoCard } from "./SectionSeoCard";
 
 const PAGE_TYPES: Array<"All" | SeoPageType> = [
   "All",
@@ -51,113 +53,208 @@ function StatusBadge({ status }: { status: SeoStatus }) {
   );
 }
 
-function ExpandableMetaDetails({ record }: { record: SeoRouteRecord }) {
+function resolvePageSectionGroup(
+  record: SeoRouteRecord,
+  pageSections: SeoPageSectionGroup[]
+): SeoPageSectionGroup | null {
+  const path = record.path;
+  let targetPageId: string | null = null;
+  if (path === "/") targetPageId = "home";
+  else if (path === "/about") targetPageId = "about";
+  else if (path === "/products") targetPageId = "products";
+  else if (path.startsWith("/products/")) targetPageId = "product-detail";
+  else if (path === "/categories") targetPageId = "categories";
+  else if (path.startsWith("/category/")) targetPageId = "category-detail";
+  else if (path === "/brands") targetPageId = "brands";
+  else if (path.startsWith("/brands/")) targetPageId = "brand-detail";
+  else if (path === "/blog") targetPageId = "blog";
+  else if (path.startsWith("/blog/")) targetPageId = "blog-detail";
+  else if (path === "/contact") targetPageId = "contact";
+  else if (path === "/html-sitemap") targetPageId = "html-sitemap";
+
+  if (!targetPageId) return null;
+  return pageSections.find((g) => g.pageId === targetPageId) ?? null;
+}
+
+function ExpandableMetaDetails({
+  record,
+  sectionGroup,
+}: {
+  record: SeoRouteRecord;
+  sectionGroup: SeoPageSectionGroup | null;
+}) {
+  const [selectedSection, setSelectedSection] = useState<string>("All");
+  const visibleSections = sectionGroup
+    ? selectedSection === "All"
+      ? sectionGroup.sections
+      : sectionGroup.sections.filter((s) => s.sectionName === selectedSection)
+    : [];
+
   return (
-    <div className="grid gap-4 bg-[#f8fafc] p-5 text-xs md:grid-cols-2">
-      <div className="space-y-3">
-        <div>
-          <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
-            Meta Title{" "}
-            {record.metaTitle ? (
-              <span className="font-mono text-[#1d4ed8]">({record.metaTitle.length} chars)</span>
-            ) : null}
-          </div>
-          <div className="mt-1 font-medium text-[#0b2545]">
-            {record.metaTitle ?? "Unavailable"}
-          </div>
-        </div>
-
-        <div>
-          <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
-            Meta Description{" "}
-            {record.metaDescription ? (
-              <span className="font-mono text-[#1d4ed8]">
-                ({record.metaDescription.length} chars)
-              </span>
-            ) : null}
-          </div>
-          <div className="mt-1 leading-5 text-[#334155]">
-            {record.metaDescription ?? "Unavailable"}
-          </div>
-        </div>
-
-        <div className="grid gap-3 sm:grid-cols-2">
+    <div className="space-y-5 bg-[#f8fafc] p-5 text-xs">
+      <div className="grid gap-4 md:grid-cols-2">
+        <div className="space-y-3">
           <div>
             <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
-              Canonical URL
+              Meta Title{" "}
+              {record.metaTitle ? (
+                <span className="font-mono text-[#1d4ed8]">({record.metaTitle.length} chars)</span>
+              ) : null}
             </div>
-            <div className="mt-1 break-all font-mono text-[11px] text-[#0b2545]">
-              {record.canonicalUrl ?? "Unavailable"}
+            <div className="mt-1 font-medium text-[#0b2545]">
+              {record.metaTitle ?? "Unavailable"}
             </div>
           </div>
 
           <div>
             <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
-              Meta Robots
+              Meta Description{" "}
+              {record.metaDescription ? (
+                <span className="font-mono text-[#1d4ed8]">
+                  ({record.metaDescription.length} chars)
+                </span>
+              ) : null}
             </div>
-            <div className="mt-1 font-mono text-[11px] font-semibold text-[#0b2545]">
-              {record.robots}
+            <div className="mt-1 leading-5 text-[#334155]">
+              {record.metaDescription ?? "Unavailable"}
             </div>
           </div>
+
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div>
+              <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
+                Canonical URL
+              </div>
+              <div className="mt-1 break-all font-mono text-[11px] text-[#0b2545]">
+                {record.canonicalUrl ?? "Unavailable"}
+              </div>
+            </div>
+
+            <div>
+              <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
+                Meta Robots
+              </div>
+              <div className="mt-1 font-mono text-[11px] font-semibold text-[#0b2545]">
+                {record.robots}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="space-y-3">
+          <div>
+            <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
+              Open Graph Title
+            </div>
+            <div className="mt-1 font-medium text-[#0b2545]">
+              {record.ogTitle ?? "Unavailable"}
+            </div>
+          </div>
+
+          <div>
+            <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
+              Open Graph Description
+            </div>
+            <div className="mt-1 leading-5 text-[#334155]">
+              {record.ogDescription ?? "Unavailable"}
+            </div>
+          </div>
+
+          <div>
+            <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
+              Open Graph Image
+            </div>
+            <div className="mt-1 break-all font-mono text-[11px] text-[#1d4ed8]">
+              {record.ogImage ?? "Unavailable"}
+            </div>
+          </div>
+
+          <div>
+            <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
+              JSON-LD Schemas ({record.schemas.length}) · Source: {record.source}
+            </div>
+            <div className="mt-1.5 flex flex-wrap gap-1.5">
+              {record.schemas.map((schema) => (
+                <span
+                  key={schema}
+                  className="rounded border border-[#bfdbfe] bg-[#eff6ff] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#1d4ed8]"
+                >
+                  {schema}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          {record.issues.length > 0 ? (
+            <div className="rounded-md border border-[#fde68a] bg-[#fffbeb] p-3">
+              <div className="text-[10px] font-bold tracking-wider text-[#b45309] uppercase">
+                Route Warnings
+              </div>
+              <ul className="mt-1 list-disc space-y-1 pl-4 text-[11px] text-[#92400e]">
+                {record.issues.map((issue) => (
+                  <li key={issue}>{issue}</li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
         </div>
       </div>
 
-      <div className="space-y-3">
-        <div>
-          <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
-            Open Graph Title
+      {/* Hierarchical Page -> Sections -> Individual SEO Details */}
+      <div className="border-t border-[#e2e8f0] pt-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
+              Page Sections Breakdown ({sectionGroup ? sectionGroup.totalSections : 0})
+            </div>
+            <p className="mt-0.5 text-[11px] text-[#475569]">
+              Expand any section below to inspect its SEO status, H1–H4 headings, internal/external
+              links, images &amp; alt text, keyword focus, and missing elements.
+            </p>
           </div>
-          <div className="mt-1 font-medium text-[#0b2545]">
-            {record.ogTitle ?? "Unavailable"}
-          </div>
-        </div>
-
-        <div>
-          <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
-            Open Graph Description
-          </div>
-          <div className="mt-1 leading-5 text-[#334155]">
-            {record.ogDescription ?? "Unavailable"}
-          </div>
-        </div>
-
-        <div>
-          <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
-            Open Graph Image
-          </div>
-          <div className="mt-1 break-all font-mono text-[11px] text-[#1d4ed8]">
-            {record.ogImage ?? "Unavailable"}
-          </div>
-        </div>
-
-        <div>
-          <div className="text-[10px] font-bold tracking-wider text-[#64748b] uppercase">
-            JSON-LD Schemas ({record.schemas.length}) · Source: {record.source}
-          </div>
-          <div className="mt-1.5 flex flex-wrap gap-1.5">
-            {record.schemas.map((schema) => (
-              <span
-                key={schema}
-                className="rounded border border-[#bfdbfe] bg-[#eff6ff] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#1d4ed8]"
+          {sectionGroup ? (
+            <div className="flex flex-wrap items-center gap-2">
+              <select
+                aria-label={`Filter sections for ${record.path}`}
+                value={selectedSection}
+                onChange={(e) => setSelectedSection(e.target.value)}
+                className="rounded border border-[#cbd5e1] bg-white px-2.5 py-1 text-[11px] font-medium text-[#0b2545] focus:border-[#1d4ed8] focus:outline-none"
               >
-                {schema}
+                <option value="All">All Sections ({sectionGroup.totalSections})</option>
+                {sectionGroup.sections.map((sec) => (
+                  <option key={sec.id} value={sec.sectionName}>
+                    {sec.sectionName}
+                  </option>
+                ))}
+              </select>
+              <span className="rounded border border-[#cbd5e1] bg-white px-2 py-0.5 font-mono text-[10px] text-[#0b2545]">
+                H1: {sectionGroup.totalH1} · H2: {sectionGroup.totalH2} · H3: {sectionGroup.totalH3} · P: {sectionGroup.totalP}
               </span>
+              <span className="rounded border border-[#cbd5e1] bg-white px-2 py-0.5 font-mono text-[10px] text-[#0b2545]">
+                In: {sectionGroup.totalInternalLinks} · Ex: {sectionGroup.totalExternalLinks} · Img:{" "}
+                {sectionGroup.totalImages}
+              </span>
+            </div>
+          ) : null}
+        </div>
+
+        {sectionGroup ? (
+          <div className="mt-3 space-y-2.5">
+            {visibleSections.map((sec) => (
+              <SectionSeoCard
+                key={sec.id}
+                section={sec}
+                collapsible
+                defaultOpen={selectedSection !== "All"}
+                showPageBadge={false}
+              />
             ))}
           </div>
-        </div>
-
-        {record.issues.length > 0 ? (
-          <div className="rounded-md border border-[#fde68a] bg-[#fffbeb] p-3">
-            <div className="text-[10px] font-bold tracking-wider text-[#b45309] uppercase">
-              Route Warnings
-            </div>
-            <ul className="mt-1 list-disc space-y-1 pl-4 text-[11px] text-[#92400e]">
-              {record.issues.map((issue) => (
-                <li key={issue}>{issue}</li>
-              ))}
-            </ul>
-          </div>
-        ) : null}
+        ) : (
+          <p className="mt-2 rounded border border-[#e2e8f0] bg-white px-3 py-2 text-[11px] text-[#64748b]">
+            N/A — System or utility route without content sections.
+          </p>
+        )}
       </div>
     </div>
   );
@@ -325,11 +422,10 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
                 Missing Title / Desc
               </div>
               <div
-                className={`mt-2 text-2xl font-bold ${
-                  report.overview.missingTitlesOrDescriptions > 0
-                    ? "text-[#b45309]"
-                    : "text-[#15803d]"
-                }`}
+                className={`mt-2 text-2xl font-bold ${report.overview.missingTitlesOrDescriptions > 0
+                  ? "text-[#b45309]"
+                  : "text-[#15803d]"
+                  }`}
               >
                 {report.overview.missingTitlesOrDescriptions}
               </div>
@@ -474,10 +570,12 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
                   ) : (
                     filteredRecords.map((record) => {
                       const isExpanded = expandedIds.includes(record.id);
+                      const sectionGroup = resolvePageSectionGroup(record, report.pageSections);
                       return (
                         <FragmentRow
                           key={record.id}
                           record={record}
+                          sectionGroup={sectionGroup}
                           isExpanded={isExpanded}
                           onToggle={() => toggleRow(record.id)}
                         />
@@ -498,7 +596,7 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
           </p>
         </section>
 
-        {/* 4. Schema Details */}
+        {/* 3. Schema Details */}
         <section id="seo-schemas" aria-labelledby="schemas-heading">
           <h2 id="schemas-heading" className="text-lg font-bold text-[#0b2545]">
             3. JSON-LD Schema Details
@@ -538,7 +636,7 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
           </div>
         </section>
 
-        {/* 5. Technical SEO */}
+        {/* 4. Technical SEO */}
         <section id="seo-technical" aria-labelledby="technical-heading">
           <h2 id="technical-heading" className="text-lg font-bold text-[#0b2545]">
             4. Technical SEO Configuration
@@ -554,11 +652,10 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
                   <div className="flex items-center justify-between gap-2">
                     <h3 className="text-sm font-bold text-[#0b2545]">{item.name}</h3>
                     <span
-                      className={`rounded px-2 py-0.5 text-[10px] font-bold uppercase ${
-                        item.configured
-                          ? "border border-[#bbf7d0] bg-[#f0fdf4] text-[#15803d]"
-                          : "border border-[#fde68a] bg-[#fffbeb] text-[#b45309]"
-                      }`}
+                      className={`rounded px-2 py-0.5 text-[10px] font-bold uppercase ${item.configured
+                        ? "border border-[#bbf7d0] bg-[#f0fdf4] text-[#15803d]"
+                        : "border border-[#fde68a] bg-[#fffbeb] text-[#b45309]"
+                        }`}
                     >
                       {item.configured ? "Active" : "Missing"}
                     </span>
@@ -577,7 +674,7 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
           </div>
         </section>
 
-        {/* 6. SEO Issues */}
+        {/* 5. SEO Issues */}
         <section id="seo-issues" aria-labelledby="issues-heading">
           <h2 id="issues-heading" className="text-lg font-bold text-[#0b2545]">
             5. SEO Issues &amp; Warnings ({report.issues.length})
@@ -596,11 +693,10 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
                 >
                   <div className="flex items-start gap-3">
                     <span
-                      className={`mt-0.5 shrink-0 rounded px-2 py-0.5 text-[10px] font-bold uppercase ${
-                        issue.severity === "warning"
-                          ? "border border-[#fde68a] bg-[#fffbeb] text-[#b45309]"
-                          : "border border-[#bfdbfe] bg-[#eff6ff] text-[#1d4ed8]"
-                      }`}
+                      className={`mt-0.5 shrink-0 rounded px-2 py-0.5 text-[10px] font-bold uppercase ${issue.severity === "warning"
+                        ? "border border-[#fde68a] bg-[#fffbeb] text-[#b45309]"
+                        : "border border-[#bfdbfe] bg-[#eff6ff] text-[#1d4ed8]"
+                        }`}
                     >
                       {issue.severity}
                     </span>
@@ -626,10 +722,12 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
 
 function FragmentRow({
   record,
+  sectionGroup,
   isExpanded,
   onToggle,
 }: {
   record: SeoRouteRecord;
+  sectionGroup: SeoPageSectionGroup | null;
   isExpanded: boolean;
   onToggle: () => void;
 }) {
@@ -669,7 +767,7 @@ function FragmentRow({
       {isExpanded ? (
         <tr>
           <td colSpan={6} className="border-t border-[#e2e8f0] p-0">
-            <ExpandableMetaDetails record={record} />
+            <ExpandableMetaDetails record={record} sectionGroup={sectionGroup} />
           </td>
         </tr>
       ) : null}

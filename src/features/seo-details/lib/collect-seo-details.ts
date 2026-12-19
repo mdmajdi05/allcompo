@@ -10,6 +10,7 @@ import {
 import categoriesData from "@/data/categories.json";
 import productsManifest from "@/data/products/manifest.json";
 import { SITE_CONFIG, buildAbsoluteUrl, buildMetadata, getSiteUrl } from "@/features/seo";
+import { collectPageSectionDetails } from "./collect-section-seo";
 import type {
   SeoDetailsReport,
   SeoIssueItem,
@@ -619,6 +620,7 @@ export function collectSeoDetails(): SeoDetailsReport {
       totalWarnings: issues.filter((i) => i.severity === "warning").length,
     },
     records,
+    pageSections: collectPageSectionDetails(),
     schemas: schemaMap,
     technical,
     issues,

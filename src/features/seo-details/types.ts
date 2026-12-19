@@ -10,6 +10,63 @@ export type SeoPageType =
 
 export type SeoStatus = "Healthy" | "Warning" | "NoIndex";
 
+export type SeoImportance = "Important" | "N/A";
+export type SectionOptimizationStatus = "Optimized" | "Needs Attention" | "N/A";
+
+export interface SeoLinkItem {
+  label: string;
+  href: string;
+  kind: "internal" | "external";
+}
+
+export interface SeoImageItem {
+  src: string;
+  alt: string | null;
+  priority?: boolean;
+}
+
+export interface SeoSectionAnalysis {
+  id: string;
+  pageId: string;
+  pagePath: string;
+  pageLabel: string;
+  pageType: SeoPageType;
+  sectionName: string;
+  componentName: string;
+  seoImportance: SeoImportance;
+  optimizationStatus: SectionOptimizationStatus;
+  seoNote: string;
+  contentSummary: string;
+  targetKeywords: string[];
+  h1: string[];
+  h2: string[];
+  h3: string[];
+  h4: string[];
+  p: string[];
+  internalLinks: SeoLinkItem[];
+  externalLinks: SeoLinkItem[];
+  images: SeoImageItem[];
+  missingElements: string[];
+}
+
+export interface SeoPageSectionGroup {
+  pageId: string;
+  pagePath: string;
+  pageLabel: string;
+  pageType: SeoPageType;
+  totalSections: number;
+  importantSections: number;
+  totalH1: number;
+  totalH2: number;
+  totalH3: number;
+  totalH4: number;
+  totalP: number;
+  totalInternalLinks: number;
+  totalExternalLinks: number;
+  totalImages: number;
+  sections: SeoSectionAnalysis[];
+}
+
 export interface SeoRouteRecord {
   id: string;
   path: string;
@@ -68,6 +125,7 @@ export interface SeoDetailsReport {
   generatedForSiteUrl: string;
   overview: SeoOverviewMetrics;
   records: SeoRouteRecord[];
+  pageSections: SeoPageSectionGroup[];
   schemas: SeoSchemaUsageItem[];
   technical: SeoTechnicalItem[];
   issues: SeoIssueItem[];
