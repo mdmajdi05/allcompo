@@ -66,15 +66,26 @@ const BRAND_ALIASES: Record<string, string[]> = {
   "atlas-copco": ["atlas copco"],
 };
 
+const cachedSlugs = new Map<string, string>();
+const cachedMfrMatches = new Map<string, boolean>();
+
 let cachedProducts: RawProductItem[] | null = null;
 let cachedUnifiedProducts: UnifiedProductItem[] | null = null;
+let cachedByCategory: Map<string, UnifiedProductItem[]> | null = null;
+let cachedBrandsWithCounts: BrandWithCount[] | null = null;
 let cachedProductBySlug: Map<string, RawProductItem> | null = null;
 
 export function toSlug(value: string): string {
-  return value
+  const existing = cachedSlugs.get(value);
+  if (existing !== undefined) return existing;
+  const computed = value
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
+  if (cachedSlugs.size < 10000) {
+    cachedSlugs.set(value, computed);
+  }
+  return computed;
 }
 
 function readChunkItems<T>(relFile: string): T[] {
@@ -119,66 +130,79 @@ export function matchesManufacturer(
   brandFilter: string
 ): boolean {
   if (!productMfr) return false;
+  const cacheKey = `${productMfr}\0${brandFilter}`;
+  const cached = cachedMfrMatches.get(cacheKey);
+  if (cached !== undefined) return cached;
+
   const mfrLower = productMfr.toLowerCase();
   const filterSlug = toSlug(brandFilter);
 
+  let matched = false;
   if (filterSlug === "ge") {
-    if (mfrLower.includes("fanuc")) return false;
-    return (
-      mfrLower === "ge" ||
-      mfrLower.includes("general electric") ||
-      mfrLower.startsWith("ge ")
-    );
+    matched =
+      !mfrLower.includes("fanuc") &&
+      (mfrLower === "ge" ||
+        mfrLower.includes("general electric") ||
+        mfrLower.startsWith("ge "));
+  } else {
+    const aliases = BRAND_ALIASES[filterSlug];
+    if (aliases) {
+      matched = aliases.some((a) => mfrLower.includes(a));
+    } else {
+      const filterLower = brandFilter.trim().toLowerCase();
+      matched = mfrLower.includes(filterLower) || toSlug(mfrLower).includes(filterSlug);
+    }
   }
 
-  const aliases = BRAND_ALIASES[filterSlug];
-  if (aliases) {
-    return aliases.some((a) => mfrLower.includes(a));
+  if (cachedMfrMatches.size < 20000) {
+    cachedMfrMatches.set(cacheKey, matched);
   }
-
-  const filterLower = brandFilter.trim().toLowerCase();
-  return mfrLower.includes(filterLower) || toSlug(mfrLower).includes(filterSlug);
+  return matched;
 }
 
 export function getBrandsWithLiveCounts(): BrandWithCount[] {
+  if (cachedBrandsWithCounts) return cachedBrandsWithCounts;
+
   const products = getAllExtractedProducts();
+  const mfrTally = new Map<string, number>();
+  for (const p of products) {
+    if (!p.manufacturer) continue;
+    mfrTally.set(p.manufacturer, (mfrTally.get(p.manufacturer) ?? 0) + 1);
+  }
 
-  return BRAND_DIRECTORY.map((brand) => {
-    const catalogMatches = CATALOG_PRODUCTS.filter((p) =>
-      matchesManufacturer(p.manufacturer, brand.name)
-    ).length;
+  const counts = new Array<number>(BRAND_DIRECTORY.length).fill(0);
 
-    const extractedMatches =
-      brand.slug === "various"
-        ? 0
-        : products.filter((p) => matchesManufacturer(p.manufacturer, brand.name)).length;
+  for (let i = 0; i < BRAND_DIRECTORY.length; i++) {
+    const brand = BRAND_DIRECTORY[i];
+    for (const p of CATALOG_PRODUCTS) {
+      if (matchesManufacturer(p.manufacturer, brand.name)) {
+        counts[i]++;
+      }
+    }
+    if (brand.slug !== "various") {
+      for (const [mfrName, mfrCount] of mfrTally.entries()) {
+        if (matchesManufacturer(mfrName, brand.name)) {
+          counts[i] += mfrCount;
+        }
+      }
+    }
+  }
 
-    const liveProductCount = catalogMatches + extractedMatches;
-    return {
-      ...brand,
-      liveProductCount,
-      inCatalog: liveProductCount > 0,
-    };
-  });
+  cachedBrandsWithCounts = BRAND_DIRECTORY.map((brand, i) => ({
+    ...brand,
+    liveProductCount: counts[i],
+    inCatalog: counts[i] > 0,
+  }));
+
+  return cachedBrandsWithCounts;
 }
 
 export function getHomeDataSnapshot(): HomeDataSnapshot {
-  const prodChunk1 = readChunkItems<RawProductItem>("products/product-chunk-1.json");
-  const prodChunk2 = readChunkItems<RawProductItem>("products/product-chunk-2.json");
-  const prodChunk3 = readChunkItems<RawProductItem>("products/product-chunk-3.json");
-
-  const sampleProducts = [
-    ...prodChunk1.filter((p) => p.categorySlug === "aviation").slice(0, 3),
-    ...prodChunk1.filter((p) => p.categorySlug === "industrial").slice(0, 3),
-    ...prodChunk2.filter((p) => p.categorySlug === "electromechanical").slice(0, 3),
-    ...prodChunk3.filter((p) => p.categorySlug === "electronic").slice(0, 3),
-  ].slice(0, 12);
-
   return {
     totalCategories: categoriesData.totalCategories,
     totalProducts: categoriesData.totalProducts,
     categories: CATALOG_CATEGORIES,
-    sampleProducts,
+    sampleProducts: [],
   };
 }
 
@@ -229,6 +253,21 @@ export function getAllUnifiedProducts(): UnifiedProductItem[] {
   return cachedUnifiedProducts;
 }
 
+function getUnifiedByCategoryMap(): Map<string, UnifiedProductItem[]> {
+  if (cachedByCategory) return cachedByCategory;
+  const map = new Map<string, UnifiedProductItem[]>();
+  for (const item of getAllUnifiedProducts()) {
+    const list = map.get(item.categorySlug);
+    if (list) {
+      list.push(item);
+    } else {
+      map.set(item.categorySlug, [item]);
+    }
+  }
+  cachedByCategory = map;
+  return map;
+}
+
 export function queryProducts({
   q = "",
   categorySlug = "",
@@ -246,7 +285,6 @@ export function queryProducts({
   page?: number;
   pageSize?: number;
 }) {
-  const all = getAllUnifiedProducts();
   const query = q.trim().toLowerCase();
   const normCats = (Array.isArray(categorySlug) ? categorySlug : [categorySlug])
     .map((c) => toSlug(c))
@@ -258,7 +296,15 @@ export function queryProducts({
     .map((a) => a.trim())
     .filter(Boolean);
 
-  const filtered = all.filter((item) => {
+  const byCat = getUnifiedByCategoryMap();
+  const sourcePool =
+    normCats.length === 1
+      ? (byCat.get(normCats[0]) ?? [])
+      : normCats.length > 1
+        ? normCats.flatMap((slug) => byCat.get(slug) ?? [])
+        : getAllUnifiedProducts();
+
+  const filtered = sourcePool.filter((item) => {
     if (normCats.length > 0 && !normCats.includes(item.categorySlug)) {
       return false;
     }
@@ -337,7 +383,7 @@ export function getTopBrandsForCategory(
   limit = 8
 ): Array<{ name: string; slug: string; count: number }> {
   const normSlug = toSlug(categorySlug);
-  const categoryItems = getAllUnifiedProducts().filter((p) => p.categorySlug === normSlug);
+  const categoryItems = getUnifiedByCategoryMap().get(normSlug) ?? [];
   if (categoryItems.length === 0) return [];
 
   const counts: Array<{ name: string; slug: string; count: number }> = [];
