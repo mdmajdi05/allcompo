@@ -11,6 +11,7 @@ import categoriesData from "@/data/categories.json";
 import productsManifest from "@/data/products/manifest.json";
 import { SITE_CONFIG, buildAbsoluteUrl, buildMetadata, getSiteUrl } from "@/features/seo";
 import { collectPageSectionDetails } from "./collect-section-seo";
+import { collectKeywordAudits } from "./collect-keywords-seo";
 import type {
   SeoDetailsReport,
   SeoIssueItem,
@@ -213,8 +214,7 @@ export function collectSeoDetails(): SeoDetailsReport {
       source: "src/app/products/page.tsx",
       metadata: buildMetadata({
         title: "Products Catalogue | AllCompo Industrial Sourcing",
-        description:
-          "Browse and filter 55,670+ OEM spare parts, automation hardware, turbine components, and process instrumentation across 11 flat product categories.",
+        description: `Browse and filter ${categoriesData.totalProducts.toLocaleString()}+ OEM spare parts, automation hardware, turbine components, and process instrumentation across ${categoriesData.totalCategories} flat product categories.`,
         path: "/products",
         image: "/images/product-box.webp",
       }),
@@ -254,8 +254,7 @@ export function collectSeoDetails(): SeoDetailsReport {
       source: "src/app/categories/page.tsx",
       metadata: buildMetadata({
         title: "Categories | AllCompo Industrial Sourcing",
-        description:
-          "Browse 11 flat product categories covering 55,670 industrial, automation, electronic, aviation, and marine components.",
+        description: `Browse ${categoriesData.totalCategories} flat product categories covering ${categoriesData.totalProducts.toLocaleString()} industrial, automation, electronic, aviation, and marine components.`,
         path: "/categories",
         image: "/images/turbine-4.webp",
       }),
@@ -295,8 +294,7 @@ export function collectSeoDetails(): SeoDetailsReport {
       source: "src/app/brands/page.tsx",
       metadata: buildMetadata({
         title: "OEM Brands Directory | AllCompo Industrial Sourcing",
-        description:
-          "Explore 38 supported industrial OEM manufacturers for turbine components, automation hardware, valves, and instrumentation.",
+        description: `Explore ${BRAND_DIRECTORY.length} supported industrial OEM manufacturers for turbine components, automation hardware, valves, and instrumentation.`,
         path: "/brands",
       }),
       schemas: [
@@ -548,8 +546,7 @@ export function collectSeoDetails(): SeoDetailsReport {
       endpointOrSetting: "/sitemap.xml (src/app/sitemap.ts)",
       configured: true,
       valueSummary: `${coreSitemapEntries.length} core URLs`,
-      details:
-        "Includes static routes, 11 categories, 38 brands, 5 blog guides, and 6 featured product pages.",
+      details: `Includes static routes, ${CATALOG_CATEGORIES.length} categories, ${BRAND_DIRECTORY.length} brands, ${BLOG_POSTS.length} blog guides, and ${CATALOG_PRODUCTS.length} featured product pages.`,
     },
     {
       name: "sitemap-index & Chunked Product Sitemaps",
@@ -607,6 +604,9 @@ export function collectSeoDetails(): SeoDetailsReport {
     (r) => !r.metaTitle || !r.metaDescription
   ).length;
 
+  const pageSections = collectPageSectionDetails();
+  const keywords = collectKeywordAudits(records, pageSections);
+
   return {
     generatedForSiteUrl: siteUrl,
     overview: {
@@ -620,9 +620,10 @@ export function collectSeoDetails(): SeoDetailsReport {
       totalWarnings: issues.filter((i) => i.severity === "warning").length,
     },
     records,
-    pageSections: collectPageSectionDetails(),
+    pageSections,
     schemas: schemaMap,
     technical,
     issues,
+    keywords,
   };
 }

@@ -12,6 +12,27 @@ export type SeoStatus = "Healthy" | "Warning" | "NoIndex";
 
 export type SeoImportance = "Important" | "N/A";
 export type SectionOptimizationStatus = "Optimized" | "Needs Attention" | "N/A";
+export type SeoKeywordIntent =
+  | "commercial"
+  | "transactional"
+  | "informational"
+  | "navigational";
+export type SeoKeywordPriority = "high" | "medium" | "low";
+
+export interface SeoKeywordAuditItem {
+  id: string;
+  keyword: string;
+  intent: SeoKeywordIntent;
+  priority: SeoKeywordPriority;
+  targetPage: string;
+  inTitle: boolean;
+  inDescription: boolean;
+  inH1: boolean;
+  inOpening100Words: boolean;
+  inUrlSlug: boolean;
+  uses: number;
+  densityPercent: number;
+}
 
 export interface SeoLinkItem {
   label: string;
@@ -129,4 +150,5 @@ export interface SeoDetailsReport {
   schemas: SeoSchemaUsageItem[];
   technical: SeoTechnicalItem[];
   issues: SeoIssueItem[];
+  keywords: SeoKeywordAuditItem[];
 }

@@ -106,8 +106,7 @@ export function getCategoriesDirectoryAeoFaqs(
     {
       id: "cats-dir-crossref",
       question: "Can AllCompo match NSN, CAGE codes, and cross-category equivalents?",
-      answer:
-        "Yes. Our application engineers map 13-digit National Stock Numbers (NSN), military standard prefixes (MS/NAS/AS), and OEM part numbers across all 11 categories before issuing formal quotations.",
+      answer: `Yes. Our application engineers map 13-digit National Stock Numbers (NSN), military standard prefixes (MS/NAS/AS), and OEM part numbers across all ${categoryCount} categories before issuing formal quotations.`,
     },
     {
       id: "cats-dir-turnaround",
@@ -119,12 +118,20 @@ export function getCategoriesDirectoryAeoFaqs(
 }
 
 /** AEO FAQs for the /products full catalogue page. */
-export function getProductsCatalogueAeoFaqs(productCount: number): FaqItem[] {
+export function getProductsCatalogueAeoFaqs(
+  productCount: number,
+  categoryCount = 0,
+  brandCount = 0
+): FaqItem[] {
+  const taxonomyText =
+    categoryCount > 0 && brandCount > 0
+      ? `any of the ${categoryCount} product categories, or ${brandCount} OEM brands`
+      : "product category or OEM brand";
   return [
     {
       id: "prods-cat-search",
       question: "How do I search and filter components in the AllCompo product catalogue?",
-      answer: `You can filter all ${productCount.toLocaleString()}+ components by Manufacturer Part Number (MPN), National Stock Number (NSN), any of the 11 product categories, or 38+ OEM brands, and toggle between Cards and Table views.`,
+      answer: `You can filter all ${productCount.toLocaleString()}+ components by Manufacturer Part Number (MPN), National Stock Number (NSN), ${taxonomyText}, and toggle between Cards and Table views.`,
     },
     {
       id: "prods-cat-rfq",

@@ -15,10 +15,11 @@ import {
   getCategoriesDirectoryAeoFaqs,
 } from "@/features/seo";
 
+const categoriesDescription = `Browse ${categoriesData.totalCategories} flat product categories covering ${categoriesData.totalProducts.toLocaleString()} industrial, automation, electronic, aviation, and marine components.`;
+
 export const metadata: Metadata = buildMetadata({
   title: "Categories | AllCompo Industrial Sourcing",
-  description:
-    "Browse 11 flat product categories covering 55,670 industrial, automation, electronic, aviation, and marine components.",
+  description: categoriesDescription,
   path: "/categories",
   image: "/images/turbine-4.webp",
 });
@@ -35,8 +36,7 @@ export default function CategoriesPage() {
         data={[
           buildCollectionPageSchema({
             title: "Product Categories | AllCompo Industrial Sourcing",
-            description:
-              "Browse 11 flat product categories covering 55,670 industrial, automation, electronic, aviation, and marine components.",
+            description: categoriesDescription,
             path: "/categories",
             items: CATALOG_CATEGORIES.map((c) => ({
               name: c.title,

@@ -15,6 +15,7 @@ import type {
   NavLink,
   ProcessStepItem,
   ProductCategoryItem,
+  SiteCategoryItem,
   TestimonialItem,
   TrustedPartnerItem,
 } from "@/types";
@@ -24,6 +25,7 @@ import brandsData from "./brands.json";
 import catalogData from "./catalog.json";
 import categoriesData from "./categories.json";
 import homeData from "./home.json";
+import siteCategoriesData from "./site-categories.json";
 
 export const SITE_NAV_LINKS = homeData.navLinks as NavLink[];
 export const SEARCH_FILTER_TABS = homeData.searchFilterTabs as readonly string[];
@@ -51,6 +53,7 @@ export const BLOG_CATEGORIES = blogData.categories;
 export const BLOG_POSTS = blogData.posts as BlogPostItem[];
 
 export const CATALOG_CATEGORIES = categoriesData.categories as ProductCategoryItem[];
+export const SITE_CATEGORIES = siteCategoriesData as SiteCategoryItem[];
 export const MAJOR_CATEGORIES = CATALOG_CATEGORIES.filter((c) => c.featured);
 export const FEATURED_MANUFACTURERS =
   catalogData.featuredManufacturers as ManufacturerItem[];

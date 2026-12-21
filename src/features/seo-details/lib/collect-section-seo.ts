@@ -13,6 +13,7 @@ import {
   HOW_IT_WORKS_STEPS,
   WHY_CHOOSE_US_PILLARS,
 } from "@/data";
+import categoriesData from "@/data/categories.json";
 import { getBrandsWithLiveCounts } from "@/data/catalog-feed";
 import type {
   SectionOptimizationStatus,
@@ -221,7 +222,7 @@ export function collectPageSectionDetails(): SeoPageSectionGroup[] {
       sectionName: "Categories Section",
       componentName: "CategoriesSection.tsx",
       seoImportance: "Important",
-      seoNote: "Primary internal-linking hub to all 11 flat category landing pages with category images.",
+      seoNote: `Primary internal-linking hub to all ${CATALOG_CATEGORIES.length} flat category landing pages with category images.`,
       contentSummary:
         "Showcases core flat product categories (Aviation, Hardware, NSN, Electronic, Industrial, Electromechanical, etc.).",
       targetKeywords: ["industrial categories", "turbine parts", "connectors", "NSN components"],
@@ -436,7 +437,7 @@ export function collectPageSectionDetails(): SeoPageSectionGroup[] {
       sectionName: "Catalogue Header & Filter Sidebar",
       componentName: "ProductCatalogueClient.tsx",
       seoImportance: "Important",
-      seoNote: "Primary H1 for the 55,664-MPN catalogue plus category/brand filter hierarchy.",
+      seoNote: `Primary H1 for the ${categoriesData.totalProducts.toLocaleString()}-MPN catalogue plus category/brand filter hierarchy.`,
       contentSummary:
         "Searchable MPN/NSN filter sidebar with category pills, brand filters, and cards/table toggle.",
       targetKeywords: ["industrial components catalogue", "MPN search", "NSN parts", "OEM spares"],
@@ -548,7 +549,7 @@ export function collectPageSectionDetails(): SeoPageSectionGroup[] {
         sectionName: "Categories Hero & Flat Category Grid",
         componentName: "CategoriesHeroAndGrid.tsx",
         seoImportance: "Important",
-        seoNote: "Main category hub H1, category thumbnails, and direct links to all 11 flat category routes.",
+        seoNote: `Main category hub H1, category thumbnails, and direct links to all ${CATALOG_CATEGORIES.length} flat category routes.`,
         contentSummary:
           "Flat 11-category taxonomy with no nested levels, linking directly to each category landing page.",
         targetKeywords: ["industrial categories", "aviation parts", "electromechanical", "connectors"],
@@ -646,7 +647,7 @@ export function collectPageSectionDetails(): SeoPageSectionGroup[] {
       sectionName: "Brands Directory Hero & Sector Filter",
       componentName: "BrandsDirectoryClient.tsx",
       seoImportance: "Important",
-      seoNote: "Main OEM directory H1, brand logos, and links to all 38 manufacturer pages.",
+      seoNote: `Main OEM directory H1, brand logos, and links to all ${BRAND_DIRECTORY.length} manufacturer pages.`,
       contentSummary: "Searchable directory of supported OEM brands with direct links to brand catalogues.",
       targetKeywords: ["OEM brands", "industrial manufacturers", "ABB", "GE", "Swagelok"],
       h1: ["OEM Brands & Supported Manufacturers"],

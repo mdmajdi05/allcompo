@@ -88,7 +88,11 @@ async function BrandProductsContent({
       />
       <ProductCatalogueClient
         totalExtractedProducts={categoriesData.totalProducts}
-        brands={brands}
+        brands={brands.map(({ name, slug, liveProductCount }) => ({
+          name,
+          slug,
+          liveProductCount,
+        }))}
         activeBrand={activeBrand}
         initialFeedItems={initialFeed.items}
         initialFeedTotal={initialFeed.total}

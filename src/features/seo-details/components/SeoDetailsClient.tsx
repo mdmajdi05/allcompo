@@ -11,6 +11,7 @@ import type {
   SeoStatus,
 } from "../types";
 import { SectionSeoCard } from "./SectionSeoCard";
+import { exportSeoDetailsToExcel } from "../lib/export-seo-excel";
 
 const PAGE_TYPES: Array<"All" | SeoPageType> = [
   "All",
@@ -267,6 +268,7 @@ interface SeoDetailsClientProps {
 export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
   const router = useRouter();
   const [locking, setLocking] = useState(false);
+  const [exporting, setExporting] = useState(false);
 
   async function handleLock() {
     setLocking(true);
@@ -276,10 +278,44 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
       router.refresh();
     }
   }
+
+  function handleExportExcel() {
+    setExporting(true);
+    try {
+      exportSeoDetailsToExcel(report);
+    } finally {
+      setExporting(false);
+    }
+  }
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedType, setSelectedType] = useState<"All" | SeoPageType>("All");
   const [selectedStatus, setSelectedStatus] = useState<"All" | SeoStatus>("All");
   const [expandedIds, setExpandedIds] = useState<string[]>([report.records[0]?.id ?? "home"]);
+  const [keywordSearch, setKeywordSearch] = useState("");
+  const [keywordIntent, setKeywordIntent] = useState<string>("All");
+  const [keywordPriority, setKeywordPriority] = useState<string>("All");
+  const [keywordPage, setKeywordPage] = useState(1);
+  const [keywordsPerPage, setKeywordsPerPage] = useState(25);
+
+  const filteredKeywords = useMemo(() => {
+    const q = keywordSearch.trim().toLowerCase();
+    return report.keywords.filter((kw) => {
+      if (keywordIntent !== "All" && kw.intent !== keywordIntent) return false;
+      if (keywordPriority !== "All" && kw.priority !== keywordPriority) return false;
+      if (!q) return true;
+      return (
+        kw.keyword.toLowerCase().includes(q) || kw.targetPage.toLowerCase().includes(q)
+      );
+    });
+  }, [report.keywords, keywordSearch, keywordIntent, keywordPriority]);
+
+  const totalKeywordPages = Math.max(1, Math.ceil(filteredKeywords.length / keywordsPerPage));
+  const safeKeywordPage = Math.min(keywordPage, totalKeywordPages);
+  const keywordStartIdx = (safeKeywordPage - 1) * keywordsPerPage;
+  const visibleKeywords = filteredKeywords.slice(
+    keywordStartIdx,
+    keywordStartIdx + keywordsPerPage
+  );
 
   const filteredRecords = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -354,6 +390,29 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
 
               <button
                 type="button"
+                onClick={handleExportExcel}
+                disabled={exporting}
+                className="inline-flex items-center gap-2 rounded-md bg-[#15803d] px-4 py-3 text-xs font-semibold text-white transition-colors hover:bg-[#166534] disabled:opacity-50"
+              >
+                <svg
+                  className="h-4 w-4"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth={2}
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M12 16V4m0 12l-4-4m4 4l4-4M4 20h16"
+                  />
+                </svg>
+                {exporting ? "Exporting..." : "Export to Excel"}
+              </button>
+
+              <button
+                type="button"
                 onClick={handleLock}
                 disabled={locking}
                 className="rounded-md border border-[#cbd5e1] bg-white px-4 py-3 text-xs font-semibold text-[#0b2545] transition-colors hover:border-[#b91c1c] hover:text-[#b91c1c] disabled:opacity-50"
@@ -371,6 +430,7 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
               { label: "3. Schema Details", href: "#seo-schemas" },
               { label: "4. Technical SEO", href: "#seo-technical" },
               { label: `5. SEO Issues (${report.issues.length})`, href: "#seo-issues" },
+              { label: `6. Keywords (${report.keywords.length})`, href: "#seo-keywords" },
             ].map((item) => (
               <a
                 key={item.href}
@@ -397,11 +457,11 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
                 Total Website URLs
               </div>
               <div className="mt-2 text-2xl font-bold text-[#0b2545]">
-                {report.overview.totalWebsiteUrls.toLocaleString()}
+                {report.overview.totalWebsiteUrls.toLocaleString("en-US")}
               </div>
               <div className="mt-1 text-[11px] text-[#64748b]">
                 {report.overview.inspectedRouteCount} inspected +{" "}
-                {report.overview.chunkedProductUrls.toLocaleString()} chunked MPNs
+                {report.overview.chunkedProductUrls.toLocaleString("en-US")} chunked MPNs
               </div>
             </div>
 
@@ -451,7 +511,7 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
                 URLs in Sitemaps
               </div>
               <div className="mt-2 text-2xl font-bold text-[#0b2545]">
-                {report.overview.totalUrlsInSitemap.toLocaleString()}
+                {report.overview.totalUrlsInSitemap.toLocaleString("en-US")}
               </div>
               <div className="mt-1 text-[11px] text-[#64748b]">
                 Core XML + chunked product sitemaps
@@ -589,7 +649,7 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
 
           <p className="mt-3 text-xs text-[#64748b]">
             Note: In addition to the {report.overview.inspectedRouteCount} primary routes above,{" "}
-            {report.overview.chunkedProductUrls.toLocaleString()} raw MPN slugs are served
+            {report.overview.chunkedProductUrls.toLocaleString("en-US")} raw MPN slugs are served
             dynamically via <code className="font-mono text-[#0b2545]">/products/[slug]</code>{" "}
             (indexed in chunked XML sitemaps at{" "}
             <code className="font-mono text-[#0b2545]">/sitemaps/products/[chunk].xml</code>).
@@ -633,6 +693,66 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
                 </tbody>
               </table>
             </div>
+
+            {filteredKeywords.length > 0 ? (
+              <div className="flex flex-col items-center justify-between gap-3 border-t border-[#e2e8f0] bg-[#f8fafc] px-4 py-3 text-xs sm:flex-row">
+                <div className="text-[#64748b]">
+                  Showing{" "}
+                  <span className="font-semibold text-[#0b2545]">
+                    {keywordStartIdx + 1}
+                  </span>
+                  –
+                  <span className="font-semibold text-[#0b2545]">
+                    {Math.min(keywordStartIdx + keywordsPerPage, filteredKeywords.length)}
+                  </span>{" "}
+                  of{" "}
+                  <span className="font-semibold text-[#0b2545]">
+                    {filteredKeywords.length}
+                  </span>{" "}
+                  keywords
+                </div>
+
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setKeywordPage(1)}
+                    disabled={safeKeywordPage <= 1}
+                    className="rounded border border-[#cbd5e1] bg-white px-2.5 py-1 font-medium text-[#0b2545] hover:border-[#1d4ed8] hover:text-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    First
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setKeywordPage((p) => Math.max(1, p - 1))}
+                    disabled={safeKeywordPage <= 1}
+                    className="rounded border border-[#cbd5e1] bg-white px-2.5 py-1 font-medium text-[#0b2545] hover:border-[#1d4ed8] hover:text-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    Prev
+                  </button>
+                  <span className="px-2 font-mono text-[11px] text-[#0b2545]">
+                    {safeKeywordPage} / {totalKeywordPages}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setKeywordPage((p) => Math.min(totalKeywordPages, p + 1))
+                    }
+                    disabled={safeKeywordPage >= totalKeywordPages}
+                    className="rounded border border-[#cbd5e1] bg-white px-2.5 py-1 font-medium text-[#0b2545] hover:border-[#1d4ed8] hover:text-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    Next
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setKeywordPage(totalKeywordPages)}
+                    disabled={safeKeywordPage >= totalKeywordPages}
+                    className="rounded border border-[#cbd5e1] bg-white px-2.5 py-1 font-medium text-[#0b2545] hover:border-[#1d4ed8] hover:text-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    Last
+                  </button>
+                </div>
+              </div>
+            ) : null}
           </div>
         </section>
 
@@ -715,8 +835,225 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
             )}
           </div>
         </section>
+
+        {/* 6. Keywords */}
+        <section id="seo-keywords" aria-labelledby="keywords-heading">
+          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <h2 id="keywords-heading" className="text-lg font-bold text-[#0b2545]">
+                6. Keywords ({filteredKeywords.length} of {report.keywords.length})
+              </h2>
+              <p className="mt-1 text-xs text-[#64748b]">
+                Exact phrase matches only, including menu and footer text. Write naturally and avoid
+                stuffing.
+              </p>
+            </div>
+
+            <div className="text-xs text-[#64748b]">
+              Page <span className="font-semibold text-[#0b2545]">{safeKeywordPage}</span> of{" "}
+              <span className="font-semibold text-[#0b2545]">{totalKeywordPages}</span>
+            </div>
+          </div>
+
+          <div className="mt-4 flex flex-col gap-3 rounded-lg border border-[#e2e8f0] bg-white p-4 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex flex-1 flex-col gap-3 sm:flex-row sm:items-center">
+              <input
+                type="search"
+                value={keywordSearch}
+                onChange={(e) => {
+                  setKeywordSearch(e.target.value);
+                  setKeywordPage(1);
+                }}
+                placeholder="Search keyword or target page..."
+                className="h-9 w-full rounded-md border border-[#cbd5e1] bg-[#f8fafc] px-3 text-xs text-[#0f172a] placeholder:text-[#94a3b8] focus:border-[#1d4ed8] focus:bg-white focus:outline-none sm:max-w-xs"
+              />
+
+              <div className="flex flex-wrap items-center gap-2 text-xs">
+                <select
+                  value={keywordIntent}
+                  onChange={(e) => {
+                    setKeywordIntent(e.target.value);
+                    setKeywordPage(1);
+                  }}
+                  aria-label="Filter by keyword intent"
+                  className="h-9 rounded-md border border-[#cbd5e1] bg-white px-3 text-xs font-medium text-[#0b2545] focus:border-[#1d4ed8] focus:outline-none"
+                >
+                  <option value="All">Intent: All</option>
+                  <option value="commercial">commercial</option>
+                  <option value="transactional">transactional</option>
+                  <option value="informational">informational</option>
+                  <option value="navigational">navigational</option>
+                </select>
+
+                <select
+                  value={keywordPriority}
+                  onChange={(e) => {
+                    setKeywordPriority(e.target.value);
+                    setKeywordPage(1);
+                  }}
+                  aria-label="Filter by keyword priority"
+                  className="h-9 rounded-md border border-[#cbd5e1] bg-white px-3 text-xs font-medium text-[#0b2545] focus:border-[#1d4ed8] focus:outline-none"
+                >
+                  <option value="All">Priority: All</option>
+                  <option value="high">high</option>
+                  <option value="medium">medium</option>
+                  <option value="low">low</option>
+                </select>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-2 text-xs">
+              <span className="text-[#64748b]">Rows:</span>
+              <select
+                value={keywordsPerPage}
+                onChange={(e) => {
+                  setKeywordsPerPage(Number(e.target.value));
+                  setKeywordPage(1);
+                }}
+                aria-label="Keywords per page"
+                className="h-9 rounded-md border border-[#cbd5e1] bg-white px-2.5 text-xs font-medium text-[#0b2545] focus:border-[#1d4ed8] focus:outline-none"
+              >
+                <option value={25}>25</option>
+                <option value={50}>50</option>
+                <option value={100}>100</option>
+              </select>
+            </div>
+          </div>
+
+          <div className="mt-4 overflow-hidden rounded-lg border border-[#e2e8f0] bg-white">
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[960px] text-left text-xs">
+                <thead className="border-b border-[#e2e8f0] bg-[#f8fafc] text-[11px] font-bold tracking-wider text-[#64748b] uppercase">
+                  <tr>
+                    <th className="px-4 py-3">Keyword</th>
+                    <th className="px-4 py-3">Intent</th>
+                    <th className="px-4 py-3">Priority</th>
+                    <th className="px-4 py-3">Target page</th>
+                    <th className="px-4 py-3">In title</th>
+                    <th className="px-4 py-3">In description</th>
+                    <th className="px-4 py-3">In H1</th>
+                    <th className="px-4 py-3">In opening 100 words</th>
+                    <th className="px-4 py-3">In URL slug</th>
+                    <th className="px-4 py-3">Uses (density)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#e2e8f0]">
+                  {visibleKeywords.map((kw) => (
+                    <tr key={kw.id} className="hover:bg-[#f8fafc]">
+                      <td className="px-4 py-3 font-medium text-[#0b2545]">{kw.keyword}</td>
+                      <td className="px-4 py-3 text-[#475569]">{kw.intent}</td>
+                      <td className="px-4 py-3 text-[#475569]">{kw.priority}</td>
+                      <td className="px-4 py-3 font-mono text-[11px] text-[#1d4ed8]">
+                        <Link href={kw.targetPage} className="hover:underline">
+                          {kw.targetPage}
+                        </Link>
+                      </td>
+                      <td className="px-4 py-3">
+                        <KeywordMatchPill matched={kw.inTitle} />
+                      </td>
+                      <td className="px-4 py-3">
+                        <KeywordMatchPill matched={kw.inDescription} />
+                      </td>
+                      <td className="px-4 py-3">
+                        <KeywordMatchPill matched={kw.inH1} />
+                      </td>
+                      <td className="px-4 py-3">
+                        <KeywordMatchPill matched={kw.inOpening100Words} />
+                      </td>
+                      <td className="px-4 py-3">
+                        <KeywordMatchPill matched={kw.inUrlSlug} />
+                      </td>
+                      <td className="px-4 py-3 font-mono text-[11px] text-[#0b2545]">
+                        {kw.uses} ({kw.densityPercent.toFixed(2)}%)
+                      </td>
+                    </tr>
+                  ))}
+                  {visibleKeywords.length === 0 ? (
+                    <tr>
+                      <td colSpan={10} className="px-4 py-6 text-center text-xs text-[#64748b]">
+                        No keywords match your current filter.
+                      </td>
+                    </tr>
+                  ) : null}
+                </tbody>
+              </table>
+            </div>
+
+            {filteredKeywords.length > 0 ? (
+              <div className="flex flex-col items-center justify-between gap-3 border-t border-[#e2e8f0] bg-[#f8fafc] px-4 py-3 text-xs sm:flex-row">
+                <div className="text-[#64748b]">
+                  Showing{" "}
+                  <span className="font-semibold text-[#0b2545]">
+                    {keywordStartIdx + 1}
+                  </span>
+                  –
+                  <span className="font-semibold text-[#0b2545]">
+                    {Math.min(keywordStartIdx + keywordsPerPage, filteredKeywords.length)}
+                  </span>{" "}
+                  of{" "}
+                  <span className="font-semibold text-[#0b2545]">
+                    {filteredKeywords.length}
+                  </span>{" "}
+                  keywords
+                </div>
+
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setKeywordPage(1)}
+                    disabled={safeKeywordPage <= 1}
+                    className="rounded border border-[#cbd5e1] bg-white px-2.5 py-1 font-medium text-[#0b2545] hover:border-[#1d4ed8] hover:text-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    First
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setKeywordPage((p) => Math.max(1, p - 1))}
+                    disabled={safeKeywordPage <= 1}
+                    className="rounded border border-[#cbd5e1] bg-white px-2.5 py-1 font-medium text-[#0b2545] hover:border-[#1d4ed8] hover:text-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    Prev
+                  </button>
+                  <span className="px-2 font-mono text-[11px] text-[#0b2545]">
+                    {safeKeywordPage} / {totalKeywordPages}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setKeywordPage((p) => Math.min(totalKeywordPages, p + 1))
+                    }
+                    disabled={safeKeywordPage >= totalKeywordPages}
+                    className="rounded border border-[#cbd5e1] bg-white px-2.5 py-1 font-medium text-[#0b2545] hover:border-[#1d4ed8] hover:text-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    Next
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setKeywordPage(totalKeywordPages)}
+                    disabled={safeKeywordPage >= totalKeywordPages}
+                    className="rounded border border-[#cbd5e1] bg-white px-2.5 py-1 font-medium text-[#0b2545] hover:border-[#1d4ed8] hover:text-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    Last
+                  </button>
+                </div>
+              </div>
+            ) : null}
+          </div>
+        </section>
       </div>
     </div>
+  );
+}
+
+function KeywordMatchPill({ matched }: { matched: boolean }) {
+  return matched ? (
+    <span className="inline-flex items-center rounded-full border border-[#bbf7d0] bg-[#f0fdf4] px-2.5 py-0.5 text-[11px] font-semibold text-[#15803d]">
+      Yes
+    </span>
+  ) : (
+    <span className="inline-flex items-center rounded-full border border-[#e2e8f0] bg-[#f8fafc] px-2.5 py-0.5 text-[11px] font-semibold text-[#64748b]">
+      No
+    </span>
   );
 }
 

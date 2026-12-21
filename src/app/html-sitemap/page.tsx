@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   BLOG_POSTS,
+  BRAND_DIRECTORY,
   CATALOG_CATEGORIES,
   CATALOG_PRODUCTS,
 } from "@/data";
+import categoriesData from "@/data/categories.json";
 import { getBrandsWithLiveCounts } from "@/data/catalog-feed";
 import { buildQuoteMailtoHref } from "@/lib";
 import {
@@ -24,9 +26,21 @@ export const metadata: Metadata = buildMetadata({
 const CORE_PAGES = [
   { label: "Home", href: "/", note: "Overview, component discovery, 4-step RFQ process & FAQs" },
   { label: "About Us", href: "/about", note: "Technical verification & engineering standards" },
-  { label: "Products Catalogue", href: "/products", note: "Search & filter 55,670+ components" },
-  { label: "Product Categories", href: "/categories", note: "11 flat industrial categories" },
-  { label: "OEM Brands Directory", href: "/brands", note: "38 supported global manufacturers" },
+  {
+    label: "Products Catalogue",
+    href: "/products",
+    note: `Search & filter ${categoriesData.totalProducts.toLocaleString()}+ components`,
+  },
+  {
+    label: "Product Categories",
+    href: "/categories",
+    note: `${categoriesData.totalCategories} flat industrial categories`,
+  },
+  {
+    label: "OEM Brands Directory",
+    href: "/brands",
+    note: `${BRAND_DIRECTORY.length} supported global manufacturers`,
+  },
   { label: "Engineering & Procurement Blog", href: "/blog", note: "Technical sourcing guides" },
   { label: "Contact & Request Quotation", href: "/contact", note: "Direct RFQ & BOM intake desk" },
 ] as const;

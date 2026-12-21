@@ -48,7 +48,10 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  const brands = getBrandsWithLiveCounts();
+  const allBrands = getBrandsWithLiveCounts();
+  const headerBrands = [...allBrands]
+    .sort((a, b) => b.liveProductCount - a.liveProductCount || a.name.localeCompare(b.name))
+    .slice(0, 40);
 
   return (
     <html
@@ -86,7 +89,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         </Script>
 
         <JsonLd data={[buildOrganizationSchema(), buildWebSiteSchema()]} />
-        <Header brands={brands} />
+        <Header brands={headerBrands} />
         <div className="flex-1">{children}</div>
         <Footer />
       </body>

@@ -29,9 +29,15 @@ const MANUFACTURERS = Array.from(
   new Set(CATALOG_PRODUCTS.map((product) => product.manufacturer))
 );
 
+interface CatalogueBrandOption {
+  name: string;
+  slug?: string;
+  liveProductCount: number;
+}
+
 interface ProductCatalogueClientProps {
   totalExtractedProducts: number;
-  brands?: BrandWithCount[];
+  brands?: CatalogueBrandOption[];
   activeBrand?: BrandWithCount;
   initialQuery?: string;
   initialFeedItems: UnifiedProductItem[];

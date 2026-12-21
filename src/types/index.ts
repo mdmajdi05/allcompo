@@ -134,6 +134,23 @@ export interface BrandDirectoryItem {
   description: string;
   productLines: string[];
   inCatalog: boolean;
+  aliases?: string[];
+  apps?: string[];
+}
+
+export interface SiteCategoryItem {
+  id: string;
+  name: string;
+  slug: string;
+  group: string;
+  maker: string;
+  description: string;
+  intro: string;
+  partCount: number;
+  image: string;
+  icon: string;
+  features: string[];
+  categorySlugs: string[];
 }
 
 export interface BlogSection {

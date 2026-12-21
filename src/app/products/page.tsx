@@ -13,10 +13,11 @@ import {
   getProductsCatalogueAeoFaqs,
 } from "@/features/seo";
 
+const productsDescription = `Browse and filter ${categoriesData.totalProducts.toLocaleString()}+ OEM spare parts, automation hardware, turbine components, and process instrumentation across ${categoriesData.totalCategories} flat product categories.`;
+
 export const metadata: Metadata = buildMetadata({
   title: "Products Catalogue | AllCompo Industrial Sourcing",
-  description:
-    "Browse and filter 55,670+ OEM spare parts, automation hardware, turbine components, and process instrumentation across 11 flat product categories.",
+  description: productsDescription,
   path: "/products",
   image: "/images/product-box.webp",
 });
@@ -24,7 +25,11 @@ export const metadata: Metadata = buildMetadata({
 export default function ProductsPage() {
   const brands = getBrandsWithLiveCounts();
   const initialFeed = queryProducts({ page: 1, pageSize: 24 });
-  const productFaqs = getProductsCatalogueAeoFaqs(categoriesData.totalProducts);
+  const productFaqs = getProductsCatalogueAeoFaqs(
+    categoriesData.totalProducts,
+    categoriesData.totalCategories,
+    brands.length
+  );
 
   return (
     <main>
@@ -32,8 +37,7 @@ export default function ProductsPage() {
         data={[
           buildCollectionPageSchema({
             title: "Industrial Product Catalogue | AllCompo",
-            description:
-              "Browse and filter 55,670+ OEM spare parts, automation hardware, turbine components, and process instrumentation across 11 flat product categories.",
+            description: productsDescription,
             path: "/products",
             items: initialFeed.items.map((item) => ({
               name: item.title,
@@ -56,7 +60,11 @@ export default function ProductsPage() {
       >
         <ProductCatalogueClient
           totalExtractedProducts={categoriesData.totalProducts}
-          brands={brands}
+          brands={brands.map(({ name, slug, liveProductCount }) => ({
+            name,
+            slug,
+            liveProductCount,
+          }))}
           initialFeedItems={initialFeed.items}
           initialFeedTotal={initialFeed.total}
           initialFeedTotalPages={initialFeed.totalPages}

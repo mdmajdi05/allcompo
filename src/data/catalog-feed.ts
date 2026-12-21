@@ -72,8 +72,10 @@ const cachedMfrMatches = new Map<string, boolean>();
 let cachedProducts: RawProductItem[] | null = null;
 let cachedUnifiedProducts: UnifiedProductItem[] | null = null;
 let cachedByCategory: Map<string, UnifiedProductItem[]> | null = null;
+let cachedByManufacturer: Map<string, UnifiedProductItem[]> | null = null;
 let cachedBrandsWithCounts: BrandWithCount[] | null = null;
 let cachedProductBySlug: Map<string, RawProductItem> | null = null;
+const cachedTopBrandsByCategory = new Map<string, Array<{ name: string; slug: string; count: number }>>();
 
 export function toSlug(value: string): string {
   const existing = cachedSlugs.get(value);
@@ -82,7 +84,7 @@ export function toSlug(value: string): string {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
-  if (cachedSlugs.size < 10000) {
+  if (cachedSlugs.size < 300000) {
     cachedSlugs.set(value, computed);
   }
   return computed;
@@ -268,6 +270,21 @@ function getUnifiedByCategoryMap(): Map<string, UnifiedProductItem[]> {
   return map;
 }
 
+function getUnifiedByManufacturerMap(): Map<string, UnifiedProductItem[]> {
+  if (cachedByManufacturer) return cachedByManufacturer;
+  const map = new Map<string, UnifiedProductItem[]>();
+  for (const item of getAllUnifiedProducts()) {
+    const list = map.get(item.manufacturer);
+    if (list) {
+      list.push(item);
+    } else {
+      map.set(item.manufacturer, [item]);
+    }
+  }
+  cachedByManufacturer = map;
+  return map;
+}
+
 export function queryProducts({
   q = "",
   categorySlug = "",
@@ -296,23 +313,28 @@ export function queryProducts({
     .map((a) => a.trim())
     .filter(Boolean);
 
-  const byCat = getUnifiedByCategoryMap();
-  const sourcePool =
-    normCats.length === 1
-      ? (byCat.get(normCats[0]) ?? [])
-      : normCats.length > 1
-        ? normCats.flatMap((slug) => byCat.get(slug) ?? [])
-        : getAllUnifiedProducts();
+  let sourcePool: UnifiedProductItem[];
+  if (mfrFilters.length > 0) {
+    const byMfr = getUnifiedByManufacturerMap();
+    const matchedPool: UnifiedProductItem[] = [];
+    for (const [mfrName, items] of byMfr) {
+      if (mfrFilters.some((m) => matchesManufacturer(mfrName, m))) {
+        matchedPool.push(...items);
+      }
+    }
+    sourcePool = matchedPool;
+  } else {
+    const byCat = getUnifiedByCategoryMap();
+    sourcePool =
+      normCats.length === 1
+        ? (byCat.get(normCats[0]) ?? [])
+        : normCats.length > 1
+          ? normCats.flatMap((slug) => byCat.get(slug) ?? [])
+          : getAllUnifiedProducts();
+  }
 
   const filtered = sourcePool.filter((item) => {
     if (normCats.length > 0 && !normCats.includes(item.categorySlug)) {
-      return false;
-    }
-
-    if (
-      mfrFilters.length > 0 &&
-      !mfrFilters.some((m) => matchesManufacturer(item.manufacturer, m))
-    ) {
       return false;
     }
 
@@ -383,16 +405,25 @@ export function getTopBrandsForCategory(
   limit = 8
 ): Array<{ name: string; slug: string; count: number }> {
   const normSlug = toSlug(categorySlug);
+  const cacheKey = `${normSlug}:${limit}`;
+  const cached = cachedTopBrandsByCategory.get(cacheKey);
+  if (cached) return cached;
+
   const categoryItems = getUnifiedByCategoryMap().get(normSlug) ?? [];
   if (categoryItems.length === 0) return [];
+
+  const mfrTally = new Map<string, number>();
+  for (const item of categoryItems) {
+    mfrTally.set(item.manufacturer, (mfrTally.get(item.manufacturer) ?? 0) + 1);
+  }
 
   const counts: Array<{ name: string; slug: string; count: number }> = [];
   for (const brand of BRAND_DIRECTORY) {
     if (brand.slug === "various") continue;
     let count = 0;
-    for (const item of categoryItems) {
-      if (matchesManufacturer(item.manufacturer, brand.name)) {
-        count++;
+    for (const [mfrName, mfrCount] of mfrTally) {
+      if (matchesManufacturer(mfrName, brand.name)) {
+        count += mfrCount;
       }
     }
     if (count > 0) {
@@ -400,7 +431,11 @@ export function getTopBrandsForCategory(
     }
   }
 
-  return counts.sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).slice(0, limit);
+  const result = counts
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+    .slice(0, limit);
+  cachedTopBrandsByCategory.set(cacheKey, result);
+  return result;
 }
 
 export function resolveProductBySlug(slug: string): {
