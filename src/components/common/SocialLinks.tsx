@@ -19,22 +19,22 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
   {
     id: "facebook",
     label: "Facebook",
-    href: "https://www.facebook.com/allcompo",
+    href: "https://www.facebook.com/profile.php?id=61597557283904",
   },
   {
     id: "instagram",
     label: "Instagram",
-    href: "https://www.instagram.com/allcompo",
+    href: "https://www.instagram.com/allcompo.1/",
   },
   {
     id: "twitter",
     label: "Twitter",
-    href: "https://twitter.com/allcompo",
+    href: "https://x.com/AllCompo1",
   },
   {
     id: "linkedin",
     label: "LinkedIn",
-    href: "https://www.linkedin.com/company/allcompo",
+    href: "https://www.linkedin.com/company/allcompo/home/?viewAsMember=true",
   },
 ];
 
