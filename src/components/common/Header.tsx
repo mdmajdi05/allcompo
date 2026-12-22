@@ -231,7 +231,7 @@ export function Header({ brands }: HeaderProps) {
                   </div>
 
                   <div className="mt-4 grid gap-2 sm:grid-cols-2">
-                    {CATALOG_CATEGORIES.map((cat) => (
+                    {CATALOG_CATEGORIES.slice(0, 10).map((cat) => (
                       <Link
                         key={cat.id}
                         href={`/category/${cat.slug}`}

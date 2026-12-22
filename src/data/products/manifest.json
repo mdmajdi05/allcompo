@@ -1,15 +1,15 @@
 {
   "source": "https://www.asapsemi.com/",
   "extractedAt": "2026-12-14T07:23:24.259Z",
-  "totalProducts": 175174,
+  "totalProducts": 290116,
   "chunkSize": 5000,
-  "totalChunks": 36,
+  "totalChunks": 59,
   "categories": {
     "Aviation & Turbine Parts": 5828,
     "Electronic Components": 5006,
     "Hardware & Fasteners": 5237,
     "NSN Components": 5025,
-    "Industrial Equipment": 5000,
+    "Industrial Equipment": 119942,
     "Electromechanical": 5000,
     "IT Hardware": 5000,
     "Connectors": 5000,
@@ -278,7 +278,168 @@
       "count": 4510,
       "startIndex": 170664,
       "endIndex": 175173
+    },
+    {
+      "chunk": 37,
+      "file": "products/product-chunk-37.json",
+      "count": 5000,
+      "startIndex": 175174,
+      "endIndex": 180173
+    },
+    {
+      "chunk": 38,
+      "file": "products/product-chunk-38.json",
+      "count": 5000,
+      "startIndex": 180174,
+      "endIndex": 185173
+    },
+    {
+      "chunk": 39,
+      "file": "products/product-chunk-39.json",
+      "count": 5000,
+      "startIndex": 185174,
+      "endIndex": 190173
+    },
+    {
+      "chunk": 40,
+      "file": "products/product-chunk-40.json",
+      "count": 5000,
+      "startIndex": 190174,
+      "endIndex": 195173
+    },
+    {
+      "chunk": 41,
+      "file": "products/product-chunk-41.json",
+      "count": 5000,
+      "startIndex": 195174,
+      "endIndex": 200173
+    },
+    {
+      "chunk": 42,
+      "file": "products/product-chunk-42.json",
+      "count": 5000,
+      "startIndex": 200174,
+      "endIndex": 205173
+    },
+    {
+      "chunk": 43,
+      "file": "products/product-chunk-43.json",
+      "count": 5000,
+      "startIndex": 205174,
+      "endIndex": 210173
+    },
+    {
+      "chunk": 44,
+      "file": "products/product-chunk-44.json",
+      "count": 5000,
+      "startIndex": 210174,
+      "endIndex": 215173
+    },
+    {
+      "chunk": 45,
+      "file": "products/product-chunk-45.json",
+      "count": 5000,
+      "startIndex": 215174,
+      "endIndex": 220173
+    },
+    {
+      "chunk": 46,
+      "file": "products/product-chunk-46.json",
+      "count": 5000,
+      "startIndex": 220174,
+      "endIndex": 225173
+    },
+    {
+      "chunk": 47,
+      "file": "products/product-chunk-47.json",
+      "count": 5000,
+      "startIndex": 225174,
+      "endIndex": 230173
+    },
+    {
+      "chunk": 48,
+      "file": "products/product-chunk-48.json",
+      "count": 5000,
+      "startIndex": 230174,
+      "endIndex": 235173
+    },
+    {
+      "chunk": 49,
+      "file": "products/product-chunk-49.json",
+      "count": 5000,
+      "startIndex": 235174,
+      "endIndex": 240173
+    },
+    {
+      "chunk": 50,
+      "file": "products/product-chunk-50.json",
+      "count": 5000,
+      "startIndex": 240174,
+      "endIndex": 245173
+    },
+    {
+      "chunk": 51,
+      "file": "products/product-chunk-51.json",
+      "count": 5000,
+      "startIndex": 245174,
+      "endIndex": 250173
+    },
+    {
+      "chunk": 52,
+      "file": "products/product-chunk-52.json",
+      "count": 5000,
+      "startIndex": 250174,
+      "endIndex": 255173
+    },
+    {
+      "chunk": 53,
+      "file": "products/product-chunk-53.json",
+      "count": 5000,
+      "startIndex": 255174,
+      "endIndex": 260173
+    },
+    {
+      "chunk": 54,
+      "file": "products/product-chunk-54.json",
+      "count": 5000,
+      "startIndex": 260174,
+      "endIndex": 265173
+    },
+    {
+      "chunk": 55,
+      "file": "products/product-chunk-55.json",
+      "count": 5000,
+      "startIndex": 265174,
+      "endIndex": 270173
+    },
+    {
+      "chunk": 56,
+      "file": "products/product-chunk-56.json",
+      "count": 5000,
+      "startIndex": 270174,
+      "endIndex": 275173
+    },
+    {
+      "chunk": 57,
+      "file": "products/product-chunk-57.json",
+      "count": 5000,
+      "startIndex": 275174,
+      "endIndex": 280173
+    },
+    {
+      "chunk": 58,
+      "file": "products/product-chunk-58.json",
+      "count": 5000,
+      "startIndex": 280174,
+      "endIndex": 285173
+    },
+    {
+      "chunk": 59,
+      "file": "products/product-chunk-59.json",
+      "count": 4942,
+      "startIndex": 285174,
+      "endIndex": 290115
     }
   ],
-  "importedAt": "2026-12-21T05:07:28.407Z"
+  "importedAt": "2026-12-21T10:35:10.343Z"
 }

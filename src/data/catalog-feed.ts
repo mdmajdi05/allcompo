@@ -319,7 +319,9 @@ export function queryProducts({
     const matchedPool: UnifiedProductItem[] = [];
     for (const [mfrName, items] of byMfr) {
       if (mfrFilters.some((m) => matchesManufacturer(mfrName, m))) {
-        matchedPool.push(...items);
+        for (const item of items) {
+          matchedPool.push(item);
+        }
       }
     }
     sourcePool = matchedPool;

@@ -1,6 +1,6 @@
 {
-  "totalCategories": 20,
-  "totalProducts": 175180,
+  "totalCategories": 163,
+  "totalProducts": 290122,
   "categories": [
     {
       "id": "cat-aviation",
@@ -50,7 +50,7 @@
       "image": "/images/turbine-5.webp",
       "imageAlt": "Industrial precision bearings, valves, and plant equipment",
       "featured": true,
-      "productCount": 5004
+      "productCount": 119946
     },
     {
       "id": "cat-electromechanical",
@@ -201,6 +201,1436 @@
       "imageAlt": "Aircraft Consumables industrial components",
       "featured": false,
       "productCount": 10146
+    },
+    {
+      "id": "cat-accessories",
+      "slug": "accessories",
+      "title": "Accessories",
+      "description": "Accessories industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Accessories industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-actuator",
+      "slug": "actuator",
+      "title": "Actuator",
+      "description": "Actuator industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Actuator industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-amplifier",
+      "slug": "amplifier",
+      "title": "Amplifier",
+      "description": "Amplifier industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Amplifier industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-building-technologies",
+      "slug": "building-technologies",
+      "title": "Building Technologies",
+      "description": "Building Technologies industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Building Technologies industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-converter",
+      "slug": "converter",
+      "title": "Converter",
+      "description": "Converter industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Converter industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-commercial-combustion",
+      "slug": "commercial-combustion",
+      "title": "Commercial Combustion",
+      "description": "Commercial Combustion industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Commercial Combustion industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-compact-ma-loop-calibrator",
+      "slug": "compact-ma-loop-calibrator",
+      "title": "Compact mA Loop Calibrator",
+      "description": "Compact mA Loop Calibrator industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Compact mA Loop Calibrator industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-connectivity",
+      "slug": "connectivity",
+      "title": "Connectivity",
+      "description": "Connectivity industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Connectivity industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-controller",
+      "slug": "controller",
+      "title": "Controller",
+      "description": "Controller industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Controller industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-dcs-system",
+      "slug": "dcs-system",
+      "title": "DCS System",
+      "description": "DCS System industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "DCS System industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-electrical-testing",
+      "slug": "electrical-testing",
+      "title": "Electrical testing",
+      "description": "Electrical testing industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Electrical testing industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-encoders",
+      "slug": "encoders",
+      "title": "Encoders",
+      "description": "Encoders industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Encoders industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-field-instrument",
+      "slug": "field-instrument",
+      "title": "Field Instrument",
+      "description": "Field Instrument industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Field Instrument industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-face-recognize",
+      "slug": "face-recognize",
+      "title": "Face recognize",
+      "description": "Face recognize industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Face recognize industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-filter-regulator",
+      "slug": "filter-regulator",
+      "title": "Filter Regulator",
+      "description": "Filter Regulator industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Filter Regulator industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-flowmeter",
+      "slug": "flowmeter",
+      "title": "Flowmeter",
+      "description": "Flowmeter industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Flowmeter industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-gas-chromatograph",
+      "slug": "gas-chromatograph",
+      "title": "Gas Chromatograph",
+      "description": "Gas Chromatograph industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Gas Chromatograph industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-gas-detector",
+      "slug": "gas-detector",
+      "title": "Gas Detector",
+      "description": "Gas Detector industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Gas Detector industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-grinder",
+      "slug": "grinder",
+      "title": "Grinder",
+      "description": "Grinder industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Grinder industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-industrial-components",
+      "slug": "industrial-components",
+      "title": "Industrial Components",
+      "description": "Industrial Components industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Industrial Components industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-inverters",
+      "slug": "inverters",
+      "title": "Inverters",
+      "description": "Inverters industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Inverters industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-measurement",
+      "slug": "measurement",
+      "title": "Measurement",
+      "description": "Measurement industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Measurement industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-pneumatics-hydraulics",
+      "slug": "pneumatics-hydraulics",
+      "title": "Pneumatics, Hydraulics",
+      "description": "Pneumatics, Hydraulics industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Pneumatics, Hydraulics industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-pressure-regulator",
+      "slug": "pressure-regulator",
+      "title": "Pressure Regulator",
+      "description": "Pressure Regulator industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Pressure Regulator industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-process-analyzers",
+      "slug": "process-analyzers",
+      "title": "Process Analyzers",
+      "description": "Process Analyzers industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Process Analyzers industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-programmable-logic-controllers",
+      "slug": "programmable-logic-controllers",
+      "title": "Programmable Logic Controllers",
+      "description": "Programmable Logic Controllers industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Programmable Logic Controllers industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-products-for-protection",
+      "slug": "products-for-protection",
+      "title": "Products for Protection",
+      "description": "Products for Protection industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Products for Protection industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-positioner",
+      "slug": "positioner",
+      "title": "Positioner",
+      "description": "Positioner industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Positioner industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-power-quality",
+      "slug": "power-quality",
+      "title": "Power Quality",
+      "description": "Power Quality industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Power Quality industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-radar",
+      "slug": "radar",
+      "title": "Radar",
+      "description": "Radar industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Radar industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-sensors",
+      "slug": "sensors",
+      "title": "Sensors",
+      "description": "Sensors industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Sensors industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-software",
+      "slug": "software",
+      "title": "Software",
+      "description": "Software industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Software industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-safety-barrier-and-isolator",
+      "slug": "safety-barrier-and-isolator",
+      "title": "Safety Barrier and Isolator",
+      "description": "Safety Barrier and Isolator industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Safety Barrier and Isolator industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-servo-motor-drives",
+      "slug": "servo-motor-drives",
+      "title": "Servo Motor & Drives",
+      "description": "Servo Motor & Drives industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Servo Motor & Drives industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-smartreflect-light-barriers-washdown",
+      "slug": "smartreflect-light-barriers-washdown",
+      "title": "SmartReflect Light barriers - washdown",
+      "description": "SmartReflect Light barriers - washdown industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "SmartReflect Light barriers - washdown industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-smartreflect-light-barriers-hygiene",
+      "slug": "smartreflect-light-barriers-hygiene",
+      "title": "SmartReflect Light barriers - hygiene",
+      "description": "SmartReflect Light barriers - hygiene industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "SmartReflect Light barriers - hygiene industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-switches",
+      "slug": "switches",
+      "title": "Switches",
+      "description": "Switches industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Switches industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-tachometers",
+      "slug": "tachometers",
+      "title": "Tachometers",
+      "description": "Tachometers industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Tachometers industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-timer",
+      "slug": "timer",
+      "title": "Timer",
+      "description": "Timer industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Timer industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-thermometer",
+      "slug": "thermometer",
+      "title": "Thermometer",
+      "description": "Thermometer industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Thermometer industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-thyristor",
+      "slug": "thyristor",
+      "title": "Thyristor",
+      "description": "Thyristor industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Thyristor industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-transformer",
+      "slug": "transformer",
+      "title": "Transformer",
+      "description": "Transformer industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Transformer industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-transducer",
+      "slug": "transducer",
+      "title": "Transducer",
+      "description": "Transducer industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Transducer industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-transmitters",
+      "slug": "transmitters",
+      "title": "Transmitters",
+      "description": "Transmitters industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Transmitters industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-through-beam-sensors-hygiene",
+      "slug": "through-beam-sensors-hygiene",
+      "title": "Through beam sensors - hygiene",
+      "description": "Through beam sensors - hygiene industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Through beam sensors - hygiene industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-through-beam-sensors-washdown",
+      "slug": "through-beam-sensors-washdown",
+      "title": "Through beam sensors - washdown",
+      "description": "Through beam sensors - washdown industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Through beam sensors - washdown industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-valves",
+      "slug": "valves",
+      "title": "Valves",
+      "description": "Valves industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Valves industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-magnetic-tape",
+      "slug": "magnetic-tape",
+      "title": "Magnetic Tape",
+      "description": "Magnetic Tape industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Magnetic Tape industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-contactors-and-protection-relays",
+      "slug": "contactors-and-protection-relays",
+      "title": "Contactors and Protection Relays",
+      "description": "Contactors and Protection Relays industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Contactors and Protection Relays industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-specially-sealed-sensors",
+      "slug": "specially-sealed-sensors",
+      "title": "Specially Sealed Sensors",
+      "description": "Specially Sealed Sensors industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Specially Sealed Sensors industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-circuit-breaker",
+      "slug": "circuit-breaker",
+      "title": "Circuit Breaker",
+      "description": "Circuit Breaker industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Circuit Breaker industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-basic-unit-simocode",
+      "slug": "basic-unit-simocode",
+      "title": "Basic Unit SIMOCODE",
+      "description": "Basic Unit SIMOCODE industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Basic Unit SIMOCODE industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-power-contactor",
+      "slug": "power-contactor",
+      "title": "Power Contactor",
+      "description": "Power Contactor industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Power Contactor industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-synchronous-motor",
+      "slug": "synchronous-motor",
+      "title": "Synchronous Motor",
+      "description": "Synchronous Motor industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Synchronous Motor industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-pressure-transmitters",
+      "slug": "pressure-transmitters",
+      "title": "Pressure Transmitters",
+      "description": "Pressure Transmitters industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Pressure Transmitters industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-temperature-input-module",
+      "slug": "temperature-input-module",
+      "title": "Temperature Input Module",
+      "description": "Temperature Input Module industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Temperature Input Module industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-temperature-sensors",
+      "slug": "temperature-sensors",
+      "title": "Temperature Sensors",
+      "description": "Temperature Sensors industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Temperature Sensors industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-modbus-tcp-rtu-gateway",
+      "slug": "modbus-tcp-rtu-gateway",
+      "title": "Modbus TCP / RTU Gateway",
+      "description": "Modbus TCP / RTU Gateway industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Modbus TCP / RTU Gateway industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-cpu",
+      "slug": "cpu",
+      "title": "CPU",
+      "description": "CPU industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "CPU industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-communication-module",
+      "slug": "communication-module",
+      "title": "Communication Module",
+      "description": "Communication Module industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Communication Module industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-service-kits",
+      "slug": "service-kits",
+      "title": "Service Kits",
+      "description": "Service Kits industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Service Kits industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-thermostat",
+      "slug": "thermostat",
+      "title": "Thermostat",
+      "description": "Thermostat industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Thermostat industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-safety-relay",
+      "slug": "safety-relay",
+      "title": "Safety Relay",
+      "description": "Safety Relay industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Safety Relay industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-dedicated-feeder",
+      "slug": "dedicated-feeder",
+      "title": "Dedicated Feeder",
+      "description": "Dedicated Feeder industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Dedicated Feeder industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-signal-connector",
+      "slug": "signal-connector",
+      "title": "Signal Connector",
+      "description": "Signal Connector industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Signal Connector industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-pressure-gauges",
+      "slug": "pressure-gauges",
+      "title": "Pressure Gauges",
+      "description": "Pressure Gauges industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Pressure Gauges industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-safety-temperature-limiter",
+      "slug": "safety-temperature-limiter",
+      "title": "Safety Temperature Limiter",
+      "description": "Safety Temperature Limiter industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Safety Temperature Limiter industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-analog-i-o-modules",
+      "slug": "analog-i-o-modules",
+      "title": "Analog I/O Modules",
+      "description": "Analog I/O Modules industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Analog I/O Modules industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-lenses",
+      "slug": "lenses",
+      "title": "Lenses",
+      "description": "Lenses industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Lenses industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-i-o-module",
+      "slug": "i-o-module",
+      "title": "I/O Module",
+      "description": "I/O Module industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "I/O Module industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-contactor",
+      "slug": "contactor",
+      "title": "Contactor",
+      "description": "Contactor industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Contactor industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-relays",
+      "slug": "relays",
+      "title": "Relays",
+      "description": "Relays industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Relays industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-analyzer",
+      "slug": "analyzer",
+      "title": "Analyzer",
+      "description": "Analyzer industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Analyzer industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-burners",
+      "slug": "burners",
+      "title": "Burners",
+      "description": "Burners industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Burners industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-baluff",
+      "slug": "baluff",
+      "title": "Baluff",
+      "description": "Baluff industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Baluff industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-deltav",
+      "slug": "deltav",
+      "title": "DeltaV",
+      "description": "DeltaV industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "DeltaV industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-hakko-electronics",
+      "slug": "hakko-electronics",
+      "title": "Hakko Electronics",
+      "description": "Hakko Electronics industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Hakko Electronics industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-no-brand",
+      "slug": "no-brand",
+      "title": "No Brand",
+      "description": "No Brand industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "No Brand industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-pisco",
+      "slug": "pisco",
+      "title": "Pisco",
+      "description": "Pisco industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Pisco industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-sunx",
+      "slug": "sunx",
+      "title": "SUNX",
+      "description": "SUNX industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "SUNX industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-telemecanique",
+      "slug": "telemecanique",
+      "title": "Telemecanique",
+      "description": "Telemecanique industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Telemecanique industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-delta-v",
+      "slug": "delta-v",
+      "title": "Delta V",
+      "description": "Delta V industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Delta V industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-foxboro",
+      "slug": "foxboro",
+      "title": "Foxboro",
+      "description": "Foxboro industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Foxboro industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-htma",
+      "slug": "htma",
+      "title": "HTMA",
+      "description": "HTMA industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "HTMA industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-ab",
+      "slug": "ab",
+      "title": "AB",
+      "description": "AB industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "AB industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-det-tronic",
+      "slug": "det-tronic",
+      "title": "DET-TRONIC",
+      "description": "DET-TRONIC industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "DET-TRONIC industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-e-e",
+      "slug": "e-e",
+      "title": "E+E",
+      "description": "E+E industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "E+E industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-go",
+      "slug": "go",
+      "title": "GO",
+      "description": "GO industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "GO industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-hakko",
+      "slug": "hakko",
+      "title": "HAKKO",
+      "description": "HAKKO industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "HAKKO industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-hansford",
+      "slug": "hansford",
+      "title": "HANSFORD",
+      "description": "HANSFORD industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "HANSFORD industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-mac",
+      "slug": "mac",
+      "title": "MAC",
+      "description": "MAC industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "MAC industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-p-f",
+      "slug": "p-f",
+      "title": "P+F",
+      "description": "P+F industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "P+F industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-phoenix",
+      "slug": "phoenix",
+      "title": "PHOENIX",
+      "description": "PHOENIX industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "PHOENIX industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-rae",
+      "slug": "rae",
+      "title": "RAE",
+      "description": "RAE industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "RAE industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-sick",
+      "slug": "sick",
+      "title": "Sick",
+      "description": "Sick industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Sick industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-fuji",
+      "slug": "fuji",
+      "title": "FUJI",
+      "description": "FUJI industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "FUJI industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-kromschorder",
+      "slug": "kromschorder",
+      "title": "KROMSCHORDER",
+      "description": "KROMSCHORDER industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "KROMSCHORDER industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-kromschroder",
+      "slug": "kromschroder",
+      "title": "KROMSCHRODER",
+      "description": "KROMSCHRODER industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "KROMSCHRODER industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-ls",
+      "slug": "ls",
+      "title": "LS",
+      "description": "LS industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "LS industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-mtl",
+      "slug": "mtl",
+      "title": "MTL",
+      "description": "MTL industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "MTL industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-neo-dyn",
+      "slug": "neo-dyn",
+      "title": "NEO-DYN",
+      "description": "NEO-DYN industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "NEO-DYN industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-panasonics",
+      "slug": "panasonics",
+      "title": "PANASONICS",
+      "description": "PANASONICS industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "PANASONICS industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-ritta",
+      "slug": "ritta",
+      "title": "Ritta",
+      "description": "Ritta industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Ritta industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-schneider",
+      "slug": "schneider",
+      "title": "SCHNEIDER",
+      "description": "SCHNEIDER industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "SCHNEIDER industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-west",
+      "slug": "west",
+      "title": "WEST",
+      "description": "WEST industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "WEST industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-mitsubishi",
+      "slug": "mitsubishi",
+      "title": "Mitsubishi",
+      "description": "Mitsubishi industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Mitsubishi industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-weidmueller",
+      "slug": "weidmueller",
+      "title": "weidmueller",
+      "description": "weidmueller industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "weidmueller industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-gf",
+      "slug": "gf",
+      "title": "+GF+",
+      "description": "+GF+ industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "+GF+ industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-a-bf",
+      "slug": "a-bf",
+      "title": "A-BF",
+      "description": "A-BF industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "A-BF industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-abb-procontic",
+      "slug": "abb-procontic",
+      "title": "ABB Procontic",
+      "description": "ABB Procontic industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "ABB Procontic industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-ametek-drexelbrook",
+      "slug": "ametek-drexelbrook",
+      "title": "Ametek Drexelbrook",
+      "description": "Ametek Drexelbrook industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Ametek Drexelbrook industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-ametek-jofra",
+      "slug": "ametek-jofra",
+      "title": "Ametek Jofra",
+      "description": "Ametek Jofra industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Ametek Jofra industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-bailey",
+      "slug": "bailey",
+      "title": "Bailey",
+      "description": "Bailey industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "Bailey industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-beck",
+      "slug": "beck",
+      "title": "Beck",
+      "description": "Beck industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Beck industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-bussmann",
+      "slug": "bussmann",
+      "title": "Bussmann",
+      "description": "Bussmann industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Bussmann industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-bw-technologies",
+      "slug": "bw-technologies",
+      "title": "BW TECHNOLOGIES",
+      "description": "BW TECHNOLOGIES industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "BW TECHNOLOGIES industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-copeland-scroll",
+      "slug": "copeland-scroll",
+      "title": "Copeland Scroll",
+      "description": "Copeland Scroll industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Copeland Scroll industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-cofi",
+      "slug": "cofi",
+      "title": "COFI",
+      "description": "COFI industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "COFI industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-eaton-bussman",
+      "slug": "eaton-bussman",
+      "title": "EATON Bussman",
+      "description": "EATON Bussman industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "EATON Bussman industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-fema",
+      "slug": "fema",
+      "title": "FEMA",
+      "description": "FEMA industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "FEMA industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-furnas",
+      "slug": "furnas",
+      "title": "Furnas",
+      "description": "Furnas industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Furnas industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-fw-murphy-production-controls",
+      "slug": "fw-murphy-production-controls",
+      "title": "FW Murphy Production Controls",
+      "description": "FW Murphy Production Controls industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "FW Murphy Production Controls industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-go-switch",
+      "slug": "go-switch",
+      "title": "GO Switch",
+      "description": "GO Switch industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "GO Switch industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-hermetic",
+      "slug": "hermetic",
+      "title": "Hermetic",
+      "description": "Hermetic industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Hermetic industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-imada-co-ltd",
+      "slug": "imada-co-ltd",
+      "title": "IMADA CO.,LTD",
+      "description": "IMADA CO.,LTD industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "IMADA CO.,LTD industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-ixys",
+      "slug": "ixys",
+      "title": "IXYS",
+      "description": "IXYS industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "IXYS industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-krom-schroder",
+      "slug": "krom-schroder",
+      "title": "Krom Schroder",
+      "description": "Krom Schroder industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Krom Schroder industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-masoneilan",
+      "slug": "masoneilan",
+      "title": "Masoneilan",
+      "description": "Masoneilan industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Masoneilan industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-tandem",
+      "slug": "tandem",
+      "title": "Tandem",
+      "description": "Tandem industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "Tandem industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-sanyo-denki",
+      "slug": "sanyo-denki",
+      "title": "Sanyo Denki",
+      "description": "Sanyo Denki industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Sanyo Denki industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-ls-electric-co-ltd",
+      "slug": "ls-electric-co-ltd",
+      "title": "LS Electric Co., Ltd",
+      "description": "LS Electric Co., Ltd industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "LS Electric Co., Ltd industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-lerome",
+      "slug": "lerome",
+      "title": "LEROME",
+      "description": "LEROME industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "LEROME industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-ferraz",
+      "slug": "ferraz",
+      "title": "Ferraz",
+      "description": "Ferraz industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Ferraz industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-hitachi-belt-grinder",
+      "slug": "hitachi-belt-grinder",
+      "title": "Hitachi Belt Grinder",
+      "description": "Hitachi Belt Grinder industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Hitachi Belt Grinder industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-rae-systems",
+      "slug": "rae-systems",
+      "title": "RAE Systems",
+      "description": "RAE Systems industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "RAE Systems industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-rexroth",
+      "slug": "rexroth",
+      "title": "Rexroth",
+      "description": "Rexroth industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Rexroth industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-telematic",
+      "slug": "telematic",
+      "title": "TELEMATIC",
+      "description": "TELEMATIC industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "TELEMATIC industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-vibcon",
+      "slug": "vibcon",
+      "title": "Vibcon",
+      "description": "Vibcon industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-6.webp",
+      "imageAlt": "Vibcon industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-yaskawa",
+      "slug": "yaskawa",
+      "title": "Yaskawa",
+      "description": "Yaskawa industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-1.webp",
+      "imageAlt": "Yaskawa industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-schischek",
+      "slug": "schischek",
+      "title": "Schischek",
+      "description": "Schischek industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-2.webp",
+      "imageAlt": "Schischek industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-bettis",
+      "slug": "bettis",
+      "title": "BETTIS",
+      "description": "BETTIS industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-3.webp",
+      "imageAlt": "BETTIS industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-young-tech-co",
+      "slug": "young-tech-co",
+      "title": "Young Tech Co",
+      "description": "Young Tech Co industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-4.webp",
+      "imageAlt": "Young Tech Co industrial components",
+      "featured": false,
+      "productCount": 0
+    },
+    {
+      "id": "cat-nfotek",
+      "slug": "nfotek",
+      "title": "NFOTEK",
+      "description": "NFOTEK industrial instrumentation, automation hardware, and OEM replacement components.",
+      "image": "/images/turbine-5.webp",
+      "imageAlt": "NFOTEK industrial components",
+      "featured": false,
+      "productCount": 0
     }
   ],
   "fsgCategories": [

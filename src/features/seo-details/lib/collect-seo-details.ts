@@ -305,26 +305,34 @@ export function collectSeoDetails(): SeoDetailsReport {
         "BreadcrumbList",
       ],
     },
-    ...BRAND_DIRECTORY.map((brand) => ({
-      id: `brand-${brand.id}`,
-      path: `/brands/${brand.slug}`,
-      slug: brand.slug,
-      pageType: "Brand" as const,
-      source: "src/app/brands/[slug]/page.tsx",
-      metadata: buildMetadata({
-        title: `${brand.name} Industrial Parts & Spares | AllCompo`,
-        description: `${brand.name} (${brand.sector}) OEM spare parts, components, and technical quotation catalogue.`,
+    ...BRAND_DIRECTORY.map((brand) => {
+      const fullTitle = `${brand.name} Industrial Parts & Spares | AllCompo`;
+      const title =
+        fullTitle.length <= 65
+          ? fullTitle
+          : `${brand.name} Parts & Spares | AllCompo`;
+
+      return {
+        id: `brand-${brand.id}`,
         path: `/brands/${brand.slug}`,
-      }),
-      schemas: [
-        "Organization (Layout)",
-        "WebSite (Layout)",
-        "Brand",
-        "CollectionPage",
-        "FAQPage",
-        "BreadcrumbList",
-      ],
-    })),
+        slug: brand.slug,
+        pageType: "Brand" as const,
+        source: "src/app/brands/[slug]/page.tsx",
+        metadata: buildMetadata({
+          title,
+          description: `${brand.name} (${brand.sector}) OEM spare parts, components, and technical quotation catalogue.`,
+          path: `/brands/${brand.slug}`,
+        }),
+        schemas: [
+          "Organization (Layout)",
+          "WebSite (Layout)",
+          "Brand",
+          "CollectionPage",
+          "FAQPage",
+          "BreadcrumbList",
+        ],
+      };
+    }),
     {
       id: "html-sitemap",
       path: "/html-sitemap",

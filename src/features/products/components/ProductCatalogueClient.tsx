@@ -65,6 +65,7 @@ export function ProductCatalogueClient({
     urlManufacturer ? [urlManufacturer] : []
   );
   const [brandFilterQuery, setBrandFilterQuery] = useState("");
+  const [showAllCategories, setShowAllCategories] = useState(false);
   const [showAllBrands, setShowAllBrands] = useState(false);
   const [showTechAttributes, setShowTechAttributes] = useState(false);
   const [selectedAttributes, setSelectedAttributes] = useState<string[]>([]);
@@ -351,7 +352,10 @@ export function ProductCatalogueClient({
                   ) : null}
                 </div>
                 <div className="mt-1.5 space-y-0.5">
-                  {CATALOG_CATEGORIES.map((cat) => (
+                  {(showAllCategories
+                    ? CATALOG_CATEGORIES
+                    : CATALOG_CATEGORIES.slice(0, 15)
+                  ).map((cat) => (
                     <label
                       key={cat.id}
                       className="-mx-1.5 flex cursor-pointer items-center justify-between gap-2 rounded-md px-1.5 py-0.5 text-[11px] text-[#334155] transition-colors hover:bg-[#f8fafc]"
@@ -370,6 +374,31 @@ export function ProductCatalogueClient({
                     </label>
                   ))}
                 </div>
+                {CATALOG_CATEGORIES.length > 15 ? (
+                  <button
+                    type="button"
+                    onClick={() => setShowAllCategories((prev) => !prev)}
+                    className="mt-2 inline-flex items-center gap-1 text-[11px] font-semibold text-[#1d4ed8] hover:underline"
+                  >
+                    <span>
+                      {showAllCategories
+                        ? "Less"
+                        : `More (${CATALOG_CATEGORIES.length - 15})`}
+                    </span>
+                    <svg
+                      className={`h-3 w-3 transition-transform ${
+                        showAllCategories ? "rotate-180" : ""
+                      }`}
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" d="m6 9 6 6 6-6" />
+                    </svg>
+                  </button>
+                ) : null}
               </div>
 
               {/* Brands */}
@@ -540,41 +569,6 @@ export function ProductCatalogueClient({
 
                   <ViewModeToggle viewMode={viewMode} onChange={setViewMode} />
                 </div>
-              </div>
-
-              {/* Quick Category Pills */}
-              <div className="mt-3.5 flex flex-wrap gap-1.5 border-t border-[#f1f5f9] pt-3.5">
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSelectedCategories([]);
-                    setFeedPage(1);
-                  }}
-                  className={`rounded-md px-2.5 py-1 text-[11px] font-semibold transition-all ${
-                    selectedCategories.length === 0
-                      ? "bg-[#1d4ed8] text-white"
-                      : "bg-[#f8fafc] text-[#475569] hover:bg-[#eff6ff] hover:text-[#1d4ed8]"
-                  }`}
-                >
-                  All Categories
-                </button>
-                {CATALOG_CATEGORIES.map((cat) => (
-                  <button
-                    key={cat.slug}
-                    type="button"
-                    onClick={() => {
-                      setSelectedCategories([cat.slug]);
-                      setFeedPage(1);
-                    }}
-                    className={`rounded-md px-2.5 py-1 text-[11px] font-medium transition-all ${
-                      selectedCategories.includes(cat.slug)
-                        ? "bg-[#1d4ed8] text-white"
-                        : "bg-[#f8fafc] text-[#475569] hover:bg-[#eff6ff] hover:text-[#1d4ed8]"
-                    }`}
-                  >
-                    {cat.title}
-                  </button>
-                ))}
               </div>
             </div>
 

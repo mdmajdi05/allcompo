@@ -38,8 +38,14 @@ export async function generateMetadata({
     });
   }
 
+  const fullTitle = `${brand.name} Industrial Parts & Spares | AllCompo`;
+  const title =
+    fullTitle.length <= 65
+      ? fullTitle
+      : `${brand.name} Parts & Spares | AllCompo`;
+
   return buildMetadata({
-    title: `${brand.name} Industrial Parts & Spares | AllCompo`,
+    title,
     description: `${brand.name} (${brand.sector}) OEM spare parts, components, and technical quotation catalogue.`,
     path: `/brands/${brand.slug}`,
   });
