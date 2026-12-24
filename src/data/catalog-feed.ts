@@ -1,9 +1,11 @@
 import "server-only";
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { BRAND_DIRECTORY, CATALOG_CATEGORIES, CATALOG_PRODUCTS } from "./index";
 import categoriesData from "./categories.json";
 import productsManifest from "./products/manifest.json";
+import catalogMetaJson from "./products/meta.json";
 import { getProductImage } from "@/lib/product-images";
 import type { BrandDirectoryItem, CatalogProduct, ProductCategoryItem } from "@/types";
 
@@ -47,6 +49,22 @@ export interface HomeDataSnapshot {
   sampleProducts: RawProductItem[];
 }
 
+interface CatalogMeta {
+  generatedAt: string;
+  totalExtractedProducts: number;
+  categoryCounts: Record<string, number>;
+  manufacturerCounts: Record<string, number>;
+  categoryChunks: Record<string, number[]>;
+  manufacturerChunks: Record<string, number[]>;
+  brandCounts: Record<string, number>;
+  topBrandsByCategory: Record<
+    string,
+    Array<{ name: string; slug: string; count: number }>
+  >;
+}
+
+const CATALOG_META = catalogMetaJson as unknown as CatalogMeta;
+
 const BRAND_ALIASES: Record<string, string[]> = {
   ge: ["general electric", "ge general electric"],
   "ge-fanuc": ["ge fanuc", "gefanuc"],
@@ -69,13 +87,19 @@ const BRAND_ALIASES: Record<string, string[]> = {
 const cachedSlugs = new Map<string, string>();
 const cachedMfrMatches = new Map<string, boolean>();
 
-let cachedProducts: RawProductItem[] | null = null;
-let cachedUnifiedProducts: UnifiedProductItem[] | null = null;
-let cachedByCategory: Map<string, UnifiedProductItem[]> | null = null;
-let cachedByManufacturer: Map<string, UnifiedProductItem[]> | null = null;
 let cachedBrandsWithCounts: BrandWithCount[] | null = null;
-let cachedProductBySlug: Map<string, RawProductItem> | null = null;
-const cachedTopBrandsByCategory = new Map<string, Array<{ name: string; slug: string; count: number }>>();
+let cachedUnifiedProducts: UnifiedProductItem[] | null = null;
+let cachedAllExtractedProducts: RawProductItem[] | null = null;
+
+const chunkCache = new Map<number, RawProductItem[]>();
+const CHUNK_CACHE_LIMIT = 16;
+const slugBucketCache = new Map<string, Record<string, number>>();
+const SLUG_BUCKET_CACHE_LIMIT = 32;
+const mfrFilterInfoCache = new Map<
+  string,
+  { names: string[]; total: number; chunks: number[] }
+>();
+const MFR_FILTER_CACHE_LIMIT = 64;
 
 export function toSlug(value: string): string {
   const existing = cachedSlugs.get(value);
@@ -104,27 +128,58 @@ export function getProductChunkItems(chunkNumber: number): RawProductItem[] {
   return readChunkItems<RawProductItem>(chunkMeta.file);
 }
 
+function getChunk(chunkNumber: number): RawProductItem[] {
+  const cached = chunkCache.get(chunkNumber);
+  if (cached) {
+    // Refresh LRU position.
+    chunkCache.delete(chunkNumber);
+    chunkCache.set(chunkNumber, cached);
+    return cached;
+  }
+  const items = getProductChunkItems(chunkNumber);
+  chunkCache.set(chunkNumber, items);
+  if (chunkCache.size > CHUNK_CACHE_LIMIT) {
+    const oldestKey = chunkCache.keys().next().value;
+    if (oldestKey !== undefined) chunkCache.delete(oldestKey);
+  }
+  return items;
+}
+
+function getAllChunkNumbers(): number[] {
+  return productsManifest.chunks.map((chunk) => chunk.chunk);
+}
+
+function loadSlugChunk(slug: string): number | undefined {
+  const bucketKey = crypto.createHash("sha1").update(slug).digest("hex").slice(0, 2);
+  let bucket = slugBucketCache.get(bucketKey);
+  if (!bucket) {
+    const bucketPath = path.join(
+      process.cwd(),
+      "src",
+      "data",
+      "products",
+      "slug-index",
+      `${bucketKey}.json`
+    );
+    if (!fs.existsSync(bucketPath)) return undefined;
+    bucket = JSON.parse(fs.readFileSync(bucketPath, "utf8")) as Record<string, number>;
+    slugBucketCache.set(bucketKey, bucket);
+    if (slugBucketCache.size > SLUG_BUCKET_CACHE_LIMIT) {
+      const oldestKey = slugBucketCache.keys().next().value;
+      if (oldestKey !== undefined) slugBucketCache.delete(oldestKey);
+    }
+  }
+  return bucket[slug];
+}
+
 export function getAllExtractedProducts(): RawProductItem[] {
-  if (cachedProducts) return cachedProducts;
+  if (cachedAllExtractedProducts) return cachedAllExtractedProducts;
   const items: RawProductItem[] = [];
   for (const chunk of productsManifest.chunks) {
     items.push(...readChunkItems<RawProductItem>(chunk.file));
   }
-  cachedProducts = items;
+  cachedAllExtractedProducts = items;
   return items;
-}
-
-function getProductBySlugMap(): Map<string, RawProductItem> {
-  if (cachedProductBySlug) return cachedProductBySlug;
-  const map = new Map<string, RawProductItem>();
-  for (const p of getAllExtractedProducts()) {
-    const slug = toSlug(p.partNumberSlug || p.partNumber);
-    if (slug && !map.has(slug)) {
-      map.set(slug, p);
-    }
-  }
-  cachedProductBySlug = map;
-  return map;
 }
 
 export function matchesManufacturer(
@@ -165,13 +220,6 @@ export function matchesManufacturer(
 export function getBrandsWithLiveCounts(): BrandWithCount[] {
   if (cachedBrandsWithCounts) return cachedBrandsWithCounts;
 
-  const products = getAllExtractedProducts();
-  const mfrTally = new Map<string, number>();
-  for (const p of products) {
-    if (!p.manufacturer) continue;
-    mfrTally.set(p.manufacturer, (mfrTally.get(p.manufacturer) ?? 0) + 1);
-  }
-
   const counts = new Array<number>(BRAND_DIRECTORY.length).fill(0);
 
   for (let i = 0; i < BRAND_DIRECTORY.length; i++) {
@@ -182,11 +230,7 @@ export function getBrandsWithLiveCounts(): BrandWithCount[] {
       }
     }
     if (brand.slug !== "various") {
-      for (const [mfrName, mfrCount] of mfrTally.entries()) {
-        if (matchesManufacturer(mfrName, brand.name)) {
-          counts[i] += mfrCount;
-        }
-      }
+      counts[i] += CATALOG_META.brandCounts[brand.slug] ?? 0;
     }
   }
 
@@ -208,12 +252,8 @@ export function getHomeDataSnapshot(): HomeDataSnapshot {
   };
 }
 
-export function getAllUnifiedProducts(): UnifiedProductItem[] {
-  if (cachedUnifiedProducts && cachedUnifiedProducts.length > 0 && cachedUnifiedProducts[0]?.id) {
-    return cachedUnifiedProducts;
-  }
-
-  const curated: UnifiedProductItem[] = CATALOG_PRODUCTS.map((product) => ({
+function curatedToUnified(product: CatalogProduct): UnifiedProductItem {
+  return {
     id: product.id,
     slug: product.slug,
     mpn: product.mpn,
@@ -226,63 +266,141 @@ export function getAllUnifiedProducts(): UnifiedProductItem[] {
     imageAlt: product.imageAlt,
     nsn: null,
     attributes: product.attributes,
-  }));
+  };
+}
 
-  const extracted: UnifiedProductItem[] = getAllExtractedProducts().map((item) => {
-    const mfr = item.manufacturer ?? "Multi-OEM";
-    const slug = toSlug(item.partNumberSlug || item.partNumber);
-    const desc = item.nsn
-      ? `NSN ${item.nsn} · Verified ${mfr} industrial spare supplied with traceability documentation.`
-      : `${mfr} industrial component in ${item.category}, supplied with formal technical quotation.`;
+function rawToUnified(item: RawProductItem): UnifiedProductItem {
+  const mfr = item.manufacturer ?? "Multi-OEM";
+  const slug = toSlug(item.partNumberSlug || item.partNumber);
+  const desc = item.nsn
+    ? `NSN ${item.nsn} — Verified ${mfr} industrial spare supplied with traceability documentation.`
+    : `${mfr} industrial component in ${item.category}, supplied with formal technical quotation.`;
+  return {
+    id: item.url ? `${item.url}#${slug}` : slug,
+    slug,
+    mpn: item.partNumber,
+    manufacturer: mfr,
+    category: item.category,
+    categorySlug: item.categorySlug,
+    title: `${item.partNumber} — ${item.category}`,
+    shortDescription: desc,
+    image: getProductImage(item.categorySlug, item.partNumber),
+    imageAlt: `${item.partNumber} — ${item.category}`,
+    nsn: item.nsn,
+    attributes: [],
+  };
+}
 
-    return {
-      id: item.url,
-      slug,
-      mpn: item.partNumber,
-      manufacturer: mfr,
-      category: item.category,
-      categorySlug: item.categorySlug,
-      title: `${item.partNumber} — ${item.category}`,
-      shortDescription: desc,
-      image: getProductImage(item.categorySlug, item.partNumber),
-      imageAlt: `${item.partNumber} — ${item.category}`,
-      nsn: item.nsn,
-      attributes: [],
-    };
-  });
+function rawMatchesQuery(item: RawProductItem, query: string): boolean {
+  if (!query) return true;
+  const mfr = item.manufacturer ?? "Multi-OEM";
+  const slug = toSlug(item.partNumberSlug || item.partNumber);
+  const title = `${item.partNumber} — ${item.category}`;
+  const desc = item.nsn
+    ? `NSN ${item.nsn} — Verified ${mfr} industrial spare supplied with traceability documentation.`
+    : `${mfr} industrial component in ${item.category}, supplied with formal technical quotation.`;
+  void slug;
+  return (
+    item.partNumber.toLowerCase().includes(query) ||
+    title.toLowerCase().includes(query) ||
+    mfr.toLowerCase().includes(query) ||
+    item.category.toLowerCase().includes(query) ||
+    (item.nsn ?? "").toLowerCase().includes(query) ||
+    desc.toLowerCase().includes(query)
+  );
+}
 
+/** Kept for compatibility; returns curated + extracted products in one list. */
+export function getAllUnifiedProducts(): UnifiedProductItem[] {
+  if (cachedUnifiedProducts) return cachedUnifiedProducts;
+  const curated = CATALOG_PRODUCTS.map(curatedToUnified);
+  const extracted = getAllExtractedProducts().map(rawToUnified);
   cachedUnifiedProducts = [...curated, ...extracted];
   return cachedUnifiedProducts;
 }
 
-function getUnifiedByCategoryMap(): Map<string, UnifiedProductItem[]> {
-  if (cachedByCategory) return cachedByCategory;
-  const map = new Map<string, UnifiedProductItem[]>();
-  for (const item of getAllUnifiedProducts()) {
-    const list = map.get(item.categorySlug);
-    if (list) {
-      list.push(item);
-    } else {
-      map.set(item.categorySlug, [item]);
-    }
-  }
-  cachedByCategory = map;
-  return map;
+function dedupeChunkNumbers(chunks: Iterable<number>): number[] {
+  return [...new Set(chunks)].sort((a, b) => a - b);
 }
 
-function getUnifiedByManufacturerMap(): Map<string, UnifiedProductItem[]> {
-  if (cachedByManufacturer) return cachedByManufacturer;
-  const map = new Map<string, UnifiedProductItem[]>();
-  for (const item of getAllUnifiedProducts()) {
-    const list = map.get(item.manufacturer);
-    if (list) {
-      list.push(item);
-    } else {
-      map.set(item.manufacturer, [item]);
+function getManufacturerFilterInfo(mfrFilters: string[]): {
+  names: string[];
+  total: number;
+  chunks: number[];
+} {
+  const cacheKey = [...mfrFilters].sort().join("\0");
+  const cached = mfrFilterInfoCache.get(cacheKey);
+  if (cached) return cached;
+
+  const names: string[] = [];
+  const chunkSet = new Set<number>();
+  let total = 0;
+  for (const [mfrName, count] of Object.entries(CATALOG_META.manufacturerCounts)) {
+    if (mfrFilters.some((filter) => matchesManufacturer(mfrName, filter))) {
+      names.push(mfrName);
+      total += count;
+      for (const chunkNumber of CATALOG_META.manufacturerChunks[mfrName] ?? []) {
+        chunkSet.add(chunkNumber);
+      }
     }
   }
-  cachedByManufacturer = map;
-  return map;
+
+  const result = { names, total, chunks: dedupeChunkNumbers(chunkSet) };
+  if (mfrFilterInfoCache.size < MFR_FILTER_CACHE_LIMIT) {
+    mfrFilterInfoCache.set(cacheKey, result);
+  }
+  return result;
+}
+
+function getCategoryCandidateChunks(categorySlugs: string[]): number[] {
+  const chunkSet = new Set<number>();
+  for (const slug of categorySlugs) {
+    for (const chunkNumber of CATALOG_META.categoryChunks[slug] ?? []) {
+      chunkSet.add(chunkNumber);
+    }
+  }
+  return dedupeChunkNumbers(chunkSet);
+}
+
+function intersectChunkLists(a: number[], b: number[]): number[] {
+  if (a.length === 0 || b.length === 0) return [];
+  const setB = new Set(b);
+  return a.filter((n) => setB.has(n));
+}
+
+function getCandidateChunkNumbers(
+  categorySlugs: string[],
+  mfrFilters: string[]
+): number[] {
+  if (mfrFilters.length > 0 && categorySlugs.length > 0) {
+    return intersectChunkLists(
+      getManufacturerFilterInfo(mfrFilters).chunks,
+      getCategoryCandidateChunks(categorySlugs)
+    );
+  }
+  if (mfrFilters.length > 0) {
+    return getManufacturerFilterInfo(mfrFilters).chunks;
+  }
+  if (categorySlugs.length > 0) {
+    return getCategoryCandidateChunks(categorySlugs);
+  }
+  return getAllChunkNumbers();
+}
+
+function rawMatchesFacets(
+  item: RawProductItem,
+  categorySet: Set<string>,
+  mfrFilters: string[],
+  hasCategoryFilter: boolean,
+  hasMfrFilter: boolean
+): boolean {
+  if (!item.manufacturer && hasMfrFilter) return false;
+  if (hasCategoryFilter && !categorySet.has(item.categorySlug)) return false;
+  if (hasMfrFilter) {
+    const mfr = item.manufacturer ?? "Multi-OEM";
+    if (!mfrFilters.some((filter) => matchesManufacturer(mfr, filter))) return false;
+  }
+  return true;
 }
 
 export function queryProducts({
@@ -303,82 +421,203 @@ export function queryProducts({
   pageSize?: number;
 }) {
   const query = q.trim().toLowerCase();
-  const normCats = (Array.isArray(categorySlug) ? categorySlug : [categorySlug])
-    .map((c) => toSlug(c))
-    .filter(Boolean);
-  const mfrFilters = (Array.isArray(manufacturer) ? manufacturer : [manufacturer])
-    .map((m) => m.trim())
-    .filter(Boolean);
-  const attrFilters = (Array.isArray(attribute) ? attribute : [attribute])
-    .map((a) => a.trim())
-    .filter(Boolean);
+  const normCats = [
+    ...new Set(
+      (Array.isArray(categorySlug) ? categorySlug : [categorySlug])
+        .map((c) => toSlug(c))
+        .filter(Boolean)
+    ),
+  ];
+  const mfrFilters = [
+    ...new Set(
+      (Array.isArray(manufacturer) ? manufacturer : [manufacturer])
+        .map((m) => m.trim())
+        .filter(Boolean)
+    ),
+  ];
+  const attrFilters = [
+    ...new Set(
+      (Array.isArray(attribute) ? attribute : [attribute])
+        .map((a) => a.trim())
+        .filter(Boolean)
+    ),
+  ];
 
-  let sourcePool: UnifiedProductItem[];
-  if (mfrFilters.length > 0) {
-    const byMfr = getUnifiedByManufacturerMap();
-    const matchedPool: UnifiedProductItem[] = [];
-    for (const [mfrName, items] of byMfr) {
-      if (mfrFilters.some((m) => matchesManufacturer(mfrName, m))) {
-        for (const item of items) {
-          matchedPool.push(item);
-        }
-      }
-    }
-    sourcePool = matchedPool;
-  } else {
-    const byCat = getUnifiedByCategoryMap();
-    sourcePool =
-      normCats.length === 1
-        ? (byCat.get(normCats[0]) ?? [])
-        : normCats.length > 1
-          ? normCats.flatMap((slug) => byCat.get(slug) ?? [])
-          : getAllUnifiedProducts();
-  }
+  const categorySet = new Set(normCats);
+  const hasCategoryFilter = normCats.length > 0;
+  const hasMfrFilter = mfrFilters.length > 0;
+  const hasAttrFilter = attrFilters.length > 0;
 
-  const filtered = sourcePool.filter((item) => {
-    if (normCats.length > 0 && !normCats.includes(item.categorySlug)) {
+  const curatedPool: UnifiedProductItem[] = CATALOG_PRODUCTS.map(curatedToUnified);
+  const curatedMatches = curatedPool.filter((item) => {
+    if (hasCategoryFilter && !categorySet.has(item.categorySlug)) return false;
+    if (hasMfrFilter && !mfrFilters.some((m) => matchesManufacturer(item.manufacturer, m))) {
       return false;
     }
-
     if (
-      attrFilters.length > 0 &&
+      hasAttrFilter &&
       !attrFilters.some((attr) => item.attributes.includes(attr))
     ) {
       return false;
     }
-
-    if (!query) return true;
-    return (
-      item.mpn.toLowerCase().includes(query) ||
-      item.title.toLowerCase().includes(query) ||
-      item.manufacturer.toLowerCase().includes(query) ||
-      item.category.toLowerCase().includes(query) ||
-      (item.nsn ?? "").toLowerCase().includes(query) ||
-      item.shortDescription.toLowerCase().includes(query)
-    );
+    if (
+      query &&
+      !(
+        item.mpn.toLowerCase().includes(query) ||
+        item.title.toLowerCase().includes(query) ||
+        item.manufacturer.toLowerCase().includes(query) ||
+        item.category.toLowerCase().includes(query) ||
+        (item.nsn ?? "").toLowerCase().includes(query) ||
+        item.shortDescription.toLowerCase().includes(query)
+      )
+    ) {
+      return false;
+    }
+    return true;
   });
 
+  const safePageSize = Math.min(Math.max(pageSize, 1), 100);
+  const requestedPage = Math.max(page, 1);
+
+  // Extracted products cannot satisfy attribute filters (their attributes list is empty).
+  const extractedPossible = !hasAttrFilter;
+
+  let candidateChunks: number[] = [];
+  let knownExtractedTotal: number | null = null;
+
+  if (extractedPossible) {
+    candidateChunks = getCandidateChunkNumbers(normCats, mfrFilters);
+    if (!query) {
+      if (!hasCategoryFilter && !hasMfrFilter) {
+        knownExtractedTotal = CATALOG_META.totalExtractedProducts;
+      } else if (hasCategoryFilter && !hasMfrFilter) {
+        knownExtractedTotal = normCats.reduce(
+          (sum, slug) => sum + (CATALOG_META.categoryCounts[slug] ?? 0),
+          0
+        );
+      } else if (hasMfrFilter && !hasCategoryFilter) {
+        knownExtractedTotal = getManufacturerFilterInfo(mfrFilters).total;
+      }
+    }
+  }
+
+  const buildResponse = (matched: UnifiedProductItem[], totalOverride?: number) => {
+    const total = totalOverride ?? matched.length;
+    const totalPages = Math.max(1, Math.ceil(total / safePageSize));
+    const safePage = Math.min(requestedPage, totalPages);
+
+    let sorted = matched;
+    if (sort === "name-asc") {
+      sorted = [...matched].sort((a, b) =>
+        a.title < b.title ? -1 : a.title > b.title ? 1 : 0
+      );
+    } else if (sort === "manufacturer-asc") {
+      sorted = [...matched].sort((a, b) =>
+        a.manufacturer < b.manufacturer
+          ? -1
+          : a.manufacturer > b.manufacturer
+            ? 1
+            : 0
+      );
+    }
+
+    return {
+      total,
+      page: safePage,
+      pageSize: safePageSize,
+      totalPages,
+      items: sorted.slice((safePage - 1) * safePageSize, safePage * safePageSize),
+    };
+  };
+
+  // Fast streaming path for relevance-sorted queries with no free-text search.
+  if (query === "" && sort === "relevance" && extractedPossible && knownExtractedTotal !== null) {
+    const total = curatedMatches.length + knownExtractedTotal;
+    const totalPages = Math.max(1, Math.ceil(total / safePageSize));
+    const safePage = Math.min(requestedPage, totalPages);
+    const start = (safePage - 1) * safePageSize;
+    const end = start + safePageSize;
+
+    const items: UnifiedProductItem[] = [];
+    if (start < curatedMatches.length) {
+      items.push(...curatedMatches.slice(start, Math.min(end, curatedMatches.length)));
+    }
+
+    const extractedOffset = Math.max(0, start - curatedMatches.length);
+    const extractedNeeded = Math.max(0, end - Math.max(start, curatedMatches.length));
+
+    if (extractedNeeded > 0 && knownExtractedTotal > 0) {
+      let skipped = 0;
+      let collected = 0;
+      outer: for (const chunkNumber of candidateChunks) {
+        const chunkItems = getChunk(chunkNumber);
+        for (const item of chunkItems) {
+          if (!rawMatchesFacets(item, categorySet, mfrFilters, hasCategoryFilter, hasMfrFilter)) {
+            continue;
+          }
+          if (skipped < extractedOffset) {
+            skipped++;
+            continue;
+          }
+          items.push(rawToUnified(item));
+          collected++;
+          if (collected >= extractedNeeded) break outer;
+        }
+      }
+    }
+
+    return {
+      total,
+      page: safePage,
+      pageSize: safePageSize,
+      totalPages,
+      items,
+    };
+  }
+
+  // Collect matching products (free-text search, explicit sorting, or facet
+  // combinations whose count isn't precomputed).
+  const extractedMatches: UnifiedProductItem[] = [];
+  if (extractedPossible) {
+    for (const chunkNumber of candidateChunks) {
+      const chunkItems = getChunk(chunkNumber);
+      for (const item of chunkItems) {
+        if (!rawMatchesFacets(item, categorySet, mfrFilters, hasCategoryFilter, hasMfrFilter)) {
+          continue;
+        }
+        if (query && !rawMatchesQuery(item, query)) continue;
+        extractedMatches.push(rawToUnified(item));
+      }
+    }
+  }
+
+  const combined = [...curatedMatches, ...extractedMatches];
+
+  if (sort === "relevance") {
+    return buildResponse(combined, combined.length);
+  }
+
+  // Sorting requires the full matching list; avoid re-sorting twice.
   const sorted =
     sort === "name-asc"
-      ? [...filtered].sort((a, b) => (a.title < b.title ? -1 : a.title > b.title ? 1 : 0))
-      : sort === "manufacturer-asc"
-        ? [...filtered].sort((a, b) =>
-            a.manufacturer < b.manufacturer ? -1 : a.manufacturer > b.manufacturer ? 1 : 0
-          )
-        : filtered;
-
-  const safePageSize = Math.min(Math.max(pageSize, 1), 100);
+      ? [...combined].sort((a, b) => (a.title < b.title ? -1 : a.title > b.title ? 1 : 0))
+      : [...combined].sort((a, b) =>
+          a.manufacturer < b.manufacturer
+            ? -1
+            : a.manufacturer > b.manufacturer
+              ? 1
+              : 0
+        );
   const total = sorted.length;
   const totalPages = Math.max(1, Math.ceil(total / safePageSize));
-  const safePage = Math.min(Math.max(page, 1), totalPages);
-  const items = sorted.slice((safePage - 1) * safePageSize, safePage * safePageSize);
+  const safePage = Math.min(requestedPage, totalPages);
 
   return {
     total,
     page: safePage,
     pageSize: safePageSize,
     totalPages,
-    items,
+    items: sorted.slice((safePage - 1) * safePageSize, safePage * safePageSize),
   };
 }
 
@@ -407,37 +646,8 @@ export function getTopBrandsForCategory(
   limit = 8
 ): Array<{ name: string; slug: string; count: number }> {
   const normSlug = toSlug(categorySlug);
-  const cacheKey = `${normSlug}:${limit}`;
-  const cached = cachedTopBrandsByCategory.get(cacheKey);
-  if (cached) return cached;
-
-  const categoryItems = getUnifiedByCategoryMap().get(normSlug) ?? [];
-  if (categoryItems.length === 0) return [];
-
-  const mfrTally = new Map<string, number>();
-  for (const item of categoryItems) {
-    mfrTally.set(item.manufacturer, (mfrTally.get(item.manufacturer) ?? 0) + 1);
-  }
-
-  const counts: Array<{ name: string; slug: string; count: number }> = [];
-  for (const brand of BRAND_DIRECTORY) {
-    if (brand.slug === "various") continue;
-    let count = 0;
-    for (const [mfrName, mfrCount] of mfrTally) {
-      if (matchesManufacturer(mfrName, brand.name)) {
-        count += mfrCount;
-      }
-    }
-    if (count > 0) {
-      counts.push({ name: brand.name, slug: brand.slug, count });
-    }
-  }
-
-  const result = counts
-    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
-    .slice(0, limit);
-  cachedTopBrandsByCategory.set(cacheKey, result);
-  return result;
+  const stored = CATALOG_META.topBrandsByCategory[normSlug] ?? [];
+  return stored.slice(0, limit);
 }
 
 export function resolveProductBySlug(slug: string): {
@@ -454,7 +664,11 @@ export function resolveProductBySlug(slug: string): {
     return { product: curated, related };
   }
 
-  const raw = getProductBySlugMap().get(normSlug);
+  const chunkNumber = loadSlugChunk(normSlug);
+  if (chunkNumber === undefined) return null;
+  const raw = getChunk(chunkNumber).find(
+    (item) => toSlug(item.partNumberSlug || item.partNumber) === normSlug
+  );
   if (!raw) return null;
 
   const productImage = getProductImage(raw.categorySlug, raw.partNumber);

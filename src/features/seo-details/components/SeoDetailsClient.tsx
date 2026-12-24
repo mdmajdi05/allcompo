@@ -291,6 +291,7 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
   const [selectedType, setSelectedType] = useState<"All" | SeoPageType>("All");
   const [selectedStatus, setSelectedStatus] = useState<"All" | SeoStatus>("All");
   const [expandedIds, setExpandedIds] = useState<string[]>([report.records[0]?.id ?? "home"]);
+  const [showAllRoutes, setShowAllRoutes] = useState(false);
   const [keywordSearch, setKeywordSearch] = useState("");
   const [keywordIntent, setKeywordIntent] = useState<string>("All");
   const [keywordPriority, setKeywordPriority] = useState<string>("All");
@@ -337,6 +338,8 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
     });
   }, [report.records, searchQuery, selectedType, selectedStatus]);
 
+  const visibleRecords = showAllRoutes ? filteredRecords : filteredRecords.slice(0, 25);
+
   function toggleRow(id: string) {
     setExpandedIds((prev) =>
       prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
@@ -344,7 +347,7 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
   }
 
   function expandAllVisible() {
-    setExpandedIds(filteredRecords.map((r) => r.id));
+    setExpandedIds(visibleRecords.map((r) => r.id));
   }
 
   function collapseAll() {
@@ -525,7 +528,8 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <h2 id="routes-heading" className="text-lg font-bold text-[#0b2545]">
-                2. URL, Slug &amp; Meta Information ({filteredRecords.length} shown)
+                2. URL, Slug &amp; Meta Information ({visibleRecords.length} of{" "}
+                {filteredRecords.length} shown)
               </h2>
               <p className="mt-1 text-xs text-[#64748b]">
                 Click any row&rsquo;s <strong>Inspect</strong> button to expand full Meta,
@@ -628,7 +632,7 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
                       </td>
                     </tr>
                   ) : (
-                    filteredRecords.map((record) => {
+                    visibleRecords.map((record) => {
                       const isExpanded = expandedIds.includes(record.id);
                       const sectionGroup = resolvePageSectionGroup(record, report.pageSections);
                       return (
@@ -645,6 +649,45 @@ export function SeoDetailsClient({ report }: SeoDetailsClientProps) {
                 </tbody>
               </table>
             </div>
+
+            {filteredRecords.length > 25 ? (
+              <div className="flex flex-col items-center justify-between gap-3 border-t border-[#e2e8f0] bg-[#f8fafc] px-4 py-3 text-xs sm:flex-row">
+                <span className="text-[#64748b]">
+                  Showing{" "}
+                  <span className="font-semibold text-[#0b2545]">
+                    {visibleRecords.length}
+                  </span>{" "}
+                  of{" "}
+                  <span className="font-semibold text-[#0b2545]">
+                    {filteredRecords.length}
+                  </span>{" "}
+                  routes
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setShowAllRoutes((prev) => !prev)}
+                  className="inline-flex items-center gap-1.5 rounded-md border border-[#cbd5e1] bg-white px-3 py-1.5 font-semibold text-[#0b2545] transition-colors hover:border-[#1d4ed8] hover:text-[#1d4ed8]"
+                >
+                  <span>
+                    {showAllRoutes
+                      ? "Show Less"
+                      : `Show More (${filteredRecords.length - 25} more)`}
+                  </span>
+                  <svg
+                    className={`h-3.5 w-3.5 transition-transform ${
+                      showAllRoutes ? "rotate-180" : ""
+                    }`}
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" d="m6 9 6 6 6-6" />
+                  </svg>
+                </button>
+              </div>
+            ) : null}
           </div>
 
           <p className="mt-3 text-xs text-[#64748b]">

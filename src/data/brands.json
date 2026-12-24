@@ -66,7 +66,7 @@
       "name": "Various",
       "sector": "Turbines & Power Generation",
       "origin": "Global · Multi-OEM",
-      "partsCount": 800,
+      "partsCount": 806,
       "logo": "/brands/various.webp",
       "description": "Qualified multi-vendor standard hardware, gaskets, fasteners, and cross-referenced plant spares.",
       "productLines": [
@@ -74,8 +74,10 @@
         "Gaskets & Seals",
         "Cross-Reference Spares"
       ],
-      "inCatalog": false,
-      "aliases": [],
+      "inCatalog": true,
+      "aliases": [
+        "Generic"
+      ],
       "apps": [
         "app1"
       ]
@@ -322,7 +324,7 @@
       "name": "ABB",
       "sector": "Automation & Controls",
       "origin": "Switzerland · Electrification",
-      "partsCount": 1901,
+      "partsCount": 26901,
       "logo": "/brands/abb.webp",
       "description": "AF series motor contactors, Tmax moulded case circuit breakers, VFDs, and DCS I/O modules.",
       "productLines": [
@@ -469,7 +471,7 @@
       "name": "Honeywell",
       "sector": "Instrumentation & Monitoring",
       "origin": "USA · Process Control",
-      "partsCount": 1984,
+      "partsCount": 12185,
       "logo": "/brands/honeywell.webp",
       "description": "SmartLine pressure transmitters, Experion DCS cards, flame detectors, and limit switches.",
       "productLines": [
@@ -477,7 +479,7 @@
         "Flame Detectors",
         "DCS I/O Cards"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [
         "Honeywell Aerospace"
       ],
@@ -492,7 +494,7 @@
       "name": "AMETEK",
       "sector": "Instrumentation & Monitoring",
       "origin": "USA · Analytical & Test",
-      "partsCount": 565,
+      "partsCount": 567,
       "logo": "/brands/ametek.webp",
       "description": "Process gas analyzers, moisture sensors, pressure gauges, and calibration instrumentation.",
       "productLines": [
@@ -500,7 +502,7 @@
         "Pressure Calibrators",
         "Moisture Probes"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1",
@@ -513,7 +515,7 @@
       "name": "Bently Nevada",
       "sector": "Instrumentation & Monitoring",
       "origin": "USA · Vibration Monitoring",
-      "partsCount": 429,
+      "partsCount": 27844,
       "logo": "/brands/bently-nevada.webp",
       "description": "3500 series proximity probes, proximitor sensors, extension cables, and rack monitor cards.",
       "productLines": [
@@ -521,9 +523,10 @@
         "Proximity Probes",
         "Proximitor Sensors"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [
-        "Bently Nevada (Baker Hughes)"
+        "Bently Nevada (Baker Hughes)",
+        "Bently"
       ],
       "apps": [
         "app1",
@@ -580,7 +583,7 @@
       "name": "Rosemount",
       "sector": "Instrumentation & Monitoring",
       "origin": "USA · Emerson Measurement",
-      "partsCount": 39,
+      "partsCount": 501961,
       "logo": "/brands/rosemount.webp",
       "description": "3051 differential pressure transmitters, RTD temperature assemblies, and radar level meters.",
       "productLines": [
@@ -588,7 +591,7 @@
         "Temperature Sensors",
         "Level Gauges"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1",
@@ -601,7 +604,7 @@
       "name": "Panametrics",
       "sector": "Instrumentation & Monitoring",
       "origin": "USA · Ultrasonic Flow & Moisture",
-      "partsCount": 19,
+      "partsCount": 100899,
       "logo": "/brands/panametrics.webp",
       "description": "Ultrasonic flow transducers, hygrometers, and oxygen/moisture process analyzers.",
       "productLines": [
@@ -609,7 +612,7 @@
         "Moisture Probes",
         "Gas Analyzers"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1",
@@ -813,7 +816,7 @@
       "name": "Fluke",
       "sector": "Instrumentation & Monitoring",
       "origin": "USA · Calibration & Test",
-      "partsCount": 148,
+      "partsCount": 153,
       "logo": "/brands/fluke.webp",
       "description": "Documenting HART process calibrators, True-RMS multimeters, and field diagnostic kits.",
       "productLines": [
@@ -13299,7 +13302,7 @@
       "name": "Autonics",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 23,
       "logo": "/brands/various.webp",
       "description": "Autonics industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -13307,7 +13310,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -13819,7 +13822,7 @@
       "name": "BrainChild",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 10,
       "logo": "/brands/various.webp",
       "description": "BrainChild industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -13827,7 +13830,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -14019,7 +14022,7 @@
       "name": "Carlo Gavazzi",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 24,
       "logo": "/brands/various.webp",
       "description": "Carlo Gavazzi industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -14027,7 +14030,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -14199,7 +14202,7 @@
       "name": "Chino",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 1,
       "logo": "/brands/various.webp",
       "description": "Chino industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -14207,7 +14210,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -14719,7 +14722,7 @@
       "name": "Druck",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 92361,
       "logo": "/brands/various.webp",
       "description": "Druck industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -14727,7 +14730,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -14819,7 +14822,7 @@
       "name": "E+E Elektronik",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 11,
       "logo": "/brands/various.webp",
       "description": "E+E Elektronik industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -14827,7 +14830,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -15019,7 +15022,7 @@
       "name": "Emerson",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 6,
       "logo": "/brands/various.webp",
       "description": "Emerson industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -15027,7 +15030,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -15059,7 +15062,7 @@
       "name": "Endress+Hauser",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 1752,
       "logo": "/brands/various.webp",
       "description": "Endress+Hauser industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -15067,7 +15070,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -15379,7 +15382,7 @@
       "name": "Fisher",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 1,
       "logo": "/brands/various.webp",
       "description": "Fisher industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -15387,7 +15390,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -15439,7 +15442,7 @@
       "name": "Flowline",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 5,
       "logo": "/brands/various.webp",
       "description": "Flowline industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -15447,7 +15450,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -15539,7 +15542,7 @@
       "name": "Fuji Electric",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 78142,
       "logo": "/brands/various.webp",
       "description": "Fuji Electric industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -15547,8 +15550,10 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
-      "aliases": [],
+      "inCatalog": true,
+      "aliases": [
+        "Fuji"
+      ],
       "apps": [
         "app1"
       ]
@@ -15759,7 +15764,7 @@
       "name": "Georg Fischer",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 3538,
       "logo": "/brands/various.webp",
       "description": "Georg Fischer industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -15767,8 +15772,10 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
-      "aliases": [],
+      "inCatalog": true,
+      "aliases": [
+        "Georg"
+      ],
       "apps": [
         "app1"
       ]
@@ -15799,7 +15806,7 @@
       "name": "GF Signet",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 621,
       "logo": "/brands/various.webp",
       "description": "GF Signet industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -15807,8 +15814,11 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
-      "aliases": [],
+      "inCatalog": true,
+      "aliases": [
+        "Georg Fischer / GF Signet",
+        "GF"
+      ],
       "apps": [
         "app1"
       ]
@@ -16479,7 +16489,7 @@
       "name": "INOR",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 4,
       "logo": "/brands/various.webp",
       "description": "INOR industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -16487,7 +16497,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -17159,7 +17169,7 @@
       "name": "Kobold",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 97,
       "logo": "/brands/various.webp",
       "description": "Kobold industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -17167,7 +17177,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -17219,7 +17229,7 @@
       "name": "Krohne",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 236586,
       "logo": "/brands/various.webp",
       "description": "Krohne industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -17227,7 +17237,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -17999,7 +18009,7 @@
       "name": "Michell Instruments",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 15,
       "logo": "/brands/various.webp",
       "description": "Michell Instruments industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -18007,7 +18017,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -18019,7 +18029,7 @@
       "name": "Micro Motion by Emerson",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 76681,
       "logo": "/brands/various.webp",
       "description": "Micro Motion by Emerson industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -18027,8 +18037,10 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
-      "aliases": [],
+      "inCatalog": true,
+      "aliases": [
+        "Micro"
+      ],
       "apps": [
         "app1"
       ]
@@ -18299,7 +18311,7 @@
       "name": "MTL Instruments",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 21,
       "logo": "/brands/various.webp",
       "description": "MTL Instruments industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -18307,7 +18319,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -19339,7 +19351,7 @@
       "name": "RAE Systems by Honeywell",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 3,
       "logo": "/brands/various.webp",
       "description": "RAE Systems by Honeywell industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -19347,8 +19359,10 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
-      "aliases": [],
+      "inCatalog": true,
+      "aliases": [
+        "RAE Systems"
+      ],
       "apps": [
         "app1"
       ]
@@ -19519,7 +19533,7 @@
       "name": "Rki Instruments",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 8,
       "logo": "/brands/various.webp",
       "description": "Rki Instruments industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -19527,7 +19541,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -19599,7 +19613,7 @@
       "name": "Rotronic",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 9,
       "logo": "/brands/various.webp",
       "description": "Rotronic industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -19607,7 +19621,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -20239,7 +20253,7 @@
       "name": "SOLAHD by Emerson",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 4,
       "logo": "/brands/various.webp",
       "description": "SOLAHD by Emerson industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -20247,8 +20261,10 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
-      "aliases": [],
+      "inCatalog": true,
+      "aliases": [
+        "SolaHD"
+      ],
       "apps": [
         "app1"
       ]
@@ -20639,7 +20655,7 @@
       "name": "Testo",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 10,
       "logo": "/brands/various.webp",
       "description": "Testo industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -20647,7 +20663,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -21079,7 +21095,7 @@
       "name": "VEGA",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 5,
       "logo": "/brands/various.webp",
       "description": "VEGA industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -21087,7 +21103,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -21419,7 +21435,7 @@
       "name": "WIKA",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 1,
       "logo": "/brands/various.webp",
       "description": "WIKA industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -21427,7 +21443,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -21519,7 +21535,7 @@
       "name": "Yokogawa",
       "sector": "Instrumentation & Monitoring",
       "origin": "Global · Industrial Instrumentation",
-      "partsCount": 0,
+      "partsCount": 10,
       "logo": "/brands/various.webp",
       "description": "Yokogawa industrial instrumentation, automation sensors, valves, and OEM replacement spares.",
       "productLines": [
@@ -21527,7 +21543,7 @@
         "Automation & Controls",
         "OEM Spares"
       ],
-      "inCatalog": false,
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"
@@ -21628,6 +21644,1474 @@
         "OEM Spares"
       ],
       "inCatalog": false,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-watlow",
+      "slug": "watlow",
+      "name": "Watlow",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 169048,
+      "logo": "/brands/various.webp",
+      "description": "Watlow industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-ashcroft",
+      "slug": "ashcroft",
+      "name": "Ashcroft",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 111022,
+      "logo": "/brands/various.webp",
+      "description": "Ashcroft industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-additel",
+      "slug": "additel",
+      "name": "Additel",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 17011,
+      "logo": "/brands/various.webp",
+      "description": "Additel industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-aalborg",
+      "slug": "aalborg",
+      "name": "Aalborg",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 10412,
+      "logo": "/brands/various.webp",
+      "description": "Aalborg industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-dynasonics",
+      "slug": "dynasonics",
+      "name": "Dynasonics",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 5000,
+      "logo": "/brands/various.webp",
+      "description": "Dynasonics industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-alliance-sensors-group",
+      "slug": "alliance-sensors-group",
+      "name": "Alliance Sensors Group",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2884,
+      "logo": "/brands/various.webp",
+      "description": "Alliance Sensors Group industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [
+        "Alliance"
+      ],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-hedland",
+      "slug": "hedland",
+      "name": "Hedland",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2414,
+      "logo": "/brands/various.webp",
+      "description": "Hedland industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-noshok",
+      "slug": "noshok",
+      "name": "NOSHOK",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1705,
+      "logo": "/brands/various.webp",
+      "description": "NOSHOK industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-aci",
+      "slug": "aci",
+      "name": "ACI",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 565,
+      "logo": "/brands/various.webp",
+      "description": "ACI industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-bourdon",
+      "slug": "bourdon",
+      "name": "Bourdon",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 416,
+      "logo": "/brands/various.webp",
+      "description": "Bourdon industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-alicat-scientific",
+      "slug": "alicat-scientific",
+      "name": "Alicat Scientific",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 394,
+      "logo": "/brands/various.webp",
+      "description": "Alicat Scientific industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [
+        "Alicat"
+      ],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-emerson-pacsystems",
+      "slug": "emerson-pacsystems",
+      "name": "Emerson PACSystems",
+      "sector": "Automation & Controls",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 388,
+      "logo": "/brands/various.webp",
+      "description": "Emerson PACSystems industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-extech",
+      "slug": "extech",
+      "name": "Extech",
+      "sector": "Electrical & Motors",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 131,
+      "logo": "/brands/various.webp",
+      "description": "Extech industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-adash",
+      "slug": "adash",
+      "name": "Adash",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 61,
+      "logo": "/brands/various.webp",
+      "description": "Adash industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-accentpdir",
+      "slug": "accentpdir",
+      "name": "AccentPDIR",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 50,
+      "logo": "/brands/various.webp",
+      "description": "AccentPDIR industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-aemc",
+      "slug": "aemc",
+      "name": "AEMC",
+      "sector": "Electrical & Motors",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 47,
+      "logo": "/brands/various.webp",
+      "description": "AEMC industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-accumac",
+      "slug": "accumac",
+      "name": "AccuMac",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 39,
+      "logo": "/brands/various.webp",
+      "description": "AccuMac industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-turbines-inc",
+      "slug": "turbines-inc",
+      "name": "Turbines, Inc.",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 33,
+      "logo": "/brands/various.webp",
+      "description": "Turbines, Inc. industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-keller",
+      "slug": "keller",
+      "name": "Keller",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 32,
+      "logo": "/brands/various.webp",
+      "description": "Keller industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-blancett",
+      "slug": "blancett",
+      "name": "Blancett",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 29,
+      "logo": "/brands/various.webp",
+      "description": "Blancett industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-accurate-thermal-systems",
+      "slug": "accurate-thermal-systems",
+      "name": "Accurate Thermal Systems",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 25,
+      "logo": "/brands/various.webp",
+      "description": "Accurate Thermal Systems industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [
+        "Accurate"
+      ],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-pulsar-measurement-trading-name-of-greyline",
+      "slug": "pulsar-measurement-trading-name-of-greyline",
+      "name": "Pulsar Measurement, Trading Name of Greyline",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 24,
+      "logo": "/brands/various.webp",
+      "description": "Pulsar Measurement, Trading Name of Greyline industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-convectronics",
+      "slug": "convectronics",
+      "name": "Convectronics",
+      "sector": "Electrical & Motors",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 19,
+      "logo": "/brands/various.webp",
+      "description": "Convectronics industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-define-instruments",
+      "slug": "define-instruments",
+      "name": "Define Instruments",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 17,
+      "logo": "/brands/various.webp",
+      "description": "Define Instruments industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-teledyne-flir",
+      "slug": "teledyne-flir",
+      "name": "Teledyne FLIR",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 17,
+      "logo": "/brands/various.webp",
+      "description": "Teledyne FLIR industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-pie-practical-instrument-electronics",
+      "slug": "pie-practical-instrument-electronics",
+      "name": "PIE Practical Instrument Electronics",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 15,
+      "logo": "/brands/various.webp",
+      "description": "PIE Practical Instrument Electronics industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [
+        "PIE"
+      ],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-flocat",
+      "slug": "flocat",
+      "name": "FloCat",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 14,
+      "logo": "/brands/various.webp",
+      "description": "FloCat industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-vpinstruments",
+      "slug": "vpinstruments",
+      "name": "VPInstruments",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 14,
+      "logo": "/brands/various.webp",
+      "description": "VPInstruments industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-wilcoxon-sensing-technologies",
+      "slug": "wilcoxon-sensing-technologies",
+      "name": "Wilcoxon Sensing Technologies",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 14,
+      "logo": "/brands/various.webp",
+      "description": "Wilcoxon Sensing Technologies industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-hobo-data-loggers-by-onset",
+      "slug": "hobo-data-loggers-by-onset",
+      "name": "HOBO Data Loggers by Onset",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 13,
+      "logo": "/brands/various.webp",
+      "description": "HOBO Data Loggers by Onset industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-erbessd",
+      "slug": "erbessd",
+      "name": "Erbessd",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 12,
+      "logo": "/brands/various.webp",
+      "description": "Erbessd industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-optris",
+      "slug": "optris",
+      "name": "Optris",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 8,
+      "logo": "/brands/various.webp",
+      "description": "Optris industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-pyxis",
+      "slug": "pyxis",
+      "name": "Pyxis",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 8,
+      "logo": "/brands/various.webp",
+      "description": "Pyxis industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-flomec-gpi",
+      "slug": "flomec-gpi",
+      "name": "Flomec GPI",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 7,
+      "logo": "/brands/various.webp",
+      "description": "Flomec GPI industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-waygate-technologies",
+      "slug": "waygate-technologies",
+      "name": "Waygate Technologies",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 6,
+      "logo": "/brands/various.webp",
+      "description": "Waygate Technologies industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-honeywell-bw",
+      "slug": "honeywell-bw",
+      "name": "Honeywell BW",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 5,
+      "logo": "/brands/various.webp",
+      "description": "Honeywell BW industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-seametrics",
+      "slug": "seametrics",
+      "name": "Seametrics",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 5,
+      "logo": "/brands/various.webp",
+      "description": "Seametrics industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-armstrong-international",
+      "slug": "armstrong-international",
+      "name": "Armstrong International",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 4,
+      "logo": "/brands/various.webp",
+      "description": "Armstrong International industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-core-sensors",
+      "slug": "core-sensors",
+      "name": "Core Sensors",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 4,
+      "logo": "/brands/various.webp",
+      "description": "Core Sensors industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-hf-scientific",
+      "slug": "hf-scientific",
+      "name": "HF Scientific",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 4,
+      "logo": "/brands/various.webp",
+      "description": "HF Scientific industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-shaw-moisture-meters",
+      "slug": "shaw-moisture-meters",
+      "name": "Shaw Moisture Meters",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 4,
+      "logo": "/brands/various.webp",
+      "description": "Shaw Moisture Meters industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-telaire",
+      "slug": "telaire",
+      "name": "Telaire",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 4,
+      "logo": "/brands/various.webp",
+      "description": "Telaire industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-cosa-xentaur",
+      "slug": "cosa-xentaur",
+      "name": "COSA Xentaur",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 3,
+      "logo": "/brands/various.webp",
+      "description": "COSA Xentaur industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-crystal-engineering",
+      "slug": "crystal-engineering",
+      "name": "Crystal Engineering",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 3,
+      "logo": "/brands/various.webp",
+      "description": "Crystal Engineering industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-dakota-ndt",
+      "slug": "dakota-ndt",
+      "name": "Dakota NDT",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 3,
+      "logo": "/brands/various.webp",
+      "description": "Dakota NDT industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-ikm-instrutek",
+      "slug": "ikm-instrutek",
+      "name": "IKM Instrutek",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 3,
+      "logo": "/brands/various.webp",
+      "description": "IKM Instrutek industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-kpsi-level-transducers",
+      "slug": "kpsi-level-transducers",
+      "name": "KPSI Level Transducers",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 3,
+      "logo": "/brands/various.webp",
+      "description": "KPSI Level Transducers industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-scansense",
+      "slug": "scansense",
+      "name": "ScanSense",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 3,
+      "logo": "/brands/various.webp",
+      "description": "ScanSense industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-badger-meter",
+      "slug": "badger-meter",
+      "name": "Badger Meter",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2,
+      "logo": "/brands/various.webp",
+      "description": "Badger Meter industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-flexim",
+      "slug": "flexim",
+      "name": "Flexim",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2,
+      "logo": "/brands/various.webp",
+      "description": "Flexim industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-flo-tech",
+      "slug": "flo-tech",
+      "name": "Flo-tech",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2,
+      "logo": "/brands/various.webp",
+      "description": "Flo-tech industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-icon-process-controls",
+      "slug": "icon-process-controls",
+      "name": "ICON Process Controls",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2,
+      "logo": "/brands/various.webp",
+      "description": "ICON Process Controls industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-kep",
+      "slug": "kep",
+      "name": "KEP",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2,
+      "logo": "/brands/various.webp",
+      "description": "KEP industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-macnaught",
+      "slug": "macnaught",
+      "name": "Macnaught",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2,
+      "logo": "/brands/various.webp",
+      "description": "Macnaught industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-protimeter",
+      "slug": "protimeter",
+      "name": "Protimeter",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2,
+      "logo": "/brands/various.webp",
+      "description": "Protimeter industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-raytek",
+      "slug": "raytek",
+      "name": "Raytek",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2,
+      "logo": "/brands/various.webp",
+      "description": "Raytek industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-ysi",
+      "slug": "ysi",
+      "name": "YSI",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 2,
+      "logo": "/brands/various.webp",
+      "description": "YSI industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-apg-automation-products-group",
+      "slug": "apg-automation-products-group",
+      "name": "APG Automation Products Group",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "APG Automation Products Group industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-bacharach",
+      "slug": "bacharach",
+      "name": "Bacharach",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "Bacharach industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-dwyer-instruments",
+      "slug": "dwyer-instruments",
+      "name": "Dwyer Instruments",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "Dwyer Instruments industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-intemp-data-loggers-by-onset",
+      "slug": "intemp-data-loggers-by-onset",
+      "name": "InTemp Data Loggers by Onset",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "InTemp Data Loggers by Onset industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-intempco",
+      "slug": "intempco",
+      "name": "Intempco",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "Intempco industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-king-instrument",
+      "slug": "king-instrument",
+      "name": "King Instrument",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "King Instrument industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-laurel-electronics",
+      "slug": "laurel-electronics",
+      "name": "Laurel Electronics",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "Laurel Electronics industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-madgetech",
+      "slug": "madgetech",
+      "name": "MadgeTech",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "MadgeTech industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-manning-systems-by-honeywell",
+      "slug": "manning-systems-by-honeywell",
+      "name": "Manning Systems by Honeywell",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "Manning Systems by Honeywell industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-monarch-instrument",
+      "slug": "monarch-instrument",
+      "name": "Monarch Instrument",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "Monarch Instrument industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-phymetrix",
+      "slug": "phymetrix",
+      "name": "PhyMetrix",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "PhyMetrix industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-procomsol",
+      "slug": "procomsol",
+      "name": "ProComSol",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "ProComSol industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-setra",
+      "slug": "setra",
+      "name": "Setra",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "Setra industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-ue-systems",
+      "slug": "ue-systems",
+      "name": "UE Systems",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "UE Systems industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-universal-flow-monitors-ufm",
+      "slug": "universal-flow-monitors-ufm",
+      "name": "Universal Flow Monitors (UFM)",
+      "sector": "Valves & Flow Control",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "Universal Flow Monitors (UFM) industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
+      "aliases": [],
+      "apps": [
+        "app1"
+      ]
+    },
+    {
+      "id": "brand-us-gauge",
+      "slug": "us-gauge",
+      "name": "US Gauge",
+      "sector": "Instrumentation & Monitoring",
+      "origin": "Global · Industrial Instrumentation",
+      "partsCount": 1,
+      "logo": "/brands/various.webp",
+      "description": "US Gauge industrial instrumentation, sensors, valves, and OEM replacement spares.",
+      "productLines": [
+        "Instrumentation",
+        "Automation & Controls",
+        "OEM Spares"
+      ],
+      "inCatalog": true,
       "aliases": [],
       "apps": [
         "app1"

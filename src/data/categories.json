@@ -1,6 +1,6 @@
 {
   "totalCategories": 163,
-  "totalProducts": 290122,
+  "totalProducts": 1767478,
   "categories": [
     {
       "id": "cat-aviation",
@@ -50,7 +50,7 @@
       "image": "/images/turbine-5.webp",
       "imageAlt": "Industrial precision bearings, valves, and plant equipment",
       "featured": true,
-      "productCount": 119946
+      "productCount": 198900
     },
     {
       "id": "cat-electromechanical",
@@ -210,7 +210,7 @@
       "image": "/images/turbine-1.webp",
       "imageAlt": "Accessories industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 9918
     },
     {
       "id": "cat-actuator",
@@ -220,7 +220,7 @@
       "image": "/images/turbine-2.webp",
       "imageAlt": "Actuator industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 20
     },
     {
       "id": "cat-amplifier",
@@ -250,7 +250,7 @@
       "image": "/images/turbine-5.webp",
       "imageAlt": "Converter industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 20798
     },
     {
       "id": "cat-commercial-combustion",
@@ -270,7 +270,7 @@
       "image": "/images/turbine-1.webp",
       "imageAlt": "Compact mA Loop Calibrator industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 5006
     },
     {
       "id": "cat-connectivity",
@@ -290,7 +290,7 @@
       "image": "/images/turbine-3.webp",
       "imageAlt": "Controller industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 48280
     },
     {
       "id": "cat-dcs-system",
@@ -310,7 +310,7 @@
       "image": "/images/turbine-5.webp",
       "imageAlt": "Electrical testing industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 12282
     },
     {
       "id": "cat-encoders",
@@ -330,7 +330,7 @@
       "image": "/images/turbine-1.webp",
       "imageAlt": "Field Instrument industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 8874
     },
     {
       "id": "cat-face-recognize",
@@ -360,7 +360,7 @@
       "image": "/images/turbine-4.webp",
       "imageAlt": "Flowmeter industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 375415
     },
     {
       "id": "cat-gas-chromatograph",
@@ -380,7 +380,7 @@
       "image": "/images/turbine-6.webp",
       "imageAlt": "Gas Detector industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 7602
     },
     {
       "id": "cat-grinder",
@@ -410,7 +410,7 @@
       "image": "/images/turbine-3.webp",
       "imageAlt": "Inverters industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 205
     },
     {
       "id": "cat-measurement",
@@ -420,7 +420,7 @@
       "image": "/images/turbine-4.webp",
       "imageAlt": "Measurement industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 71892
     },
     {
       "id": "cat-pneumatics-hydraulics",
@@ -430,7 +430,7 @@
       "image": "/images/turbine-5.webp",
       "imageAlt": "Pneumatics, Hydraulics industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 55
     },
     {
       "id": "cat-pressure-regulator",
@@ -440,7 +440,7 @@
       "image": "/images/turbine-6.webp",
       "imageAlt": "Pressure Regulator industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 1
     },
     {
       "id": "cat-process-analyzers",
@@ -450,7 +450,7 @@
       "image": "/images/turbine-1.webp",
       "imageAlt": "Process Analyzers industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 75941
     },
     {
       "id": "cat-programmable-logic-controllers",
@@ -460,7 +460,7 @@
       "image": "/images/turbine-2.webp",
       "imageAlt": "Programmable Logic Controllers industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 347
     },
     {
       "id": "cat-products-for-protection",
@@ -480,7 +480,7 @@
       "image": "/images/turbine-4.webp",
       "imageAlt": "Positioner industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 1279
     },
     {
       "id": "cat-power-quality",
@@ -510,7 +510,7 @@
       "image": "/images/turbine-1.webp",
       "imageAlt": "Sensors industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 44015
     },
     {
       "id": "cat-software",
@@ -530,7 +530,7 @@
       "image": "/images/turbine-3.webp",
       "imageAlt": "Safety Barrier and Isolator industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 2
     },
     {
       "id": "cat-servo-motor-drives",
@@ -540,7 +540,7 @@
       "image": "/images/turbine-4.webp",
       "imageAlt": "Servo Motor & Drives industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 4
     },
     {
       "id": "cat-smartreflect-light-barriers-washdown",
@@ -570,7 +570,7 @@
       "image": "/images/turbine-1.webp",
       "imageAlt": "Switches industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 88597
     },
     {
       "id": "cat-tachometers",
@@ -580,7 +580,7 @@
       "image": "/images/turbine-2.webp",
       "imageAlt": "Tachometers industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 26
     },
     {
       "id": "cat-timer",
@@ -590,7 +590,7 @@
       "image": "/images/turbine-3.webp",
       "imageAlt": "Timer industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 4
     },
     {
       "id": "cat-thermometer",
@@ -600,7 +600,7 @@
       "image": "/images/turbine-4.webp",
       "imageAlt": "Thermometer industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 12020
     },
     {
       "id": "cat-thyristor",
@@ -630,7 +630,7 @@
       "image": "/images/turbine-1.webp",
       "imageAlt": "Transducer industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 11487
     },
     {
       "id": "cat-transmitters",
@@ -640,7 +640,7 @@
       "image": "/images/turbine-2.webp",
       "imageAlt": "Transmitters industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 140081
     },
     {
       "id": "cat-through-beam-sensors-hygiene",
@@ -670,7 +670,7 @@
       "image": "/images/turbine-5.webp",
       "imageAlt": "Valves industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 20845
     },
     {
       "id": "cat-magnetic-tape",
@@ -710,7 +710,7 @@
       "image": "/images/turbine-3.webp",
       "imageAlt": "Circuit Breaker industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 9
     },
     {
       "id": "cat-basic-unit-simocode",
@@ -750,7 +750,7 @@
       "image": "/images/turbine-1.webp",
       "imageAlt": "Pressure Transmitters industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 270837
     },
     {
       "id": "cat-temperature-input-module",
@@ -770,7 +770,7 @@
       "image": "/images/turbine-3.webp",
       "imageAlt": "Temperature Sensors industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 126785
     },
     {
       "id": "cat-modbus-tcp-rtu-gateway",
@@ -780,7 +780,7 @@
       "image": "/images/turbine-4.webp",
       "imageAlt": "Modbus TCP / RTU Gateway industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 9
     },
     {
       "id": "cat-cpu",
@@ -800,7 +800,7 @@
       "image": "/images/turbine-6.webp",
       "imageAlt": "Communication Module industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 5961
     },
     {
       "id": "cat-service-kits",
@@ -820,7 +820,7 @@
       "image": "/images/turbine-2.webp",
       "imageAlt": "Thermostat industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 2629
     },
     {
       "id": "cat-safety-relay",
@@ -830,7 +830,7 @@
       "image": "/images/turbine-3.webp",
       "imageAlt": "Safety Relay industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 2
     },
     {
       "id": "cat-dedicated-feeder",
@@ -860,7 +860,7 @@
       "image": "/images/turbine-6.webp",
       "imageAlt": "Pressure Gauges industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 35567
     },
     {
       "id": "cat-safety-temperature-limiter",
@@ -880,7 +880,7 @@
       "image": "/images/turbine-2.webp",
       "imageAlt": "Analog I/O Modules industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 2
     },
     {
       "id": "cat-lenses",
@@ -900,7 +900,7 @@
       "image": "/images/turbine-4.webp",
       "imageAlt": "I/O Module industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 1510
     },
     {
       "id": "cat-contactor",
@@ -910,7 +910,7 @@
       "image": "/images/turbine-5.webp",
       "imageAlt": "Contactor industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 1
     },
     {
       "id": "cat-relays",
@@ -920,7 +920,7 @@
       "image": "/images/turbine-6.webp",
       "imageAlt": "Relays industrial components",
       "featured": false,
-      "productCount": 0
+      "productCount": 94
     },
     {
       "id": "cat-analyzer",

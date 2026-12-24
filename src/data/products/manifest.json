@@ -1,15 +1,15 @@
 {
-  "source": "https://www.asapsemi.com/",
+  "source": "https://www.asapsemi.com/, https://www.instrumart.com/",
   "extractedAt": "2026-12-14T07:23:24.259Z",
-  "totalProducts": 290116,
+  "totalProducts": 1767472,
   "chunkSize": 5000,
-  "totalChunks": 59,
+  "totalChunks": 355,
   "categories": {
     "Aviation & Turbine Parts": 5828,
     "Electronic Components": 5006,
     "Hardware & Fasteners": 5237,
     "NSN Components": 5025,
-    "Industrial Equipment": 119942,
+    "Industrial Equipment": 198896,
     "Electromechanical": 5000,
     "IT Hardware": 5000,
     "Connectors": 5000,
@@ -24,7 +24,45 @@
     "Aircraft Consumables": 10146,
     "Hydraulic Components": 1529,
     "Electrical Components": 1346,
-    "Aircraft Spare Parts": 63546
+    "Aircraft Spare Parts": 63546,
+    "Flowmeter": 375415,
+    "Accessories": 9918,
+    "Relays": 94,
+    "Process Analyzers": 75941,
+    "Controller": 48280,
+    "Pressure Gauges": 35567,
+    "Electrical testing": 12282,
+    "Pressure Transmitters": 270837,
+    "Measurement": 71892,
+    "Valves": 20845,
+    "Transmitters": 140081,
+    "Programmable Logic Controllers": 347,
+    "Sensors": 44015,
+    "Field Instrument": 8874,
+    "Temperature Sensors": 126785,
+    "Switches": 88597,
+    "Gas Detector": 7602,
+    "I/O Module": 1510,
+    "Positioner": 1279,
+    "Communication Module": 5961,
+    "Circuit Breaker": 9,
+    "Thermometer": 12020,
+    "Thermostat": 2629,
+    "Inverters": 205,
+    "Analog I/O Modules": 2,
+    "Converter": 20798,
+    "Transducer": 11487,
+    "Pneumatics, Hydraulics": 55,
+    "Timer": 4,
+    "Contactor": 1,
+    "Safety Barrier and Isolator": 2,
+    "Safety Relay": 2,
+    "Servo Motor & Drives": 4,
+    "Tachometers": 26,
+    "Pressure Regulator": 1,
+    "Compact mA Loop Calibrator": 5006,
+    "Actuator": 20,
+    "Modbus TCP / RTU Gateway": 9
   },
   "chunks": [
     {
@@ -439,7 +477,2093 @@
       "count": 4942,
       "startIndex": 285174,
       "endIndex": 290115
+    },
+    {
+      "chunk": 60,
+      "file": "products/product-chunk-60.json",
+      "count": 5000,
+      "startIndex": 290116,
+      "endIndex": 295115
+    },
+    {
+      "chunk": 61,
+      "file": "products/product-chunk-61.json",
+      "count": 5000,
+      "startIndex": 295116,
+      "endIndex": 300115
+    },
+    {
+      "chunk": 62,
+      "file": "products/product-chunk-62.json",
+      "count": 5000,
+      "startIndex": 300116,
+      "endIndex": 305115
+    },
+    {
+      "chunk": 63,
+      "file": "products/product-chunk-63.json",
+      "count": 5000,
+      "startIndex": 305116,
+      "endIndex": 310115
+    },
+    {
+      "chunk": 64,
+      "file": "products/product-chunk-64.json",
+      "count": 5000,
+      "startIndex": 310116,
+      "endIndex": 315115
+    },
+    {
+      "chunk": 65,
+      "file": "products/product-chunk-65.json",
+      "count": 5000,
+      "startIndex": 315116,
+      "endIndex": 320115
+    },
+    {
+      "chunk": 66,
+      "file": "products/product-chunk-66.json",
+      "count": 5000,
+      "startIndex": 320116,
+      "endIndex": 325115
+    },
+    {
+      "chunk": 67,
+      "file": "products/product-chunk-67.json",
+      "count": 5000,
+      "startIndex": 325116,
+      "endIndex": 330115
+    },
+    {
+      "chunk": 68,
+      "file": "products/product-chunk-68.json",
+      "count": 5000,
+      "startIndex": 330116,
+      "endIndex": 335115
+    },
+    {
+      "chunk": 69,
+      "file": "products/product-chunk-69.json",
+      "count": 5000,
+      "startIndex": 335116,
+      "endIndex": 340115
+    },
+    {
+      "chunk": 70,
+      "file": "products/product-chunk-70.json",
+      "count": 5000,
+      "startIndex": 340116,
+      "endIndex": 345115
+    },
+    {
+      "chunk": 71,
+      "file": "products/product-chunk-71.json",
+      "count": 5000,
+      "startIndex": 345116,
+      "endIndex": 350115
+    },
+    {
+      "chunk": 72,
+      "file": "products/product-chunk-72.json",
+      "count": 5000,
+      "startIndex": 350116,
+      "endIndex": 355115
+    },
+    {
+      "chunk": 73,
+      "file": "products/product-chunk-73.json",
+      "count": 5000,
+      "startIndex": 355116,
+      "endIndex": 360115
+    },
+    {
+      "chunk": 74,
+      "file": "products/product-chunk-74.json",
+      "count": 5000,
+      "startIndex": 360116,
+      "endIndex": 365115
+    },
+    {
+      "chunk": 75,
+      "file": "products/product-chunk-75.json",
+      "count": 5000,
+      "startIndex": 365116,
+      "endIndex": 370115
+    },
+    {
+      "chunk": 76,
+      "file": "products/product-chunk-76.json",
+      "count": 5000,
+      "startIndex": 370116,
+      "endIndex": 375115
+    },
+    {
+      "chunk": 77,
+      "file": "products/product-chunk-77.json",
+      "count": 5000,
+      "startIndex": 375116,
+      "endIndex": 380115
+    },
+    {
+      "chunk": 78,
+      "file": "products/product-chunk-78.json",
+      "count": 5000,
+      "startIndex": 380116,
+      "endIndex": 385115
+    },
+    {
+      "chunk": 79,
+      "file": "products/product-chunk-79.json",
+      "count": 5000,
+      "startIndex": 385116,
+      "endIndex": 390115
+    },
+    {
+      "chunk": 80,
+      "file": "products/product-chunk-80.json",
+      "count": 5000,
+      "startIndex": 390116,
+      "endIndex": 395115
+    },
+    {
+      "chunk": 81,
+      "file": "products/product-chunk-81.json",
+      "count": 5000,
+      "startIndex": 395116,
+      "endIndex": 400115
+    },
+    {
+      "chunk": 82,
+      "file": "products/product-chunk-82.json",
+      "count": 5000,
+      "startIndex": 400116,
+      "endIndex": 405115
+    },
+    {
+      "chunk": 83,
+      "file": "products/product-chunk-83.json",
+      "count": 5000,
+      "startIndex": 405116,
+      "endIndex": 410115
+    },
+    {
+      "chunk": 84,
+      "file": "products/product-chunk-84.json",
+      "count": 5000,
+      "startIndex": 410116,
+      "endIndex": 415115
+    },
+    {
+      "chunk": 85,
+      "file": "products/product-chunk-85.json",
+      "count": 5000,
+      "startIndex": 415116,
+      "endIndex": 420115
+    },
+    {
+      "chunk": 86,
+      "file": "products/product-chunk-86.json",
+      "count": 5000,
+      "startIndex": 420116,
+      "endIndex": 425115
+    },
+    {
+      "chunk": 87,
+      "file": "products/product-chunk-87.json",
+      "count": 5000,
+      "startIndex": 425116,
+      "endIndex": 430115
+    },
+    {
+      "chunk": 88,
+      "file": "products/product-chunk-88.json",
+      "count": 5000,
+      "startIndex": 430116,
+      "endIndex": 435115
+    },
+    {
+      "chunk": 89,
+      "file": "products/product-chunk-89.json",
+      "count": 5000,
+      "startIndex": 435116,
+      "endIndex": 440115
+    },
+    {
+      "chunk": 90,
+      "file": "products/product-chunk-90.json",
+      "count": 5000,
+      "startIndex": 440116,
+      "endIndex": 445115
+    },
+    {
+      "chunk": 91,
+      "file": "products/product-chunk-91.json",
+      "count": 5000,
+      "startIndex": 445116,
+      "endIndex": 450115
+    },
+    {
+      "chunk": 92,
+      "file": "products/product-chunk-92.json",
+      "count": 5000,
+      "startIndex": 450116,
+      "endIndex": 455115
+    },
+    {
+      "chunk": 93,
+      "file": "products/product-chunk-93.json",
+      "count": 5000,
+      "startIndex": 455116,
+      "endIndex": 460115
+    },
+    {
+      "chunk": 94,
+      "file": "products/product-chunk-94.json",
+      "count": 5000,
+      "startIndex": 460116,
+      "endIndex": 465115
+    },
+    {
+      "chunk": 95,
+      "file": "products/product-chunk-95.json",
+      "count": 5000,
+      "startIndex": 465116,
+      "endIndex": 470115
+    },
+    {
+      "chunk": 96,
+      "file": "products/product-chunk-96.json",
+      "count": 5000,
+      "startIndex": 470116,
+      "endIndex": 475115
+    },
+    {
+      "chunk": 97,
+      "file": "products/product-chunk-97.json",
+      "count": 5000,
+      "startIndex": 475116,
+      "endIndex": 480115
+    },
+    {
+      "chunk": 98,
+      "file": "products/product-chunk-98.json",
+      "count": 5000,
+      "startIndex": 480116,
+      "endIndex": 485115
+    },
+    {
+      "chunk": 99,
+      "file": "products/product-chunk-99.json",
+      "count": 5000,
+      "startIndex": 485116,
+      "endIndex": 490115
+    },
+    {
+      "chunk": 100,
+      "file": "products/product-chunk-100.json",
+      "count": 5000,
+      "startIndex": 490116,
+      "endIndex": 495115
+    },
+    {
+      "chunk": 101,
+      "file": "products/product-chunk-101.json",
+      "count": 5000,
+      "startIndex": 495116,
+      "endIndex": 500115
+    },
+    {
+      "chunk": 102,
+      "file": "products/product-chunk-102.json",
+      "count": 5000,
+      "startIndex": 500116,
+      "endIndex": 505115
+    },
+    {
+      "chunk": 103,
+      "file": "products/product-chunk-103.json",
+      "count": 5000,
+      "startIndex": 505116,
+      "endIndex": 510115
+    },
+    {
+      "chunk": 104,
+      "file": "products/product-chunk-104.json",
+      "count": 5000,
+      "startIndex": 510116,
+      "endIndex": 515115
+    },
+    {
+      "chunk": 105,
+      "file": "products/product-chunk-105.json",
+      "count": 5000,
+      "startIndex": 515116,
+      "endIndex": 520115
+    },
+    {
+      "chunk": 106,
+      "file": "products/product-chunk-106.json",
+      "count": 5000,
+      "startIndex": 520116,
+      "endIndex": 525115
+    },
+    {
+      "chunk": 107,
+      "file": "products/product-chunk-107.json",
+      "count": 5000,
+      "startIndex": 525116,
+      "endIndex": 530115
+    },
+    {
+      "chunk": 108,
+      "file": "products/product-chunk-108.json",
+      "count": 5000,
+      "startIndex": 530116,
+      "endIndex": 535115
+    },
+    {
+      "chunk": 109,
+      "file": "products/product-chunk-109.json",
+      "count": 5000,
+      "startIndex": 535116,
+      "endIndex": 540115
+    },
+    {
+      "chunk": 110,
+      "file": "products/product-chunk-110.json",
+      "count": 5000,
+      "startIndex": 540116,
+      "endIndex": 545115
+    },
+    {
+      "chunk": 111,
+      "file": "products/product-chunk-111.json",
+      "count": 5000,
+      "startIndex": 545116,
+      "endIndex": 550115
+    },
+    {
+      "chunk": 112,
+      "file": "products/product-chunk-112.json",
+      "count": 5000,
+      "startIndex": 550116,
+      "endIndex": 555115
+    },
+    {
+      "chunk": 113,
+      "file": "products/product-chunk-113.json",
+      "count": 5000,
+      "startIndex": 555116,
+      "endIndex": 560115
+    },
+    {
+      "chunk": 114,
+      "file": "products/product-chunk-114.json",
+      "count": 5000,
+      "startIndex": 560116,
+      "endIndex": 565115
+    },
+    {
+      "chunk": 115,
+      "file": "products/product-chunk-115.json",
+      "count": 5000,
+      "startIndex": 565116,
+      "endIndex": 570115
+    },
+    {
+      "chunk": 116,
+      "file": "products/product-chunk-116.json",
+      "count": 5000,
+      "startIndex": 570116,
+      "endIndex": 575115
+    },
+    {
+      "chunk": 117,
+      "file": "products/product-chunk-117.json",
+      "count": 5000,
+      "startIndex": 575116,
+      "endIndex": 580115
+    },
+    {
+      "chunk": 118,
+      "file": "products/product-chunk-118.json",
+      "count": 5000,
+      "startIndex": 580116,
+      "endIndex": 585115
+    },
+    {
+      "chunk": 119,
+      "file": "products/product-chunk-119.json",
+      "count": 5000,
+      "startIndex": 585116,
+      "endIndex": 590115
+    },
+    {
+      "chunk": 120,
+      "file": "products/product-chunk-120.json",
+      "count": 5000,
+      "startIndex": 590116,
+      "endIndex": 595115
+    },
+    {
+      "chunk": 121,
+      "file": "products/product-chunk-121.json",
+      "count": 5000,
+      "startIndex": 595116,
+      "endIndex": 600115
+    },
+    {
+      "chunk": 122,
+      "file": "products/product-chunk-122.json",
+      "count": 5000,
+      "startIndex": 600116,
+      "endIndex": 605115
+    },
+    {
+      "chunk": 123,
+      "file": "products/product-chunk-123.json",
+      "count": 5000,
+      "startIndex": 605116,
+      "endIndex": 610115
+    },
+    {
+      "chunk": 124,
+      "file": "products/product-chunk-124.json",
+      "count": 5000,
+      "startIndex": 610116,
+      "endIndex": 615115
+    },
+    {
+      "chunk": 125,
+      "file": "products/product-chunk-125.json",
+      "count": 5000,
+      "startIndex": 615116,
+      "endIndex": 620115
+    },
+    {
+      "chunk": 126,
+      "file": "products/product-chunk-126.json",
+      "count": 5000,
+      "startIndex": 620116,
+      "endIndex": 625115
+    },
+    {
+      "chunk": 127,
+      "file": "products/product-chunk-127.json",
+      "count": 5000,
+      "startIndex": 625116,
+      "endIndex": 630115
+    },
+    {
+      "chunk": 128,
+      "file": "products/product-chunk-128.json",
+      "count": 5000,
+      "startIndex": 630116,
+      "endIndex": 635115
+    },
+    {
+      "chunk": 129,
+      "file": "products/product-chunk-129.json",
+      "count": 5000,
+      "startIndex": 635116,
+      "endIndex": 640115
+    },
+    {
+      "chunk": 130,
+      "file": "products/product-chunk-130.json",
+      "count": 5000,
+      "startIndex": 640116,
+      "endIndex": 645115
+    },
+    {
+      "chunk": 131,
+      "file": "products/product-chunk-131.json",
+      "count": 5000,
+      "startIndex": 645116,
+      "endIndex": 650115
+    },
+    {
+      "chunk": 132,
+      "file": "products/product-chunk-132.json",
+      "count": 5000,
+      "startIndex": 650116,
+      "endIndex": 655115
+    },
+    {
+      "chunk": 133,
+      "file": "products/product-chunk-133.json",
+      "count": 5000,
+      "startIndex": 655116,
+      "endIndex": 660115
+    },
+    {
+      "chunk": 134,
+      "file": "products/product-chunk-134.json",
+      "count": 5000,
+      "startIndex": 660116,
+      "endIndex": 665115
+    },
+    {
+      "chunk": 135,
+      "file": "products/product-chunk-135.json",
+      "count": 5000,
+      "startIndex": 665116,
+      "endIndex": 670115
+    },
+    {
+      "chunk": 136,
+      "file": "products/product-chunk-136.json",
+      "count": 5000,
+      "startIndex": 670116,
+      "endIndex": 675115
+    },
+    {
+      "chunk": 137,
+      "file": "products/product-chunk-137.json",
+      "count": 5000,
+      "startIndex": 675116,
+      "endIndex": 680115
+    },
+    {
+      "chunk": 138,
+      "file": "products/product-chunk-138.json",
+      "count": 5000,
+      "startIndex": 680116,
+      "endIndex": 685115
+    },
+    {
+      "chunk": 139,
+      "file": "products/product-chunk-139.json",
+      "count": 5000,
+      "startIndex": 685116,
+      "endIndex": 690115
+    },
+    {
+      "chunk": 140,
+      "file": "products/product-chunk-140.json",
+      "count": 5000,
+      "startIndex": 690116,
+      "endIndex": 695115
+    },
+    {
+      "chunk": 141,
+      "file": "products/product-chunk-141.json",
+      "count": 5000,
+      "startIndex": 695116,
+      "endIndex": 700115
+    },
+    {
+      "chunk": 142,
+      "file": "products/product-chunk-142.json",
+      "count": 5000,
+      "startIndex": 700116,
+      "endIndex": 705115
+    },
+    {
+      "chunk": 143,
+      "file": "products/product-chunk-143.json",
+      "count": 5000,
+      "startIndex": 705116,
+      "endIndex": 710115
+    },
+    {
+      "chunk": 144,
+      "file": "products/product-chunk-144.json",
+      "count": 5000,
+      "startIndex": 710116,
+      "endIndex": 715115
+    },
+    {
+      "chunk": 145,
+      "file": "products/product-chunk-145.json",
+      "count": 5000,
+      "startIndex": 715116,
+      "endIndex": 720115
+    },
+    {
+      "chunk": 146,
+      "file": "products/product-chunk-146.json",
+      "count": 5000,
+      "startIndex": 720116,
+      "endIndex": 725115
+    },
+    {
+      "chunk": 147,
+      "file": "products/product-chunk-147.json",
+      "count": 5000,
+      "startIndex": 725116,
+      "endIndex": 730115
+    },
+    {
+      "chunk": 148,
+      "file": "products/product-chunk-148.json",
+      "count": 5000,
+      "startIndex": 730116,
+      "endIndex": 735115
+    },
+    {
+      "chunk": 149,
+      "file": "products/product-chunk-149.json",
+      "count": 5000,
+      "startIndex": 735116,
+      "endIndex": 740115
+    },
+    {
+      "chunk": 150,
+      "file": "products/product-chunk-150.json",
+      "count": 5000,
+      "startIndex": 740116,
+      "endIndex": 745115
+    },
+    {
+      "chunk": 151,
+      "file": "products/product-chunk-151.json",
+      "count": 5000,
+      "startIndex": 745116,
+      "endIndex": 750115
+    },
+    {
+      "chunk": 152,
+      "file": "products/product-chunk-152.json",
+      "count": 5000,
+      "startIndex": 750116,
+      "endIndex": 755115
+    },
+    {
+      "chunk": 153,
+      "file": "products/product-chunk-153.json",
+      "count": 5000,
+      "startIndex": 755116,
+      "endIndex": 760115
+    },
+    {
+      "chunk": 154,
+      "file": "products/product-chunk-154.json",
+      "count": 5000,
+      "startIndex": 760116,
+      "endIndex": 765115
+    },
+    {
+      "chunk": 155,
+      "file": "products/product-chunk-155.json",
+      "count": 5000,
+      "startIndex": 765116,
+      "endIndex": 770115
+    },
+    {
+      "chunk": 156,
+      "file": "products/product-chunk-156.json",
+      "count": 5000,
+      "startIndex": 770116,
+      "endIndex": 775115
+    },
+    {
+      "chunk": 157,
+      "file": "products/product-chunk-157.json",
+      "count": 5000,
+      "startIndex": 775116,
+      "endIndex": 780115
+    },
+    {
+      "chunk": 158,
+      "file": "products/product-chunk-158.json",
+      "count": 5000,
+      "startIndex": 780116,
+      "endIndex": 785115
+    },
+    {
+      "chunk": 159,
+      "file": "products/product-chunk-159.json",
+      "count": 5000,
+      "startIndex": 785116,
+      "endIndex": 790115
+    },
+    {
+      "chunk": 160,
+      "file": "products/product-chunk-160.json",
+      "count": 5000,
+      "startIndex": 790116,
+      "endIndex": 795115
+    },
+    {
+      "chunk": 161,
+      "file": "products/product-chunk-161.json",
+      "count": 5000,
+      "startIndex": 795116,
+      "endIndex": 800115
+    },
+    {
+      "chunk": 162,
+      "file": "products/product-chunk-162.json",
+      "count": 5000,
+      "startIndex": 800116,
+      "endIndex": 805115
+    },
+    {
+      "chunk": 163,
+      "file": "products/product-chunk-163.json",
+      "count": 5000,
+      "startIndex": 805116,
+      "endIndex": 810115
+    },
+    {
+      "chunk": 164,
+      "file": "products/product-chunk-164.json",
+      "count": 5000,
+      "startIndex": 810116,
+      "endIndex": 815115
+    },
+    {
+      "chunk": 165,
+      "file": "products/product-chunk-165.json",
+      "count": 5000,
+      "startIndex": 815116,
+      "endIndex": 820115
+    },
+    {
+      "chunk": 166,
+      "file": "products/product-chunk-166.json",
+      "count": 5000,
+      "startIndex": 820116,
+      "endIndex": 825115
+    },
+    {
+      "chunk": 167,
+      "file": "products/product-chunk-167.json",
+      "count": 5000,
+      "startIndex": 825116,
+      "endIndex": 830115
+    },
+    {
+      "chunk": 168,
+      "file": "products/product-chunk-168.json",
+      "count": 5000,
+      "startIndex": 830116,
+      "endIndex": 835115
+    },
+    {
+      "chunk": 169,
+      "file": "products/product-chunk-169.json",
+      "count": 5000,
+      "startIndex": 835116,
+      "endIndex": 840115
+    },
+    {
+      "chunk": 170,
+      "file": "products/product-chunk-170.json",
+      "count": 5000,
+      "startIndex": 840116,
+      "endIndex": 845115
+    },
+    {
+      "chunk": 171,
+      "file": "products/product-chunk-171.json",
+      "count": 5000,
+      "startIndex": 845116,
+      "endIndex": 850115
+    },
+    {
+      "chunk": 172,
+      "file": "products/product-chunk-172.json",
+      "count": 5000,
+      "startIndex": 850116,
+      "endIndex": 855115
+    },
+    {
+      "chunk": 173,
+      "file": "products/product-chunk-173.json",
+      "count": 5000,
+      "startIndex": 855116,
+      "endIndex": 860115
+    },
+    {
+      "chunk": 174,
+      "file": "products/product-chunk-174.json",
+      "count": 5000,
+      "startIndex": 860116,
+      "endIndex": 865115
+    },
+    {
+      "chunk": 175,
+      "file": "products/product-chunk-175.json",
+      "count": 5000,
+      "startIndex": 865116,
+      "endIndex": 870115
+    },
+    {
+      "chunk": 176,
+      "file": "products/product-chunk-176.json",
+      "count": 5000,
+      "startIndex": 870116,
+      "endIndex": 875115
+    },
+    {
+      "chunk": 177,
+      "file": "products/product-chunk-177.json",
+      "count": 5000,
+      "startIndex": 875116,
+      "endIndex": 880115
+    },
+    {
+      "chunk": 178,
+      "file": "products/product-chunk-178.json",
+      "count": 5000,
+      "startIndex": 880116,
+      "endIndex": 885115
+    },
+    {
+      "chunk": 179,
+      "file": "products/product-chunk-179.json",
+      "count": 5000,
+      "startIndex": 885116,
+      "endIndex": 890115
+    },
+    {
+      "chunk": 180,
+      "file": "products/product-chunk-180.json",
+      "count": 5000,
+      "startIndex": 890116,
+      "endIndex": 895115
+    },
+    {
+      "chunk": 181,
+      "file": "products/product-chunk-181.json",
+      "count": 5000,
+      "startIndex": 895116,
+      "endIndex": 900115
+    },
+    {
+      "chunk": 182,
+      "file": "products/product-chunk-182.json",
+      "count": 5000,
+      "startIndex": 900116,
+      "endIndex": 905115
+    },
+    {
+      "chunk": 183,
+      "file": "products/product-chunk-183.json",
+      "count": 5000,
+      "startIndex": 905116,
+      "endIndex": 910115
+    },
+    {
+      "chunk": 184,
+      "file": "products/product-chunk-184.json",
+      "count": 5000,
+      "startIndex": 910116,
+      "endIndex": 915115
+    },
+    {
+      "chunk": 185,
+      "file": "products/product-chunk-185.json",
+      "count": 5000,
+      "startIndex": 915116,
+      "endIndex": 920115
+    },
+    {
+      "chunk": 186,
+      "file": "products/product-chunk-186.json",
+      "count": 5000,
+      "startIndex": 920116,
+      "endIndex": 925115
+    },
+    {
+      "chunk": 187,
+      "file": "products/product-chunk-187.json",
+      "count": 5000,
+      "startIndex": 925116,
+      "endIndex": 930115
+    },
+    {
+      "chunk": 188,
+      "file": "products/product-chunk-188.json",
+      "count": 5000,
+      "startIndex": 930116,
+      "endIndex": 935115
+    },
+    {
+      "chunk": 189,
+      "file": "products/product-chunk-189.json",
+      "count": 5000,
+      "startIndex": 935116,
+      "endIndex": 940115
+    },
+    {
+      "chunk": 190,
+      "file": "products/product-chunk-190.json",
+      "count": 5000,
+      "startIndex": 940116,
+      "endIndex": 945115
+    },
+    {
+      "chunk": 191,
+      "file": "products/product-chunk-191.json",
+      "count": 5000,
+      "startIndex": 945116,
+      "endIndex": 950115
+    },
+    {
+      "chunk": 192,
+      "file": "products/product-chunk-192.json",
+      "count": 5000,
+      "startIndex": 950116,
+      "endIndex": 955115
+    },
+    {
+      "chunk": 193,
+      "file": "products/product-chunk-193.json",
+      "count": 5000,
+      "startIndex": 955116,
+      "endIndex": 960115
+    },
+    {
+      "chunk": 194,
+      "file": "products/product-chunk-194.json",
+      "count": 5000,
+      "startIndex": 960116,
+      "endIndex": 965115
+    },
+    {
+      "chunk": 195,
+      "file": "products/product-chunk-195.json",
+      "count": 5000,
+      "startIndex": 965116,
+      "endIndex": 970115
+    },
+    {
+      "chunk": 196,
+      "file": "products/product-chunk-196.json",
+      "count": 5000,
+      "startIndex": 970116,
+      "endIndex": 975115
+    },
+    {
+      "chunk": 197,
+      "file": "products/product-chunk-197.json",
+      "count": 5000,
+      "startIndex": 975116,
+      "endIndex": 980115
+    },
+    {
+      "chunk": 198,
+      "file": "products/product-chunk-198.json",
+      "count": 5000,
+      "startIndex": 980116,
+      "endIndex": 985115
+    },
+    {
+      "chunk": 199,
+      "file": "products/product-chunk-199.json",
+      "count": 5000,
+      "startIndex": 985116,
+      "endIndex": 990115
+    },
+    {
+      "chunk": 200,
+      "file": "products/product-chunk-200.json",
+      "count": 5000,
+      "startIndex": 990116,
+      "endIndex": 995115
+    },
+    {
+      "chunk": 201,
+      "file": "products/product-chunk-201.json",
+      "count": 5000,
+      "startIndex": 995116,
+      "endIndex": 1000115
+    },
+    {
+      "chunk": 202,
+      "file": "products/product-chunk-202.json",
+      "count": 5000,
+      "startIndex": 1000116,
+      "endIndex": 1005115
+    },
+    {
+      "chunk": 203,
+      "file": "products/product-chunk-203.json",
+      "count": 5000,
+      "startIndex": 1005116,
+      "endIndex": 1010115
+    },
+    {
+      "chunk": 204,
+      "file": "products/product-chunk-204.json",
+      "count": 5000,
+      "startIndex": 1010116,
+      "endIndex": 1015115
+    },
+    {
+      "chunk": 205,
+      "file": "products/product-chunk-205.json",
+      "count": 5000,
+      "startIndex": 1015116,
+      "endIndex": 1020115
+    },
+    {
+      "chunk": 206,
+      "file": "products/product-chunk-206.json",
+      "count": 5000,
+      "startIndex": 1020116,
+      "endIndex": 1025115
+    },
+    {
+      "chunk": 207,
+      "file": "products/product-chunk-207.json",
+      "count": 5000,
+      "startIndex": 1025116,
+      "endIndex": 1030115
+    },
+    {
+      "chunk": 208,
+      "file": "products/product-chunk-208.json",
+      "count": 5000,
+      "startIndex": 1030116,
+      "endIndex": 1035115
+    },
+    {
+      "chunk": 209,
+      "file": "products/product-chunk-209.json",
+      "count": 5000,
+      "startIndex": 1035116,
+      "endIndex": 1040115
+    },
+    {
+      "chunk": 210,
+      "file": "products/product-chunk-210.json",
+      "count": 5000,
+      "startIndex": 1040116,
+      "endIndex": 1045115
+    },
+    {
+      "chunk": 211,
+      "file": "products/product-chunk-211.json",
+      "count": 5000,
+      "startIndex": 1045116,
+      "endIndex": 1050115
+    },
+    {
+      "chunk": 212,
+      "file": "products/product-chunk-212.json",
+      "count": 5000,
+      "startIndex": 1050116,
+      "endIndex": 1055115
+    },
+    {
+      "chunk": 213,
+      "file": "products/product-chunk-213.json",
+      "count": 5000,
+      "startIndex": 1055116,
+      "endIndex": 1060115
+    },
+    {
+      "chunk": 214,
+      "file": "products/product-chunk-214.json",
+      "count": 5000,
+      "startIndex": 1060116,
+      "endIndex": 1065115
+    },
+    {
+      "chunk": 215,
+      "file": "products/product-chunk-215.json",
+      "count": 5000,
+      "startIndex": 1065116,
+      "endIndex": 1070115
+    },
+    {
+      "chunk": 216,
+      "file": "products/product-chunk-216.json",
+      "count": 5000,
+      "startIndex": 1070116,
+      "endIndex": 1075115
+    },
+    {
+      "chunk": 217,
+      "file": "products/product-chunk-217.json",
+      "count": 5000,
+      "startIndex": 1075116,
+      "endIndex": 1080115
+    },
+    {
+      "chunk": 218,
+      "file": "products/product-chunk-218.json",
+      "count": 5000,
+      "startIndex": 1080116,
+      "endIndex": 1085115
+    },
+    {
+      "chunk": 219,
+      "file": "products/product-chunk-219.json",
+      "count": 5000,
+      "startIndex": 1085116,
+      "endIndex": 1090115
+    },
+    {
+      "chunk": 220,
+      "file": "products/product-chunk-220.json",
+      "count": 5000,
+      "startIndex": 1090116,
+      "endIndex": 1095115
+    },
+    {
+      "chunk": 221,
+      "file": "products/product-chunk-221.json",
+      "count": 5000,
+      "startIndex": 1095116,
+      "endIndex": 1100115
+    },
+    {
+      "chunk": 222,
+      "file": "products/product-chunk-222.json",
+      "count": 5000,
+      "startIndex": 1100116,
+      "endIndex": 1105115
+    },
+    {
+      "chunk": 223,
+      "file": "products/product-chunk-223.json",
+      "count": 5000,
+      "startIndex": 1105116,
+      "endIndex": 1110115
+    },
+    {
+      "chunk": 224,
+      "file": "products/product-chunk-224.json",
+      "count": 5000,
+      "startIndex": 1110116,
+      "endIndex": 1115115
+    },
+    {
+      "chunk": 225,
+      "file": "products/product-chunk-225.json",
+      "count": 5000,
+      "startIndex": 1115116,
+      "endIndex": 1120115
+    },
+    {
+      "chunk": 226,
+      "file": "products/product-chunk-226.json",
+      "count": 5000,
+      "startIndex": 1120116,
+      "endIndex": 1125115
+    },
+    {
+      "chunk": 227,
+      "file": "products/product-chunk-227.json",
+      "count": 5000,
+      "startIndex": 1125116,
+      "endIndex": 1130115
+    },
+    {
+      "chunk": 228,
+      "file": "products/product-chunk-228.json",
+      "count": 5000,
+      "startIndex": 1130116,
+      "endIndex": 1135115
+    },
+    {
+      "chunk": 229,
+      "file": "products/product-chunk-229.json",
+      "count": 5000,
+      "startIndex": 1135116,
+      "endIndex": 1140115
+    },
+    {
+      "chunk": 230,
+      "file": "products/product-chunk-230.json",
+      "count": 5000,
+      "startIndex": 1140116,
+      "endIndex": 1145115
+    },
+    {
+      "chunk": 231,
+      "file": "products/product-chunk-231.json",
+      "count": 5000,
+      "startIndex": 1145116,
+      "endIndex": 1150115
+    },
+    {
+      "chunk": 232,
+      "file": "products/product-chunk-232.json",
+      "count": 5000,
+      "startIndex": 1150116,
+      "endIndex": 1155115
+    },
+    {
+      "chunk": 233,
+      "file": "products/product-chunk-233.json",
+      "count": 5000,
+      "startIndex": 1155116,
+      "endIndex": 1160115
+    },
+    {
+      "chunk": 234,
+      "file": "products/product-chunk-234.json",
+      "count": 5000,
+      "startIndex": 1160116,
+      "endIndex": 1165115
+    },
+    {
+      "chunk": 235,
+      "file": "products/product-chunk-235.json",
+      "count": 5000,
+      "startIndex": 1165116,
+      "endIndex": 1170115
+    },
+    {
+      "chunk": 236,
+      "file": "products/product-chunk-236.json",
+      "count": 5000,
+      "startIndex": 1170116,
+      "endIndex": 1175115
+    },
+    {
+      "chunk": 237,
+      "file": "products/product-chunk-237.json",
+      "count": 5000,
+      "startIndex": 1175116,
+      "endIndex": 1180115
+    },
+    {
+      "chunk": 238,
+      "file": "products/product-chunk-238.json",
+      "count": 5000,
+      "startIndex": 1180116,
+      "endIndex": 1185115
+    },
+    {
+      "chunk": 239,
+      "file": "products/product-chunk-239.json",
+      "count": 5000,
+      "startIndex": 1185116,
+      "endIndex": 1190115
+    },
+    {
+      "chunk": 240,
+      "file": "products/product-chunk-240.json",
+      "count": 5000,
+      "startIndex": 1190116,
+      "endIndex": 1195115
+    },
+    {
+      "chunk": 241,
+      "file": "products/product-chunk-241.json",
+      "count": 5000,
+      "startIndex": 1195116,
+      "endIndex": 1200115
+    },
+    {
+      "chunk": 242,
+      "file": "products/product-chunk-242.json",
+      "count": 5000,
+      "startIndex": 1200116,
+      "endIndex": 1205115
+    },
+    {
+      "chunk": 243,
+      "file": "products/product-chunk-243.json",
+      "count": 5000,
+      "startIndex": 1205116,
+      "endIndex": 1210115
+    },
+    {
+      "chunk": 244,
+      "file": "products/product-chunk-244.json",
+      "count": 5000,
+      "startIndex": 1210116,
+      "endIndex": 1215115
+    },
+    {
+      "chunk": 245,
+      "file": "products/product-chunk-245.json",
+      "count": 5000,
+      "startIndex": 1215116,
+      "endIndex": 1220115
+    },
+    {
+      "chunk": 246,
+      "file": "products/product-chunk-246.json",
+      "count": 5000,
+      "startIndex": 1220116,
+      "endIndex": 1225115
+    },
+    {
+      "chunk": 247,
+      "file": "products/product-chunk-247.json",
+      "count": 5000,
+      "startIndex": 1225116,
+      "endIndex": 1230115
+    },
+    {
+      "chunk": 248,
+      "file": "products/product-chunk-248.json",
+      "count": 5000,
+      "startIndex": 1230116,
+      "endIndex": 1235115
+    },
+    {
+      "chunk": 249,
+      "file": "products/product-chunk-249.json",
+      "count": 5000,
+      "startIndex": 1235116,
+      "endIndex": 1240115
+    },
+    {
+      "chunk": 250,
+      "file": "products/product-chunk-250.json",
+      "count": 5000,
+      "startIndex": 1240116,
+      "endIndex": 1245115
+    },
+    {
+      "chunk": 251,
+      "file": "products/product-chunk-251.json",
+      "count": 5000,
+      "startIndex": 1245116,
+      "endIndex": 1250115
+    },
+    {
+      "chunk": 252,
+      "file": "products/product-chunk-252.json",
+      "count": 5000,
+      "startIndex": 1250116,
+      "endIndex": 1255115
+    },
+    {
+      "chunk": 253,
+      "file": "products/product-chunk-253.json",
+      "count": 5000,
+      "startIndex": 1255116,
+      "endIndex": 1260115
+    },
+    {
+      "chunk": 254,
+      "file": "products/product-chunk-254.json",
+      "count": 5000,
+      "startIndex": 1260116,
+      "endIndex": 1265115
+    },
+    {
+      "chunk": 255,
+      "file": "products/product-chunk-255.json",
+      "count": 5000,
+      "startIndex": 1265116,
+      "endIndex": 1270115
+    },
+    {
+      "chunk": 256,
+      "file": "products/product-chunk-256.json",
+      "count": 5000,
+      "startIndex": 1270116,
+      "endIndex": 1275115
+    },
+    {
+      "chunk": 257,
+      "file": "products/product-chunk-257.json",
+      "count": 5000,
+      "startIndex": 1275116,
+      "endIndex": 1280115
+    },
+    {
+      "chunk": 258,
+      "file": "products/product-chunk-258.json",
+      "count": 5000,
+      "startIndex": 1280116,
+      "endIndex": 1285115
+    },
+    {
+      "chunk": 259,
+      "file": "products/product-chunk-259.json",
+      "count": 5000,
+      "startIndex": 1285116,
+      "endIndex": 1290115
+    },
+    {
+      "chunk": 260,
+      "file": "products/product-chunk-260.json",
+      "count": 5000,
+      "startIndex": 1290116,
+      "endIndex": 1295115
+    },
+    {
+      "chunk": 261,
+      "file": "products/product-chunk-261.json",
+      "count": 5000,
+      "startIndex": 1295116,
+      "endIndex": 1300115
+    },
+    {
+      "chunk": 262,
+      "file": "products/product-chunk-262.json",
+      "count": 5000,
+      "startIndex": 1300116,
+      "endIndex": 1305115
+    },
+    {
+      "chunk": 263,
+      "file": "products/product-chunk-263.json",
+      "count": 5000,
+      "startIndex": 1305116,
+      "endIndex": 1310115
+    },
+    {
+      "chunk": 264,
+      "file": "products/product-chunk-264.json",
+      "count": 5000,
+      "startIndex": 1310116,
+      "endIndex": 1315115
+    },
+    {
+      "chunk": 265,
+      "file": "products/product-chunk-265.json",
+      "count": 5000,
+      "startIndex": 1315116,
+      "endIndex": 1320115
+    },
+    {
+      "chunk": 266,
+      "file": "products/product-chunk-266.json",
+      "count": 5000,
+      "startIndex": 1320116,
+      "endIndex": 1325115
+    },
+    {
+      "chunk": 267,
+      "file": "products/product-chunk-267.json",
+      "count": 5000,
+      "startIndex": 1325116,
+      "endIndex": 1330115
+    },
+    {
+      "chunk": 268,
+      "file": "products/product-chunk-268.json",
+      "count": 5000,
+      "startIndex": 1330116,
+      "endIndex": 1335115
+    },
+    {
+      "chunk": 269,
+      "file": "products/product-chunk-269.json",
+      "count": 5000,
+      "startIndex": 1335116,
+      "endIndex": 1340115
+    },
+    {
+      "chunk": 270,
+      "file": "products/product-chunk-270.json",
+      "count": 5000,
+      "startIndex": 1340116,
+      "endIndex": 1345115
+    },
+    {
+      "chunk": 271,
+      "file": "products/product-chunk-271.json",
+      "count": 5000,
+      "startIndex": 1345116,
+      "endIndex": 1350115
+    },
+    {
+      "chunk": 272,
+      "file": "products/product-chunk-272.json",
+      "count": 5000,
+      "startIndex": 1350116,
+      "endIndex": 1355115
+    },
+    {
+      "chunk": 273,
+      "file": "products/product-chunk-273.json",
+      "count": 5000,
+      "startIndex": 1355116,
+      "endIndex": 1360115
+    },
+    {
+      "chunk": 274,
+      "file": "products/product-chunk-274.json",
+      "count": 5000,
+      "startIndex": 1360116,
+      "endIndex": 1365115
+    },
+    {
+      "chunk": 275,
+      "file": "products/product-chunk-275.json",
+      "count": 5000,
+      "startIndex": 1365116,
+      "endIndex": 1370115
+    },
+    {
+      "chunk": 276,
+      "file": "products/product-chunk-276.json",
+      "count": 5000,
+      "startIndex": 1370116,
+      "endIndex": 1375115
+    },
+    {
+      "chunk": 277,
+      "file": "products/product-chunk-277.json",
+      "count": 5000,
+      "startIndex": 1375116,
+      "endIndex": 1380115
+    },
+    {
+      "chunk": 278,
+      "file": "products/product-chunk-278.json",
+      "count": 5000,
+      "startIndex": 1380116,
+      "endIndex": 1385115
+    },
+    {
+      "chunk": 279,
+      "file": "products/product-chunk-279.json",
+      "count": 5000,
+      "startIndex": 1385116,
+      "endIndex": 1390115
+    },
+    {
+      "chunk": 280,
+      "file": "products/product-chunk-280.json",
+      "count": 5000,
+      "startIndex": 1390116,
+      "endIndex": 1395115
+    },
+    {
+      "chunk": 281,
+      "file": "products/product-chunk-281.json",
+      "count": 5000,
+      "startIndex": 1395116,
+      "endIndex": 1400115
+    },
+    {
+      "chunk": 282,
+      "file": "products/product-chunk-282.json",
+      "count": 5000,
+      "startIndex": 1400116,
+      "endIndex": 1405115
+    },
+    {
+      "chunk": 283,
+      "file": "products/product-chunk-283.json",
+      "count": 5000,
+      "startIndex": 1405116,
+      "endIndex": 1410115
+    },
+    {
+      "chunk": 284,
+      "file": "products/product-chunk-284.json",
+      "count": 5000,
+      "startIndex": 1410116,
+      "endIndex": 1415115
+    },
+    {
+      "chunk": 285,
+      "file": "products/product-chunk-285.json",
+      "count": 5000,
+      "startIndex": 1415116,
+      "endIndex": 1420115
+    },
+    {
+      "chunk": 286,
+      "file": "products/product-chunk-286.json",
+      "count": 5000,
+      "startIndex": 1420116,
+      "endIndex": 1425115
+    },
+    {
+      "chunk": 287,
+      "file": "products/product-chunk-287.json",
+      "count": 5000,
+      "startIndex": 1425116,
+      "endIndex": 1430115
+    },
+    {
+      "chunk": 288,
+      "file": "products/product-chunk-288.json",
+      "count": 5000,
+      "startIndex": 1430116,
+      "endIndex": 1435115
+    },
+    {
+      "chunk": 289,
+      "file": "products/product-chunk-289.json",
+      "count": 5000,
+      "startIndex": 1435116,
+      "endIndex": 1440115
+    },
+    {
+      "chunk": 290,
+      "file": "products/product-chunk-290.json",
+      "count": 5000,
+      "startIndex": 1440116,
+      "endIndex": 1445115
+    },
+    {
+      "chunk": 291,
+      "file": "products/product-chunk-291.json",
+      "count": 5000,
+      "startIndex": 1445116,
+      "endIndex": 1450115
+    },
+    {
+      "chunk": 292,
+      "file": "products/product-chunk-292.json",
+      "count": 5000,
+      "startIndex": 1450116,
+      "endIndex": 1455115
+    },
+    {
+      "chunk": 293,
+      "file": "products/product-chunk-293.json",
+      "count": 5000,
+      "startIndex": 1455116,
+      "endIndex": 1460115
+    },
+    {
+      "chunk": 294,
+      "file": "products/product-chunk-294.json",
+      "count": 5000,
+      "startIndex": 1460116,
+      "endIndex": 1465115
+    },
+    {
+      "chunk": 295,
+      "file": "products/product-chunk-295.json",
+      "count": 5000,
+      "startIndex": 1465116,
+      "endIndex": 1470115
+    },
+    {
+      "chunk": 296,
+      "file": "products/product-chunk-296.json",
+      "count": 5000,
+      "startIndex": 1470116,
+      "endIndex": 1475115
+    },
+    {
+      "chunk": 297,
+      "file": "products/product-chunk-297.json",
+      "count": 5000,
+      "startIndex": 1475116,
+      "endIndex": 1480115
+    },
+    {
+      "chunk": 298,
+      "file": "products/product-chunk-298.json",
+      "count": 5000,
+      "startIndex": 1480116,
+      "endIndex": 1485115
+    },
+    {
+      "chunk": 299,
+      "file": "products/product-chunk-299.json",
+      "count": 5000,
+      "startIndex": 1485116,
+      "endIndex": 1490115
+    },
+    {
+      "chunk": 300,
+      "file": "products/product-chunk-300.json",
+      "count": 5000,
+      "startIndex": 1490116,
+      "endIndex": 1495115
+    },
+    {
+      "chunk": 301,
+      "file": "products/product-chunk-301.json",
+      "count": 5000,
+      "startIndex": 1495116,
+      "endIndex": 1500115
+    },
+    {
+      "chunk": 302,
+      "file": "products/product-chunk-302.json",
+      "count": 5000,
+      "startIndex": 1500116,
+      "endIndex": 1505115
+    },
+    {
+      "chunk": 303,
+      "file": "products/product-chunk-303.json",
+      "count": 5000,
+      "startIndex": 1505116,
+      "endIndex": 1510115
+    },
+    {
+      "chunk": 304,
+      "file": "products/product-chunk-304.json",
+      "count": 5000,
+      "startIndex": 1510116,
+      "endIndex": 1515115
+    },
+    {
+      "chunk": 305,
+      "file": "products/product-chunk-305.json",
+      "count": 5000,
+      "startIndex": 1515116,
+      "endIndex": 1520115
+    },
+    {
+      "chunk": 306,
+      "file": "products/product-chunk-306.json",
+      "count": 5000,
+      "startIndex": 1520116,
+      "endIndex": 1525115
+    },
+    {
+      "chunk": 307,
+      "file": "products/product-chunk-307.json",
+      "count": 5000,
+      "startIndex": 1525116,
+      "endIndex": 1530115
+    },
+    {
+      "chunk": 308,
+      "file": "products/product-chunk-308.json",
+      "count": 5000,
+      "startIndex": 1530116,
+      "endIndex": 1535115
+    },
+    {
+      "chunk": 309,
+      "file": "products/product-chunk-309.json",
+      "count": 5000,
+      "startIndex": 1535116,
+      "endIndex": 1540115
+    },
+    {
+      "chunk": 310,
+      "file": "products/product-chunk-310.json",
+      "count": 5000,
+      "startIndex": 1540116,
+      "endIndex": 1545115
+    },
+    {
+      "chunk": 311,
+      "file": "products/product-chunk-311.json",
+      "count": 5000,
+      "startIndex": 1545116,
+      "endIndex": 1550115
+    },
+    {
+      "chunk": 312,
+      "file": "products/product-chunk-312.json",
+      "count": 5000,
+      "startIndex": 1550116,
+      "endIndex": 1555115
+    },
+    {
+      "chunk": 313,
+      "file": "products/product-chunk-313.json",
+      "count": 5000,
+      "startIndex": 1555116,
+      "endIndex": 1560115
+    },
+    {
+      "chunk": 314,
+      "file": "products/product-chunk-314.json",
+      "count": 5000,
+      "startIndex": 1560116,
+      "endIndex": 1565115
+    },
+    {
+      "chunk": 315,
+      "file": "products/product-chunk-315.json",
+      "count": 5000,
+      "startIndex": 1565116,
+      "endIndex": 1570115
+    },
+    {
+      "chunk": 316,
+      "file": "products/product-chunk-316.json",
+      "count": 5000,
+      "startIndex": 1570116,
+      "endIndex": 1575115
+    },
+    {
+      "chunk": 317,
+      "file": "products/product-chunk-317.json",
+      "count": 5000,
+      "startIndex": 1575116,
+      "endIndex": 1580115
+    },
+    {
+      "chunk": 318,
+      "file": "products/product-chunk-318.json",
+      "count": 5000,
+      "startIndex": 1580116,
+      "endIndex": 1585115
+    },
+    {
+      "chunk": 319,
+      "file": "products/product-chunk-319.json",
+      "count": 5000,
+      "startIndex": 1585116,
+      "endIndex": 1590115
+    },
+    {
+      "chunk": 320,
+      "file": "products/product-chunk-320.json",
+      "count": 5000,
+      "startIndex": 1590116,
+      "endIndex": 1595115
+    },
+    {
+      "chunk": 321,
+      "file": "products/product-chunk-321.json",
+      "count": 5000,
+      "startIndex": 1595116,
+      "endIndex": 1600115
+    },
+    {
+      "chunk": 322,
+      "file": "products/product-chunk-322.json",
+      "count": 5000,
+      "startIndex": 1600116,
+      "endIndex": 1605115
+    },
+    {
+      "chunk": 323,
+      "file": "products/product-chunk-323.json",
+      "count": 5000,
+      "startIndex": 1605116,
+      "endIndex": 1610115
+    },
+    {
+      "chunk": 324,
+      "file": "products/product-chunk-324.json",
+      "count": 5000,
+      "startIndex": 1610116,
+      "endIndex": 1615115
+    },
+    {
+      "chunk": 325,
+      "file": "products/product-chunk-325.json",
+      "count": 5000,
+      "startIndex": 1615116,
+      "endIndex": 1620115
+    },
+    {
+      "chunk": 326,
+      "file": "products/product-chunk-326.json",
+      "count": 5000,
+      "startIndex": 1620116,
+      "endIndex": 1625115
+    },
+    {
+      "chunk": 327,
+      "file": "products/product-chunk-327.json",
+      "count": 5000,
+      "startIndex": 1625116,
+      "endIndex": 1630115
+    },
+    {
+      "chunk": 328,
+      "file": "products/product-chunk-328.json",
+      "count": 5000,
+      "startIndex": 1630116,
+      "endIndex": 1635115
+    },
+    {
+      "chunk": 329,
+      "file": "products/product-chunk-329.json",
+      "count": 5000,
+      "startIndex": 1635116,
+      "endIndex": 1640115
+    },
+    {
+      "chunk": 330,
+      "file": "products/product-chunk-330.json",
+      "count": 5000,
+      "startIndex": 1640116,
+      "endIndex": 1645115
+    },
+    {
+      "chunk": 331,
+      "file": "products/product-chunk-331.json",
+      "count": 5000,
+      "startIndex": 1645116,
+      "endIndex": 1650115
+    },
+    {
+      "chunk": 332,
+      "file": "products/product-chunk-332.json",
+      "count": 5000,
+      "startIndex": 1650116,
+      "endIndex": 1655115
+    },
+    {
+      "chunk": 333,
+      "file": "products/product-chunk-333.json",
+      "count": 5000,
+      "startIndex": 1655116,
+      "endIndex": 1660115
+    },
+    {
+      "chunk": 334,
+      "file": "products/product-chunk-334.json",
+      "count": 5000,
+      "startIndex": 1660116,
+      "endIndex": 1665115
+    },
+    {
+      "chunk": 335,
+      "file": "products/product-chunk-335.json",
+      "count": 5000,
+      "startIndex": 1665116,
+      "endIndex": 1670115
+    },
+    {
+      "chunk": 336,
+      "file": "products/product-chunk-336.json",
+      "count": 5000,
+      "startIndex": 1670116,
+      "endIndex": 1675115
+    },
+    {
+      "chunk": 337,
+      "file": "products/product-chunk-337.json",
+      "count": 5000,
+      "startIndex": 1675116,
+      "endIndex": 1680115
+    },
+    {
+      "chunk": 338,
+      "file": "products/product-chunk-338.json",
+      "count": 5000,
+      "startIndex": 1680116,
+      "endIndex": 1685115
+    },
+    {
+      "chunk": 339,
+      "file": "products/product-chunk-339.json",
+      "count": 5000,
+      "startIndex": 1685116,
+      "endIndex": 1690115
+    },
+    {
+      "chunk": 340,
+      "file": "products/product-chunk-340.json",
+      "count": 5000,
+      "startIndex": 1690116,
+      "endIndex": 1695115
+    },
+    {
+      "chunk": 341,
+      "file": "products/product-chunk-341.json",
+      "count": 5000,
+      "startIndex": 1695116,
+      "endIndex": 1700115
+    },
+    {
+      "chunk": 342,
+      "file": "products/product-chunk-342.json",
+      "count": 5000,
+      "startIndex": 1700116,
+      "endIndex": 1705115
+    },
+    {
+      "chunk": 343,
+      "file": "products/product-chunk-343.json",
+      "count": 5000,
+      "startIndex": 1705116,
+      "endIndex": 1710115
+    },
+    {
+      "chunk": 344,
+      "file": "products/product-chunk-344.json",
+      "count": 5000,
+      "startIndex": 1710116,
+      "endIndex": 1715115
+    },
+    {
+      "chunk": 345,
+      "file": "products/product-chunk-345.json",
+      "count": 5000,
+      "startIndex": 1715116,
+      "endIndex": 1720115
+    },
+    {
+      "chunk": 346,
+      "file": "products/product-chunk-346.json",
+      "count": 5000,
+      "startIndex": 1720116,
+      "endIndex": 1725115
+    },
+    {
+      "chunk": 347,
+      "file": "products/product-chunk-347.json",
+      "count": 5000,
+      "startIndex": 1725116,
+      "endIndex": 1730115
+    },
+    {
+      "chunk": 348,
+      "file": "products/product-chunk-348.json",
+      "count": 5000,
+      "startIndex": 1730116,
+      "endIndex": 1735115
+    },
+    {
+      "chunk": 349,
+      "file": "products/product-chunk-349.json",
+      "count": 5000,
+      "startIndex": 1735116,
+      "endIndex": 1740115
+    },
+    {
+      "chunk": 350,
+      "file": "products/product-chunk-350.json",
+      "count": 5000,
+      "startIndex": 1740116,
+      "endIndex": 1745115
+    },
+    {
+      "chunk": 351,
+      "file": "products/product-chunk-351.json",
+      "count": 5000,
+      "startIndex": 1745116,
+      "endIndex": 1750115
+    },
+    {
+      "chunk": 352,
+      "file": "products/product-chunk-352.json",
+      "count": 5000,
+      "startIndex": 1750116,
+      "endIndex": 1755115
+    },
+    {
+      "chunk": 353,
+      "file": "products/product-chunk-353.json",
+      "count": 5000,
+      "startIndex": 1755116,
+      "endIndex": 1760115
+    },
+    {
+      "chunk": 354,
+      "file": "products/product-chunk-354.json",
+      "count": 5000,
+      "startIndex": 1760116,
+      "endIndex": 1765115
+    },
+    {
+      "chunk": 355,
+      "file": "products/product-chunk-355.json",
+      "count": 2356,
+      "startIndex": 1765116,
+      "endIndex": 1767471
     }
   ],
-  "importedAt": "2026-12-21T10:35:10.343Z"
+  "importedAt": "2026-12-24T05:48:08.296Z",
+  "sources": [
+    {
+      "domain": "asapsemi.com",
+      "products": 290116,
+      "chunks": 59
+    },
+    {
+      "domain": "instrumart.com",
+      "products": 1477356,
+      "chunks": 296,
+      "sourceFile": "instrumart.com.jsonl",
+      "importedAt": "2026-12-24T05:48:08.292Z"
+    }
+  ]
 }

@@ -12,7 +12,6 @@ interface CategoriesSectionProps {
 
 export function CategoriesSection({ categories }: CategoriesSectionProps) {
   const featured = categories.filter((c) => c.featured).slice(0, 4);
-  const additional = categories.filter((c) => !c.featured);
 
   return (
     <section id="categories" className="bg-[#f4f7fb] py-20 lg:py-24">
@@ -80,35 +79,6 @@ export function CategoriesSection({ categories }: CategoriesSectionProps) {
             </StaggerItem>
           ))}
         </StaggerGrid>
-
-        {/* Additional Categories Bar */}
-        <Reveal
-          delay={0.08}
-          className="mt-8 flex flex-col justify-between gap-5 rounded-2xl border border-[#e2e8f0] bg-white p-5 shadow-xs lg:flex-row lg:items-center"
-        >
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="mr-1 text-xs font-bold tracking-wider text-[#0b2545] uppercase">
-              More Systems:
-            </span>
-            {additional.map((cat) => (
-              <Link
-                key={cat.slug}
-                href={`/category/${cat.slug}`}
-                className="rounded-full border border-[#e2e8f0] bg-[#f8fafc] px-3.5 py-1.5 text-xs font-medium text-[#334155] transition-all hover:border-[#1d4ed8] hover:bg-[#eff6ff] hover:text-[#1d4ed8]"
-              >
-                {cat.title}
-              </Link>
-            ))}
-          </div>
-
-          <Link
-            href="/categories"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#0b2545] to-[#1d4ed8] px-6 py-3 text-xs font-bold tracking-wider text-white uppercase shadow-sm transition-all hover:from-[#1d4ed8] hover:to-[#2563eb]"
-          >
-            <span>Explore More Category</span>
-            <span aria-hidden="true">→</span>
-          </Link>
-        </Reveal>
       </div>
     </section>
   );
