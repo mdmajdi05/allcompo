@@ -1,5 +1,6 @@
 export { Header } from "./Header";
 export { Footer } from "./Footer";
+export { AppProviders } from "./AppProviders";
 export { SocialLinks, SOCIAL_LINKS, type SocialLinkItem } from "./SocialLinks";
 export { NotFoundDirectoryView } from "./NotFoundDirectoryView";
 export { Reveal, StaggerGrid, StaggerItem } from "./MotionPrimitives";

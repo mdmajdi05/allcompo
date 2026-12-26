@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
-import { CATALOG_PRODUCTS } from "@/data";
+import { connection } from "next/server";
 import categoriesData from "@/data/categories.json";
 import {
   getBrandsWithLiveCounts,
@@ -17,12 +17,6 @@ import {
   buildProductSchema,
   getProductAeoFaqs,
 } from "@/features/seo";
-
-export function generateStaticParams() {
-  return CATALOG_PRODUCTS.map((product) => ({
-    slug: product.slug,
-  }));
-}
 
 export async function generateMetadata({
   params,
@@ -54,6 +48,7 @@ async function ProductDetailContent({
 }: {
   params: Promise<{ slug: string }>;
 }) {
+  await connection();
   const { slug } = await params;
   const resolved = resolveProductBySlug(slug);
 

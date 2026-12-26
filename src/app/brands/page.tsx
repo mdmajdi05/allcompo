@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import { connection } from "next/server";
 import { AboutAndFaqSection } from "@/components/common";
 import { getBrandsWithLiveCounts } from "@/data/catalog-feed";
 import { BrandsDirectoryClient } from "@/features/brands";
@@ -19,12 +20,13 @@ export const metadata: Metadata = buildMetadata({
   path: "/brands",
 });
 
-export default function BrandsPage() {
+async function BrandsContent() {
+  await connection();
   const brands = getBrandsWithLiveCounts();
   const brandFaqs = getBrandsDirectoryAeoFaqs(brands.length);
 
   return (
-    <main>
+    <>
       <JsonLd
         data={[
           buildCollectionPageSchema({
@@ -46,15 +48,7 @@ export default function BrandsPage() {
           ]),
         ]}
       />
-      <Suspense
-        fallback={
-          <div className="mx-auto max-w-7xl px-4 py-16 text-xs text-[#6d737f] sm:px-6 lg:px-8">
-            Loading OEM brands directory...
-          </div>
-        }
-      >
-        <BrandsDirectoryClient brands={brands} />
-      </Suspense>
+      <BrandsDirectoryClient brands={brands} />
       <AboutAndFaqSection
         aboutEyebrow="About OEM Brand Sourcing"
         aboutTitle="Direct Multi-Manufacturer Procurement with Technical Traceability"
@@ -73,6 +67,22 @@ export default function BrandsPage() {
         faqs={brandFaqs}
         ctaLabel="Request Brand Quote →"
       />
+    </>
+  );
+}
+
+export default function BrandsPage() {
+  return (
+    <main>
+      <Suspense
+        fallback={
+          <div className="mx-auto max-w-7xl px-4 py-16 text-xs text-[#6d737f] sm:px-6 lg:px-8">
+            Loading OEM brands directory...
+          </div>
+        }
+      >
+        <BrandsContent />
+      </Suspense>
     </main>
   );
 }

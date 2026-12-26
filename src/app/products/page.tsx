@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import { connection } from "next/server";
 import { AboutAndFaqSection } from "@/components/common";
 import categoriesData from "@/data/categories.json";
 import { getBrandsWithLiveCounts, queryProducts } from "@/data/catalog-feed";
@@ -22,7 +23,8 @@ export const metadata: Metadata = buildMetadata({
   image: "/images/product-box.webp",
 });
 
-export default function ProductsPage() {
+async function ProductsContent() {
+  await connection();
   const brands = getBrandsWithLiveCounts();
   const initialFeed = queryProducts({ page: 1, pageSize: 24 });
   const productFaqs = getProductsCatalogueAeoFaqs(
@@ -32,7 +34,7 @@ export default function ProductsPage() {
   );
 
   return (
-    <main>
+    <>
       <JsonLd
         data={[
           buildCollectionPageSchema({
@@ -51,25 +53,17 @@ export default function ProductsPage() {
           ]),
         ]}
       />
-      <Suspense
-        fallback={
-          <div className="mx-auto max-w-7xl px-4 py-16 text-xs text-[#6d737f] sm:px-6 lg:px-8">
-            Loading industrial product catalogue...
-          </div>
-        }
-      >
-        <ProductCatalogueClient
-          totalExtractedProducts={categoriesData.totalProducts}
-          brands={brands.map(({ name, slug, liveProductCount }) => ({
-            name,
-            slug,
-            liveProductCount,
-          }))}
-          initialFeedItems={initialFeed.items}
-          initialFeedTotal={initialFeed.total}
-          initialFeedTotalPages={initialFeed.totalPages}
-        />
-      </Suspense>
+      <ProductCatalogueClient
+        totalExtractedProducts={categoriesData.totalProducts}
+        brands={brands.map(({ name, slug, liveProductCount }) => ({
+          name,
+          slug,
+          liveProductCount,
+        }))}
+        initialFeedItems={initialFeed.items}
+        initialFeedTotal={initialFeed.total}
+        initialFeedTotalPages={initialFeed.totalPages}
+      />
       <AboutAndFaqSection
         aboutEyebrow="About Our Product Catalogue"
         aboutTitle="Engineering-Verified Parts Built for Zero-Guesswork Procurement"
@@ -88,6 +82,22 @@ export default function ProductsPage() {
         faqs={productFaqs}
         ctaLabel="Submit Custom BOM Quote →"
       />
+    </>
+  );
+}
+
+export default function ProductsPage() {
+  return (
+    <main>
+      <Suspense
+        fallback={
+          <div className="mx-auto max-w-7xl px-4 py-16 text-xs text-[#6d737f] sm:px-6 lg:px-8">
+            Loading industrial product catalogue...
+          </div>
+        }
+      >
+        <ProductsContent />
+      </Suspense>
     </main>
   );
 }

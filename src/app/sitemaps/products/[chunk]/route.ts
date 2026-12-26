@@ -1,4 +1,5 @@
 import type { NextRequest } from "next/server";
+import { connection } from "next/server";
 import { getProductChunkItems, toSlug } from "@/data/catalog-feed";
 import productsManifest from "@/data/products/manifest.json";
 import { buildAbsoluteUrl } from "@/features/seo";
@@ -16,6 +17,7 @@ export async function GET(
   _request: NextRequest,
   { params }: { params: Promise<{ chunk: string }> }
 ) {
+  await connection();
   const { chunk } = await params;
   const cleaned = chunk.replace(/\.xml$/i, "");
   const chunkNumber = Number(cleaned);
@@ -56,7 +58,7 @@ ${urlEntries.join("\n")}
   return new Response(xml, {
     headers: {
       "Content-Type": "application/xml; charset=utf-8",
-      "Cache-Control": "public, max-age=86400, s-maxage=86400",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
     },
   });
 }

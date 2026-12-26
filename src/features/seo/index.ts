@@ -1,5 +1,6 @@
 export { SITE_CONFIG, buildAbsoluteUrl, getSiteUrl } from "./config";
 export { buildMetadata } from "./metadata";
+export { getCoreSitemapEntries } from "./sitemap-data";
 export { JsonLd } from "./components/JsonLd";
 export { AeoFaqBlock } from "./components/AeoFaqBlock";
 export {

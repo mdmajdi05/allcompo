@@ -1,6 +1,5 @@
 import "server-only";
 import type { Metadata } from "next";
-import sitemap from "@/app/sitemap";
 import {
   BLOG_POSTS,
   BRAND_DIRECTORY,
@@ -9,7 +8,13 @@ import {
 } from "@/data";
 import categoriesData from "@/data/categories.json";
 import productsManifest from "@/data/products/manifest.json";
-import { SITE_CONFIG, buildAbsoluteUrl, buildMetadata, getSiteUrl } from "@/features/seo";
+import {
+  SITE_CONFIG,
+  buildAbsoluteUrl,
+  buildMetadata,
+  getCoreSitemapEntries,
+  getSiteUrl,
+} from "@/features/seo";
 import { collectPageSectionDetails } from "./collect-section-seo";
 import { collectKeywordAudits } from "./collect-keywords-seo";
 import type {
@@ -131,7 +136,7 @@ function toRecord(
 
 export function collectSeoDetails(): SeoDetailsReport {
   const siteUrl = getSiteUrl();
-  const coreSitemapEntries = sitemap();
+  const coreSitemapEntries = getCoreSitemapEntries();
   const sitemapUrls = new Set(coreSitemapEntries.map((entry) => entry.url));
 
   const inputs: RouteMetadataInput[] = [

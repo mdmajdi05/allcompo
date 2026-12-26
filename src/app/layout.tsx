@@ -1,7 +1,8 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
-import { Footer, Header } from "@/components/common";
+import { AppProviders, Footer, Header } from "@/components/common";
 import { getBrandsWithLiveCounts } from "@/data/catalog-feed";
 import {
   JsonLd,
@@ -89,9 +90,13 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         </Script>
 
         <JsonLd data={[buildOrganizationSchema(), buildWebSiteSchema()]} />
-        <Header brands={headerBrands} />
-        <div className="flex-1">{children}</div>
-        <Footer />
+        <AppProviders>
+          <Suspense fallback={<div className="h-16 border-b border-[#e2e8f0] bg-white" />}>
+            <Header brands={headerBrands} />
+          </Suspense>
+          <div className="flex-1">{children}</div>
+          <Footer />
+        </AppProviders>
       </body>
     </html>
   );

@@ -1,4 +1,6 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
+import { connection } from "next/server";
 import { AboutAndFaqSection } from "@/components/common";
 import { CATALOG_CATEGORIES } from "@/data";
 import categoriesData from "@/data/categories.json";
@@ -24,14 +26,15 @@ export const metadata: Metadata = buildMetadata({
   image: "/images/turbine-4.webp",
 });
 
-export default function CategoriesPage() {
+async function CategoriesContent() {
+  await connection();
   const categoryFaqs = getCategoriesDirectoryAeoFaqs(
     CATALOG_CATEGORIES.length,
     categoriesData.totalProducts
   );
 
   return (
-    <main>
+    <>
       <JsonLd
         data={[
           buildCollectionPageSchema({
@@ -70,6 +73,22 @@ export default function CategoriesPage() {
         faqs={categoryFaqs}
         ctaLabel="Request Category Quote →"
       />
+    </>
+  );
+}
+
+export default function CategoriesPage() {
+  return (
+    <main>
+      <Suspense
+        fallback={
+          <div className="mx-auto max-w-7xl px-4 py-16 text-xs text-[#6d737f] sm:px-6 lg:px-8">
+            Loading product categories...
+          </div>
+        }
+      >
+        <CategoriesContent />
+      </Suspense>
     </main>
   );
 }

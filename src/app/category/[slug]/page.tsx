@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { CATALOG_CATEGORIES } from "@/data";
+import { connection } from "next/server";
 import { getTopBrandsForCategory, resolveCategoryBySlug } from "@/data/catalog-feed";
 import { CategoryDetailView } from "@/features/categories";
 import {
@@ -12,10 +12,6 @@ import {
   buildMetadata,
   getCategoryAeoFaqs,
 } from "@/features/seo";
-
-export function generateStaticParams() {
-  return CATALOG_CATEGORIES.map((c) => ({ slug: c.slug }));
-}
 
 export async function generateMetadata({
   params,
@@ -49,6 +45,7 @@ async function CategoryDetailContent({
   params: Promise<{ slug: string }>;
   searchParams: Promise<{ page?: string }>;
 }) {
+  await connection();
   const { slug } = await params;
   const sp = await searchParams;
   const page = Number(sp.page ?? "1") || 1;

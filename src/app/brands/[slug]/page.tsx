@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
+import { connection } from "next/server";
 import { BRAND_DIRECTORY } from "@/data";
 import categoriesData from "@/data/categories.json";
 import { getBrandsWithLiveCounts, queryProducts } from "@/data/catalog-feed";
@@ -14,12 +15,6 @@ import {
   buildMetadata,
   getBrandAeoFaqs,
 } from "@/features/seo";
-
-export function generateStaticParams() {
-  return BRAND_DIRECTORY.map((brand) => ({
-    slug: brand.slug,
-  }));
-}
 
 export async function generateMetadata({
   params,
@@ -56,6 +51,7 @@ async function BrandProductsContent({
 }: {
   params: Promise<{ slug: string }>;
 }) {
+  await connection();
   const { slug } = await params;
   const brands = getBrandsWithLiveCounts();
   const activeBrand = brands.find((b) => b.slug === slug);

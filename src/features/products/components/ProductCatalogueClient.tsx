@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
+import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import {
   IndexedProductsDisplay,
   ViewModeToggle,
@@ -17,6 +18,13 @@ import type {
   UnifiedProductItem,
 } from "@/data/catalog-feed";
 import { AeoFaqBlock, getBrandAeoFaqs } from "@/features/seo";
+import {
+  addRecentSearch,
+  setSortBy,
+  setViewMode,
+  useAppDispatch,
+  useAppSelector,
+} from "@/store";
 
 const TECHNICAL_ATTRIBUTES = [
   "24V DC Control Supply",
@@ -69,15 +77,22 @@ export function ProductCatalogueClient({
   const [showAllBrands, setShowAllBrands] = useState(false);
   const [showTechAttributes, setShowTechAttributes] = useState(false);
   const [selectedAttributes, setSelectedAttributes] = useState<string[]>([]);
-  const [sortBy, setSortBy] = useState<ProductSortOption>("relevance");
-  const [viewMode, setViewMode] = useState<ProductViewMode>("cards");
+  const dispatch = useAppDispatch();
+  const sortBy = useAppSelector((state) => state.catalog.sortBy);
+  const viewMode = useAppSelector((state) => state.catalog.viewMode);
+
+  const [debouncedQuery, setDebouncedQuery] = useState(urlQuery);
   const [feedPage, setFeedPage] = useState(1);
-  const [fetchedFeed, setFetchedFeed] = useState<{
-    items: UnifiedProductItem[];
-    total: number;
-    totalPages: number;
-  } | null>(null);
-  const [feedLoading, setFeedLoading] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setDebouncedQuery(searchQuery);
+      if (searchQuery.trim().length >= 2) {
+        dispatch(addRecentSearch(searchQuery));
+      }
+    }, 180);
+    return () => clearTimeout(timer);
+  }, [searchQuery, dispatch]);
 
   const syncKey = `${urlQuery}|${urlCategory}|${urlManufacturer}`;
   const [prevSyncKey, setPrevSyncKey] = useState(syncKey);
@@ -94,12 +109,57 @@ export function ProductCatalogueClient({
   const brandsKey = [...selectedBrands].sort().join("|");
 
   const isDefaultFeedView =
-    searchQuery === initialQuery &&
+    debouncedQuery === initialQuery &&
     catsKey === "" &&
     brandsKey === initialServerMfr &&
     selectedAttributes.length === 0 &&
     sortBy === "relevance" &&
     feedPage === 1;
+
+  const sortedAttrsKey = [...selectedAttributes].sort().join("|");
+
+  const { data: fetchedFeed, isFetching: feedLoading } = useQuery({
+    queryKey: [
+      "catalog-products",
+      {
+        q: debouncedQuery,
+        catsKey,
+        brandsKey,
+        attrsKey: sortedAttrsKey,
+        sortBy,
+        feedPage,
+      },
+    ],
+    enabled: !isDefaultFeedView,
+    placeholderData: keepPreviousData,
+    queryFn: async ({ signal }) => {
+      const params = new URLSearchParams({
+        type: "products",
+        q: debouncedQuery,
+        sort: sortBy,
+        page: String(feedPage),
+        pageSize: "24",
+      });
+      for (const cat of selectedCategories) {
+        params.append("category", cat);
+      }
+      for (const brand of selectedBrands) {
+        params.append("manufacturer", brand);
+      }
+      for (const attr of selectedAttributes) {
+        params.append("attribute", attr);
+      }
+      const res = await fetch(`/api/catalog?${params.toString()}`, { signal });
+      if (!res.ok) {
+        throw new Error(`Catalog request failed: ${res.status}`);
+      }
+      return (await res.json()) as {
+        items: UnifiedProductItem[];
+        total: number;
+        totalPages: number;
+      };
+    },
+  });
 
   const sidebarBrands = useMemo(() => {
     const list = brands
@@ -149,70 +209,14 @@ export function ProductCatalogueClient({
 
   function clearAllFilters() {
     setSearchQuery("");
+    setDebouncedQuery("");
     setSelectedCategories([]);
     setSelectedBrands([]);
     setBrandFilterQuery("");
     setSelectedAttributes([]);
-    setSortBy("relevance");
+    dispatch(setSortBy("relevance"));
     setFeedPage(1);
   }
-
-  useEffect(() => {
-    if (isDefaultFeedView) {
-      return;
-    }
-
-    const controller = new AbortController();
-    const timer = setTimeout(async () => {
-      setFeedLoading(true);
-      try {
-        const params = new URLSearchParams({
-          type: "products",
-          q: searchQuery,
-          sort: sortBy,
-          page: String(feedPage),
-          pageSize: "24",
-        });
-        for (const cat of selectedCategories) {
-          params.append("category", cat);
-        }
-        for (const brand of selectedBrands) {
-          params.append("manufacturer", brand);
-        }
-        for (const attr of selectedAttributes) {
-          params.append("attribute", attr);
-        }
-        const res = await fetch(`/api/catalog?${params.toString()}`, {
-          signal: controller.signal,
-        });
-        if (res.ok) {
-          const data = (await res.json()) as {
-            items: UnifiedProductItem[];
-            total: number;
-            totalPages: number;
-          };
-          setFetchedFeed(data);
-        }
-      } catch {
-        // Ignore aborted fetch
-      } finally {
-        setFeedLoading(false);
-      }
-    }, 180);
-
-    return () => {
-      clearTimeout(timer);
-      controller.abort();
-    };
-  }, [
-    isDefaultFeedView,
-    searchQuery,
-    selectedCategories,
-    selectedBrands,
-    selectedAttributes,
-    sortBy,
-    feedPage,
-  ]);
 
   return (
     <div className="bg-[#f4f7fb] py-10 lg:py-12">
@@ -557,7 +561,7 @@ export function ProductCatalogueClient({
                     aria-label="Sort products"
                     value={sortBy}
                     onChange={(e) => {
-                      setSortBy(e.target.value as ProductSortOption);
+                      dispatch(setSortBy(e.target.value as ProductSortOption));
                       setFeedPage(1);
                     }}
                     className="h-9 rounded-lg border border-[#cbd5e1] bg-[#f8fafc] px-3 text-xs text-[#0f172a] focus:border-[#1d4ed8] focus:outline-none"
@@ -567,7 +571,10 @@ export function ProductCatalogueClient({
                     <option value="manufacturer-asc">Sort: Manufacturer</option>
                   </select>
 
-                  <ViewModeToggle viewMode={viewMode} onChange={setViewMode} />
+                  <ViewModeToggle
+                    viewMode={viewMode}
+                    onChange={(mode: ProductViewMode) => dispatch(setViewMode(mode))}
+                  />
                 </div>
               </div>
             </div>

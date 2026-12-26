@@ -1,7 +1,10 @@
+import { connection } from "next/server";
 import productsManifest from "@/data/products/manifest.json";
 import { buildAbsoluteUrl } from "@/features/seo";
 
 export async function GET() {
+  await connection();
+
   const sitemapLocs = [
     buildAbsoluteUrl("/sitemap.xml"),
     ...productsManifest.chunks.map((chunk) =>
@@ -17,7 +20,7 @@ ${sitemapLocs.map((loc) => `  <sitemap>\n    <loc>${loc}</loc>\n  </sitemap>`).j
   return new Response(xml, {
     headers: {
       "Content-Type": "application/xml; charset=utf-8",
-      "Cache-Control": "public, max-age=86400, s-maxage=86400",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
     },
   });
 }
